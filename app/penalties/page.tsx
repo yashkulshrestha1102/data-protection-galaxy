@@ -307,7 +307,7 @@ export default function PenaltiesPage() {
               9 min read
             </span>
           </div>
-          <SourceNote section="Section 33 and the Schedule" />
+          <SourceNote section="Section 33 and the Schedule" topic="penalties" />
         </div>
 
         {/* ===== QUICK PENALTY CARDS (Original Grid) ===== */}

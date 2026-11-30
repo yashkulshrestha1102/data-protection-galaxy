@@ -328,7 +328,7 @@ export default function ProvisionsPage() {
               9 min read
             </span>
           </div>
-          <SourceNote section="Chapters I–IX, Sections 1–44" />
+          <SourceNote section="Chapters I–IX, Sections 1–44" topic="provisions" />
         </div>
 
         {/* ===== CHAPTERS GRID ===== */}

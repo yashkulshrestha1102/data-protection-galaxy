@@ -236,7 +236,7 @@ export default function RightsPage() {
               9 min read
             </span>
           </div>
-          <SourceNote section="Chapter III, Sections 11–14 and Section 6(4)" />
+          <SourceNote section="Chapter III, Sections 11–14 and Section 6(4)" topic="rights" />
         </div>
 
         {/* ===== RIGHTS GRID ===== */}

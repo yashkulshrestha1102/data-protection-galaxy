@@ -337,7 +337,7 @@ export default function CrossBorderPage() {
               10 min read
             </span>
           </div>
-          <SourceNote section="Section 16" />
+          <SourceNote section="Section 16" topic="cross-border" />
         </div>
 
         {/* ===== IMPORTANT CORRECTION CALLOUT ===== */}

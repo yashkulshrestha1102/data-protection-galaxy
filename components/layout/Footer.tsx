@@ -37,15 +37,35 @@ const SOCIALS = [
 
 const linkClass = 'hover:text-cyan-300 transition-colors';
 
+const POPULAR_GUIDES = [
+  { href: '/resources/guides/dpdpa-2023-complete-guide', title: 'DPDP Act 2023 Complete Guide' },
+  { href: '/resources/guides/gdpr-vs-dpdpa', title: 'GDPR vs DPDPA' },
+  { href: '/resources/guides/dpia-guide', title: 'DPIA Guide' },
+  { href: '/resources/guides/dpo-handbook', title: 'DPO Handbook' },
+  { href: '/resources/guides/cross-border-data-transfer', title: 'Cross-Border Data Transfer' },
+  { href: '/resources/guides/gdpr-essentials-indian-companies', title: 'GDPR for Indian Companies' },
+  { href: '/resources/guides/ccpa-cpra-overview', title: 'CCPA / CPRA Overview' },
+];
+
+const DPDP_TOPICS = [
+  { href: '/rights', title: 'Data Principal Rights' },
+  { href: '/obligations', title: 'Data Fiduciary Obligations' },
+  { href: '/penalties', title: 'Penalties' },
+  { href: '/lawful-processing', title: 'Consent & Lawful Processing' },
+  { href: '/cross-border', title: 'Cross-Border Transfers' },
+  { href: '/board', title: 'Data Protection Board' },
+  { href: '/provisions', title: 'Key Provisions' },
+];
+
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-cyan-400/15 bg-[#000000] text-white/60 text-sm">
+    <footer className="relative border-t border-cyan-400/15 bg-[#000000] text-white/60 text-sm">
       <div className="max-w-7xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-8">
           {/* Logo */}
-          <div className="col-span-2 md:col-span-1">
+          <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <h3 className="text-lg font-bold text-gradient-sea mb-2">Legal Galaxy</h3>
             <p className="text-xs text-white/50">Privacy &amp; AI Governance Universe</p>
           </div>
@@ -63,6 +83,26 @@ export function Footer() {
               <li><Link href="/glossary" className={linkClass}>Glossary</Link></li>
               <li><Link href="/compare" className={linkClass}>Compare Laws</Link></li>
               <li><Link href="/resources/faqs" className={linkClass}>FAQs</Link></li>
+            </ul>
+          </div>
+
+          {/* Popular guides — sitewide links help search engines find the guides */}
+          <div>
+            <h4 className="text-white font-semibold text-sm mb-3">Popular Guides</h4>
+            <ul className="space-y-2 text-xs">
+              {POPULAR_GUIDES.map((g) => (
+                <li key={g.href}><Link href={g.href} className={linkClass}>{g.title}</Link></li>
+              ))}
+            </ul>
+          </div>
+
+          {/* DPDP topics */}
+          <div>
+            <h4 className="text-white font-semibold text-sm mb-3">DPDP Act Topics</h4>
+            <ul className="space-y-2 text-xs">
+              {DPDP_TOPICS.map((g) => (
+                <li key={g.href}><Link href={g.href} className={linkClass}>{g.title}</Link></li>
+              ))}
             </ul>
           </div>
 

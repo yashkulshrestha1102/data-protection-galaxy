@@ -651,7 +651,7 @@ export default function ScorecardPage() {
 
         {/* Page heading + intro */}
         <header className={`${currentQuestionIndex === 0 ? 'mb-8' : 'mb-6'} max-w-3xl`}>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight">DPDPA Compliance Scorecard</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight">DPDPA Readiness Assessment: Free Compliance Scorecard</h1>
           {currentQuestionIndex === 0 && (<>
           <p className="mt-3 text-base sm:text-lg text-gray-300 leading-relaxed">
             Answer {totalQuestions} quick questions to check how ready your organisation is for India&apos;s DPDP Act 2023.

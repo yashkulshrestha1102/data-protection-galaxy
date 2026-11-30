@@ -345,7 +345,7 @@ export default function ObligationsPage() {
               11 min read
             </span>
           </div>
-          <SourceNote section="Chapter II, Sections 4–10" />
+          <SourceNote section="Chapter II, Sections 4–10" topic="obligations" />
         </div>
 
         {/* ===== 8 OBLIGATIONS GRID ===== */}

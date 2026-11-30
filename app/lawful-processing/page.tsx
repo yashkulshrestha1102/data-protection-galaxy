@@ -397,7 +397,7 @@ export default function LawfulProcessingPage() {
               9 min read
             </span>
           </div>
-          <SourceNote section="Sections 4–7" />
+          <SourceNote section="Sections 4–7" topic="lawful-processing" />
         </div>
 
         {/* ===== IMPORTANT CORRECTION CALLOUT ===== */}

@@ -244,7 +244,7 @@ export default function BoardPage() {
               8 min read
             </span>
           </div>
-          <SourceNote section="Chapter V, Sections 18–26" />
+          <SourceNote section="Chapter V, Sections 18–26" topic="board" />
         </div>
 
         {/* ===== QUICK HIGHLIGHTS (Original Cards) ===== */}

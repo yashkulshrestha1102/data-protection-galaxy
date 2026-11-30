@@ -17,7 +17,7 @@ export const RIGHTS_FAQS: FaqItem[] = [
   },
   {
     q: "How do I exercise my right to access under the DPDP Act?",
-    a: "Submit a request to the Data Fiduciary (the organisation processing your data), usually through its published contact details or grievance officer. Ask for a summary of your personal data being processed, the processing activities, and the identities of the other Data Fiduciaries and Data Processors with whom it has been shared. The Data Fiduciary must respond within the period prescribed in the DPDP Rules.",
+    a: "Send a request to the Data Fiduciary (the organisation processing your data) through its published contact details or grievance officer. Ask for a summary of your personal data and the processing, and the identities of other Data Fiduciaries and Data Processors it was shared with. It must reply within the period set by the DPDP Rules.",
   },
   {
     q: "What is the right to erasure under the DPDP Act?",
@@ -25,7 +25,7 @@ export const RIGHTS_FAQS: FaqItem[] = [
   },
   {
     q: "Can I withdraw my consent after giving it?",
-    a: "Yes. Under Section 6(4) you can withdraw consent at any time, and withdrawing must be as easy as giving consent. After withdrawal the Data Fiduciary must stop processing, and cause its Data Processors to stop, within a reasonable time, unless processing is permitted without consent under the Act or another law. Withdrawal does not affect the lawfulness of processing done before it.",
+    a: "Yes. Under Section 6(4) you can withdraw consent at any time, as easily as you gave it. The Data Fiduciary must then stop processing, and make its Data Processors stop, within a reasonable time, unless the Act or another law allows processing without consent. Processing done before withdrawal stays lawful.",
   },
   {
     q: "What is the right to nominate under the DPDP Act?",
@@ -41,7 +41,7 @@ export const RIGHTS_FAQS: FaqItem[] = [
   },
   {
     q: "What if a company ignores my data rights request?",
-    a: "Escalate through the Data Fiduciary's grievance mechanism and then file a complaint with the Data Protection Board. Breach of an obligation that does not carry a more specific penalty can attract a penalty of up to ₹50 crore under the Schedule to the Act. Note that the Act itself bars civil courts from hearing matters the Board can decide, so the Board is the main route.",
+    a: "Use the Data Fiduciary's grievance mechanism first, then file a complaint with the Data Protection Board. A breach with no more specific penalty can attract up to ₹50 crore under the Schedule. Civil courts cannot hear matters the Board can decide, so the Board is the main route.",
   },
 ];
 
@@ -227,7 +227,7 @@ export const CROSS_BORDER_FAQS: FaqItem[] = [
   },
   {
     q: "Do I need consent for cross-border transfers?",
-    a: "The Act does not add a separate consent requirement for transfers. Where processing is based on consent, the consent and notice should cover the processing, including disclosure to processors abroad. Where processing is a legitimate use under Section 7, consent is not required, but the transfer must still comply with Section 16 and the Data Fiduciary stays responsible for the data.",
+    a: "No separate consent is needed for transfers. If processing rests on consent, the notice and consent should cover it, including disclosure to processors abroad. If it is a Section 7 legitimate use, consent is not needed, but the transfer must still meet Section 16 and the Data Fiduciary stays responsible.",
   },
   {
     q: "What about sectoral localisation requirements?",

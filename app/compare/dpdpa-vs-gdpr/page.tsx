@@ -68,6 +68,17 @@ export default function DpdpaVsGdprPage() {
             <p className="text-lg text-gray-300">
               A complete comparison of India's Digital Personal Data Protection Act 2023 and the European Union's General Data Protection Regulation.
             </p>
+            <p className="mt-3 text-sm text-gray-400">
+              Want the full picture? Read our in-depth{" "}
+              <Link href="/resources/guides/gdpr-vs-dpdpa" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">
+                GDPR vs DPDPA guide
+              </Link>{" "}
+              and{" "}
+              <Link href="/resources/guides/gdpr-essentials-indian-companies" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">
+                GDPR essentials for Indian companies
+              </Link>
+              .
+            </p>
           </div>
 
           {/* Quick Answers (GEO Optimized) */}
