@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Key Provisions of DPDP Act 2023",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Key Provisions of DPDP Act 2023 | Chapter-Wise Overview",
     description:
       "All 9 chapters of India's DPDP Act 2023 explained — definitions, rights, obligations, penalties, and cross-border transfers.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,

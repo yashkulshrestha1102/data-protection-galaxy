@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Data Protection Board: DPDP Act 2023",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: "Data Protection Board of India: DPDP Act 2023",
     description:
       "Composition, powers, penalties and appeals under the DPDP Act 2023.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,
@@ -154,7 +154,7 @@ const articleSchema = {
   datePublished: "2026-01-15",
   dateModified: BOARD_PAGE_UPDATED,
   inLanguage: "en-IN",
-  image: `${SITE_URL}/images/og-image.png`,
+  image: `${SITE_URL}/images/og-cover.jpg`,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}/board`,

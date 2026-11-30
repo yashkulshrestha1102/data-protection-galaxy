@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Cross-Border Data Transfer — DPDP Act 2023",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Cross-Border Data Transfer under DPDP Act 2023",
     description:
       "Section 16 explained — government blacklist power, GDPR comparison, and compliance requirements.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,

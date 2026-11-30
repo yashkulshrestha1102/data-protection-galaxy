@@ -54,9 +54,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       url: path,
       siteName: "Legal Galaxy",
       locale: "en_IN",
-      images: [{ url: "/images/og-image.png", width: 1200, height: 630, alt: title }],
+      images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: title }],
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/images/og-image.png"] },
+    twitter: { card: "summary_large_image", title, description, images: ["/images/og-cover.jpg"] },
   };
 }
 

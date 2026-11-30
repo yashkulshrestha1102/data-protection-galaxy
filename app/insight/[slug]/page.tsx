@@ -62,14 +62,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       siteName: 'Legal Galaxy',
       locale: 'en_IN',
       images: [
-        { url: '/images/og-image.png', width: 1200, height: 630, alt: insight.title },
+        { url: '/images/og-cover.jpg', width: 1200, height: 630, alt: insight.title },
       ],
     },
     twitter: {
       card: 'summary_large_image',
       title: insight.title,
       description,
-      images: ['/images/og-image.png'],
+      images: ['/images/og-cover.jpg'],
     },
   };
 }

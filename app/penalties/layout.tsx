@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     siteName: "Legal Galaxy",
     locale: "en_IN",
     images: [
-      { url: "/images/og-image.png", width: 1200, height: 630, alt: "Penalties under the DPDP Act 2023" },
+      { url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "Penalties under the DPDP Act 2023" },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Penalties under the DPDP Act 2023",
     description: "Section-wise penalty schedule, enforcement process and appeals under the DPDP Act 2023.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,

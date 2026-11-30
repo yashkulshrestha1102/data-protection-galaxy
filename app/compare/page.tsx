@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     url: "/compare",
     siteName: "Legal Galaxy",
     locale: "en_IN",
-    images: [{ url: "/images/og-image.png", width: 1200, height: 630, alt: "Compare Global Data Protection Laws" }],
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "Compare Global Data Protection Laws" }],
   },
-  twitter: { card: "summary_large_image", title: "Compare Global Data Protection Laws", description: "Compare India's DPDP Act 2023 with GDPR, CCPA and other global privacy laws: consent, penalties and data subject rights side by side.", images: ["/images/og-image.png"] },
+  twitter: { card: "summary_large_image", title: "Compare Global Data Protection Laws", description: "Compare India's DPDP Act 2023 with GDPR, CCPA and other global privacy laws: consent, penalties and data subject rights side by side.", images: ["/images/og-cover.jpg"] },
 };
 
 const comparisons = [

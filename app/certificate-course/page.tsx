@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     siteName: "Legal Galaxy",
     locale: "en_IN",
     images: [
-      { url: "/images/og-image.png", width: 1200, height: 630, alt: "DPDPA Master Course" },
+      { url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "DPDPA Master Course" },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title: "DPDPA Master Course: Free 20-Module Certification",
     description: DESCRIPTION,
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
 };
 

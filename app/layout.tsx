@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Legal Galaxy — Privacy & AI Governance",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Legal Galaxy | Privacy & AI Governance",
     description: SITE_DESCRIPTION,
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,
@@ -109,7 +109,7 @@ export default async function RootLayout({
       width: 256,
       height: 256,
     },
-    image: `${SITE_URL}/images/og-image.png`,
+    image: `${SITE_URL}/images/og-cover.jpg`,
     founder: { "@id": authorId("shilpi-kulshrestha") },
     knowsAbout: [
       "Digital Personal Data Protection Act, 2023",

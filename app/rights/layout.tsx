@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Rights of Data Principals — DPDP Act 2023",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Rights of Data Principals under DPDP Act 2023",
     description:
       "Understand your data rights under the DPDP Act 2023 and how to exercise them.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,

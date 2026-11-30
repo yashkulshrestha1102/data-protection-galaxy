@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     url: "/glossary",
     siteName: "Legal Galaxy",
     locale: "en_IN",
-    images: [{ url: "/images/og-image.png", width: 1200, height: 630, alt: "DPDP Act & Privacy Glossary" }],
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "DPDP Act & Privacy Glossary" }],
   },
-  twitter: { card: "summary_large_image", title: "DPDP Act & Privacy Glossary", description: DESCRIPTION, images: ["/images/og-image.png"] },
+  twitter: { card: "summary_large_image", title: "DPDP Act & Privacy Glossary", description: DESCRIPTION, images: ["/images/og-cover.jpg"] },
 };
 
 export default function GlossaryPage() {

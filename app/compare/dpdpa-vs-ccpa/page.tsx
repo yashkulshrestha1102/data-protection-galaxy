@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     url: "/compare/dpdpa-vs-ccpa",
     siteName: "Legal Galaxy",
     locale: "en_IN",
-    images: [{ url: "/images/og-image.png", width: 1200, height: 630, alt: "DPDPA vs CCPA (CPRA): Key Differences Explained" }],
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "DPDPA vs CCPA (CPRA): Key Differences Explained" }],
   },
-  twitter: { card: "summary_large_image", title: "DPDPA vs CCPA (CPRA): Key Differences Explained", description: "DPDP Act 2023 vs California's CCPA/CPRA: opt-in consent vs opt-out, consumer rights, penalties and business obligations compared.", images: ["/images/og-image.png"] },
+  twitter: { card: "summary_large_image", title: "DPDPA vs CCPA (CPRA): Key Differences Explained", description: "DPDP Act 2023 vs California's CCPA/CPRA: opt-in consent vs opt-out, consumer rights, penalties and business obligations compared.", images: ["/images/og-cover.jpg"] },
 };
 
 const faqs = [

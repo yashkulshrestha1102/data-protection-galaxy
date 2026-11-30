@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     url: "/resources",
     siteName: "Legal Galaxy",
     locale: "en_IN",
-    images: [{ url: "/images/og-image.png", width: 1200, height: 630, alt: "Data Protection Resources | DPDP Act 2023" }],
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "Data Protection Resources | DPDP Act 2023" }],
   },
-  twitter: { card: "summary_large_image", title: "Data Protection Resources | DPDP Act 2023", description: "Essential resources for data protection compliance under India's Digital Personal Data Protection Act 2023.", images: ["/images/og-image.png"] },
+  twitter: { card: "summary_large_image", title: "Data Protection Resources | DPDP Act 2023", description: "Essential resources for data protection compliance under India's Digital Personal Data Protection Act 2023.", images: ["/images/og-cover.jpg"] },
 };
 
 export default function ResourcesPage() {

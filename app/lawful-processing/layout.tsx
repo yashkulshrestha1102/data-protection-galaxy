@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Lawful Processing of Data — DPDP Act 2023",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Lawful Processing of Data under DPDP Act 2023",
     description:
       "Consent vs Legitimate Uses — the two lawful bases under India's DPDP Act 2023.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,

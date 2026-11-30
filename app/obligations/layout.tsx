@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/og-image.png",
+        url: "/images/og-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Data Fiduciary Obligations — DPDP Act 2023",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Obligations of Data Fiduciaries under DPDP Act 2023",
     description:
       "8 core obligations + SDF obligations + compliance checklist under India's DPDP Act 2023.",
-    images: ["/images/og-image.png"],
+    images: ["/images/og-cover.jpg"],
   },
   robots: {
     index: true,

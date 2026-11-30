@@ -17,4 +17,4 @@ export const CONTACT_PHONE_DISPLAY = "+91 8800138008";
 export const WHATSAPP_URL = "https://wa.me/918800138008";
 export const LINKEDIN_URL = "https://www.linkedin.com/company/businezexcellence-com/";
 
-export const OG_IMAGE = "/images/og-image.png";
+export const OG_IMAGE = "/images/og-cover.jpg";
