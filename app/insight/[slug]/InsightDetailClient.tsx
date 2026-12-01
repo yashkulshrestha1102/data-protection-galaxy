@@ -7,6 +7,7 @@ import {
   ArrowRight, BookOpen, Globe, Shield, Database,
   Scale, Users, Building,
 } from 'lucide-react';
+import '@/app/resources/guides/guide-article.css';
 
 // ===== ICON MAP =====
 const iconMap: Record<string, any> = {
@@ -103,46 +104,7 @@ export function InsightDetailClient({ insight, relatedInsights }: ClientProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="
-            text-gray-300
-            [&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:font-bold [&_h2]:text-white
-            [&_h2]:mt-12 [&_h2]:mb-5 [&_h2]:pb-3
-            [&_h2]:border-b [&_h2]:border-white/15
-            [&_h2]:tracking-tight
-
-            [&_h3]:text-xl [&_h3]:md:text-2xl [&_h3]:font-semibold [&_h3]:text-blue-300
-            [&_h3]:mt-8 [&_h3]:mb-4 [&_h3]:tracking-tight
-
-            [&_p]:text-[15px] [&_p]:md:text-base [&_p]:leading-8 [&_p]:text-gray-300
-            [&_p]:my-5
-
-            [&_strong]:text-white [&_strong]:font-semibold
-
-            [&_em]:text-gray-400 [&_em]:italic
-
-            [&_ul]:my-5 [&_ul]:pl-6 [&_ul]:space-y-2 [&_ul]:list-disc
-            [&_ul]:marker:text-cyan-400
-
-            [&_ol]:my-5 [&_ol]:pl-6 [&_ol]:space-y-2 [&_ol]:list-decimal
-            [&_ol]:marker:text-cyan-400 [&_ol]:marker:font-semibold
-
-            [&_li]:text-[15px] [&_li]:md:text-base [&_li]:leading-7 [&_li]:text-gray-300
-            [&_li]:pl-1
-
-            [&_blockquote]:border-l-4 [&_blockquote]:border-cyan-500/60
-            [&_blockquote]:bg-white/5 [&_blockquote]:px-5 [&_blockquote]:py-3
-            [&_blockquote]:my-6 [&_blockquote]:rounded-r-lg
-            [&_blockquote]:italic [&_blockquote]:text-gray-300
-
-            [&_a]:text-blue-400 [&_a]:underline [&_a]:underline-offset-4
-            [&_a]:hover:text-blue-300 [&_a]:transition-colors
-
-            [&_hr]:my-10 [&_hr]:border-white/10
-
-            [&_code]:bg-white/10 [&_code]:px-1.5 [&_code]:py-0.5
-            [&_code]:rounded [&_code]:text-sm [&_code]:text-cyan-300
-            [&_code]:font-mono
-          "
+          className="lg-guide lg-article"
           dangerouslySetInnerHTML={{ __html: insight.content }}
         />
 

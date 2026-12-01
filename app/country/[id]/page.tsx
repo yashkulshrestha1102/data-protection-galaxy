@@ -43,13 +43,12 @@ export async function generateMetadata({
       description,
       url: `${SITE_URL}/country/${id}`,
       siteName: "Legal Galaxy",
-      images: [{ url: `${SITE_URL}/images/og-cover.jpg`, width: 1200, height: 630 }],
+      // The preview image comes from ./opengraph-image.tsx (law name and country).
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}/images/og-cover.jpg`],
     },
   };
 }

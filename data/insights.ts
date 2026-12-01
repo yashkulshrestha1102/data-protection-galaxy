@@ -1,5 +1,7 @@
 // data/insights.ts
 import { Shield, Globe, Users, Building, Database, Scale, BookOpen } from 'lucide-react';
+import type { GuideFaq, GuideSource } from './guide-content/types';
+import { INSIGHT_UPDATES } from './insight-content';
 
 export interface Insight {
   id: number;
@@ -15,6 +17,10 @@ export interface Insight {
   readTime: string;
   slug: string;
   image?: string;
+  /** Questions and answers shown at the end of the article and used for FAQPage schema. */
+  faqs?: GuideFaq[];
+  /** Numbered references cited in the article as [1], [2]… */
+  sources?: GuideSource[];
 }
 
 const rawInsights: Insight[] = [
@@ -175,27 +181,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Globe',
     title: 'Cross-Border Data Transfer: Mechanisms and Compliance under DPDP Act',
     excerpt: 'Exploring cross-border data transfer mechanisms under India\'s DPDP Act. Understanding adequacy decisions, standard contractual clauses, and binding corporate rules.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The DPDP Act regulates cross-border data transfers to ensure that personal data of Indian individuals is adequately protected when processed outside India.</p>
-      <p>For a detailed breakdown of transfer mechanisms under the new Indian law, read our <a href="/resources/guides/cross-border-data-transfer" class="text-blue-400 hover:text-blue-300 underline">Cross-Border Data Transfer Guide</a>.</p>
-      
-      <h2>Adequacy Decisions</h2>
-      <p>The Indian government may issue adequacy decisions for countries that provide an adequate level of data protection. Transfers to such countries do not require additional safeguards.</p>
-      
-      <h2>Standard Contractual Clauses (SCCs)</h2>
-      <p>SCCs are model contractual clauses approved by the government that provide appropriate safeguards for cross-border data transfers.</p>
-      
-      <h2>Conclusion</h2>
-      <p>Cross-border data transfers are a complex area of the DPDP Act. Organisations must carefully assess their transfer mechanisms and ensure compliance with the applicable requirements.</p>
-
-      <h2>Related Reading</h2>
-      <ul>
-        <li><a href="/cross-border" class="text-blue-400 hover:text-blue-300 underline">Cross-Border Transfer (Core Topic)</a> — Section 16 deep dive</li>
-        <li><a href="/resources/guides/cross-border-data-transfer" class="text-blue-400 hover:text-blue-300 underline">Cross-Border Transfer Guide</a> — Step-by-step compliance</li>
-        <li><a href="/map" class="text-blue-400 hover:text-blue-300 underline">Global Privacy Map</a> — Compare 90+ countries</li>
-      </ul>
-    `,
+    content: '', // full text: data/insight-content/cross-border-data-transfer.ts
     author: 'Shilpi Kulshrestha',
     date: '16 Jul 2026',
     readTime: '7 min read',
@@ -207,23 +193,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Users',
     title: 'Data Subject Rights: A Comprehensive Guide for Data Fiduciaries',
     excerpt: 'Understanding the rights of data principals under the DPDP Act. Right to information, correction and erasure, grievance redressal and nomination.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The DPDP Act grants individuals (data principals) several rights to control their personal data. Data fiduciaries must understand and implement these rights.</p>
-      
-      <h2>Right to Access</h2>
-      <p>Individuals have the right to obtain confirmation about whether their data is being processed, and access to the data along with information about the processing.</p>
-      
-      <h2>Conclusion</h2>
-      <p>Data fiduciaries must implement robust processes to facilitate the exercise of these rights. This includes establishing dedicated teams, providing clear communication channels, and maintaining records of requests.</p>
-
-      <h2>Related Reading</h2>
-      <ul>
-        <li><a href="/rights" class="text-blue-400 hover:text-blue-300 underline">Rights of Data Principals</a> — All 6 core rights explained</li>
-        <li><a href="/data-principal-rights" class="text-blue-400 hover:text-blue-300 underline">Data Rights Request Form</a> — Exercise your rights</li>
-        <li><a href="/grievance-redressal" class="text-blue-400 hover:text-blue-300 underline">Grievance Redressal</a> — How to file a complaint</li>
-      </ul>
-    `,
+    content: '', // full text: data/insight-content/data-subject-rights-guide.ts
     author: 'Rojalin Panda',
     date: '14 Jul 2026',
     readTime: '9 min read',
@@ -235,20 +205,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Building',
     title: 'DPDP Act Compliance: A Practical Guide for Businesses in India',
     excerpt: 'How businesses can build DPDP Act 2023 compliance — notice, consent, security, breach response and governance — ahead of the DPDP Rules implementation.',
-    content: `
-      <h2>Introduction</h2>
-      <p>As the DPDP Act 2023 is implemented, businesses must take proactive steps to ensure compliance. This guide provides a practical roadmap for businesses to achieve compliance.</p>
-      
-      <h2>1. Notice and Consent</h2>
-      <ul>
-        <li>Provide clear and concise privacy notices</li>
-        <li>Obtain valid consent for processing personal data</li>
-        <li>Enable individuals to withdraw consent</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>Compliance is an ongoing process. Businesses must stay informed about regulatory developments and continuously improve their data protection practices.</p>
-    `,
+    content: '', // full text: data/insight-content/dpdp-compliance-guide.ts
     author: 'Rojalin Panda',
     date: '12 Jul 2026',
     readTime: '12 min read',
@@ -312,22 +269,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Shield',
     title: 'Significant Data Fiduciary (SDF) Readiness: DPIA and Audit under DPDP Act',
     excerpt: 'What makes an organisation a Significant Data Fiduciary? Enhanced obligations under Section 10 and Rule 13, India-based DPO, independent auditor, and annual compliance requirements.',
-    content: `
-      <h2>Introduction</h2>
-      <p>Not all data fiduciaries are created equal. The DPDP Act imposes enhanced obligations on certain entities designated as "Significant Data Fiduciaries" (SDFs).</p>
-      
-      <h2>What Makes an Organisation an SDF?</h2>
-      <ul>
-        <li>Volume of personal data processed</li>
-        <li>Type of personal data processed</li>
-        <li>Risk of harm to data principals</li>
-        <li>Geographic reach</li>
-        <li>Sectoral sensitivity</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>SDFs must invest in robust compliance frameworks to meet enhanced obligations. This includes dedicated resources, expert guidance, and ongoing monitoring.</p>
-    `,
+    content: '', // full text: data/insight-content/significant-data-fiduciary-readiness.ts
     author: 'Shilpi Kulshrestha',
     date: '6 Jul 2026',
     readTime: '11 min read',
@@ -339,21 +281,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Shield',
     title: 'Data Protection Officer (DPO) Services in India under the DPDP Act',
     excerpt: 'When the DPDP Act requires a Data Protection Officer, what the role involves, and how organisations can prepare for DPO appointment and responsibilities.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The DPDP Act introduces the role of Data Protection Officer (DPO) for certain data fiduciaries. This article explores the requirements and responsibilities of the DPO.</p>
-      
-      <h2>When is a DPO Required?</h2>
-      <ul>
-        <li>Significant Data Fiduciaries (SDFs)</li>
-        <li>Data fiduciaries with high-volume processing</li>
-        <li>Data fiduciaries processing sensitive data</li>
-        <li>Designated by the Board</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>The DPO plays a critical role in ensuring DPDP Act compliance. Organisations must invest in DPO appointment and support to build a robust data protection framework.</p>
-    `,
+    content: '', // full text: data/insight-content/dpo-services-india.ts
     author: 'Vaibhav Pasrija',
     date: '4 Jul 2026',
     readTime: '5 min read',
@@ -516,7 +444,13 @@ const rawInsights: Insight[] = [
 
 // Newest first, everywhere on the site (home page, insights list, sitemap, llms.txt).
 const toTime = (d: string) => new Date(d).getTime();
-export const insightsData: Insight[] = [...rawInsights].sort(
+// Full-length revisions (data/insight-content) replace the short originals by slug.
+const mergedInsights: Insight[] = rawInsights.map((i) => {
+  const u = INSIGHT_UPDATES[i.slug];
+  return u ? { ...i, ...u, excerpt: u.excerpt ?? i.excerpt } : i;
+});
+
+export const insightsData: Insight[] = [...mergedInsights].sort(
   (a, b) => toTime(b.date) - toTime(a.date) || b.id - a.id
 );
 

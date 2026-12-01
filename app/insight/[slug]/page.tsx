@@ -61,15 +61,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       authors: [insight.author],
       siteName: 'Legal Galaxy',
       locale: 'en_IN',
-      images: [
-        { url: '/images/og-cover.jpg', width: 1200, height: 630, alt: insight.title },
-      ],
+      // The preview image comes from ./opengraph-image.tsx (title of this insight).
     },
     twitter: {
       card: 'summary_large_image',
       title: insight.title,
       description,
-      images: ['/images/og-cover.jpg'],
     },
   };
 }
@@ -107,7 +104,29 @@ export default async function InsightDetailPage({ params }: PageProps) {
     inLanguage: 'en-IN',
     image: `${url}/opengraph-image`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    ...(insight.sources?.length
+      ? {
+          citation: insight.sources.map((s) => ({
+            '@type': 'CreativeWork',
+            name: s.title,
+            url: s.url,
+            publisher: { '@type': 'Organization', name: s.publisher },
+          })),
+        }
+      : {}),
   };
+
+  const faqSchema = insight.faqs?.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: insight.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : null;
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -123,6 +142,7 @@ export default async function InsightDetailPage({ params }: PageProps) {
     <>
       <JsonLd data={articleSchema} />
       <JsonLd data={breadcrumbSchema} />
+      {faqSchema && <JsonLd data={faqSchema} />}
       <InsightDetailClient insight={insight} relatedInsights={relatedInsights} />
     </>
   );

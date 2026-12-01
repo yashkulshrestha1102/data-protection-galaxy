@@ -467,3 +467,92 @@
     }
   }
 }
+
+/* ---------- FAQ list and sources inside article HTML (insights, case studies) ---------- */
+@layer components {
+  .lg-article .lg-faq-list {
+    display: grid;
+    gap: 0.6rem;
+    margin: 1.2em 0 2em;
+  }
+  .lg-article .lg-faq-list details {
+    border: 1px solid var(--lg-line);
+    border-radius: 14px;
+    background: var(--lg-panel);
+    padding: 0.9rem 1.15rem;
+  }
+  .lg-article .lg-faq-list details[open] {
+    border-color: rgba(47, 196, 182, 0.3);
+    background: rgba(47, 196, 182, 0.045);
+  }
+  .lg-article .lg-faq-list summary {
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+    color: var(--lg-ink);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .lg-article .lg-faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+  .lg-article .lg-faq-list summary::after {
+    content: "+";
+    float: right;
+    margin-left: 1rem;
+    color: var(--lg-accent);
+    font-weight: 700;
+  }
+  .lg-article .lg-faq-list details[open] summary::after {
+    content: "–";
+  }
+  .lg-article .lg-faq-list details p {
+    margin: 0.6rem 0 0;
+    font-size: 0.95em;
+    color: var(--lg-body);
+  }
+  .lg-article ol.lg-sources {
+    list-style: none;
+    counter-reset: lgsrc;
+    margin: 1.2em 0 1.5em;
+    padding: 0;
+    display: grid;
+    gap: 0.55rem;
+  }
+  .lg-article ol.lg-sources > li {
+    counter-increment: lgsrc;
+    position: relative;
+    margin: 0;
+    padding: 0.75rem 1rem 0.75rem 3.1rem;
+    border: 1px solid var(--lg-line);
+    border-radius: 12px;
+    background: var(--lg-panel);
+    font-size: 0.9em;
+    line-height: 1.55;
+    scroll-margin-top: 110px;
+  }
+  .lg-article ol.lg-sources > li::before {
+    content: counter(lgsrc);
+    position: absolute;
+    left: 0.9rem;
+    top: 0.75rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #66dccf;
+    background: rgba(47, 196, 182, 0.12);
+  }
+  .lg-article ol.lg-sources > li:target {
+    border-color: rgba(47, 196, 182, 0.5);
+    background: rgba(47, 196, 182, 0.07);
+  }
+  .lg-article ol.lg-sources > li > span {
+    display: block;
+    font-size: 0.85em;
+    color: var(--lg-muted);
+  }
+}

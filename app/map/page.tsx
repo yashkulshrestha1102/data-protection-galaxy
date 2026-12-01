@@ -47,7 +47,21 @@ export default function MapPage() {
     }
   }, [filteredCountries, selectedCountryId]);
 
-  if (!isMounted) return null;
+  // Before the interactive map loads (and for search engines), show the page
+  // heading and intro so the server HTML is never empty.
+  if (!isMounted) {
+    return (
+      <main className="min-h-screen text-white px-4 pb-12 relative overflow-hidden pt-28 md:pt-32">
+        <div className="max-w-[1400px] mx-auto relative z-10">
+          <h1 className="text-3xl md:text-5xl font-bold text-white tracking-tight">Global Privacy Map</h1>
+          <p className="text-gray-400 mt-2 max-w-2xl text-sm md:text-base">
+            Explore data protection laws across <strong className="text-white">{countries.length} jurisdictions</strong>. Compare GDPR, DPDP Act 2023, CCPA, and other global frameworks.
+          </p>
+          <p className="mt-8 text-sm text-gray-400">Loading the interactive map…</p>
+        </div>
+      </main>
+    );
+  }
 
   const regions = ['All', ...getRegions()];
   const levels = ['All', ...getLevels()];

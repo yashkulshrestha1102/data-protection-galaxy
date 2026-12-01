@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     url: "/privacy-policy",
     siteName: "Legal Galaxy",
     locale: "en_IN",
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "Legal Galaxy" }],
   },
 };
 

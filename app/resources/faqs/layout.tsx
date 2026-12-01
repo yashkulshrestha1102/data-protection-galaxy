@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   "Answers to the most common questions about DPDP Act 2023 — data principals, data fiduciaries, penalties, DPIAs, consent managers and more.",
     url: "/resources/faqs",
     type: "website",
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "DPDP Act 2023 FAQs — Legal Galaxy" }],
   },
 };
 

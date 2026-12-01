@@ -38,3 +38,26 @@ export const readTimeOf = (html: string) => {
   const words = html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   return `${Math.max(3, Math.round(words / 200))} min read`;
 };
+
+/** Visible "Frequently asked questions" block (kept in sync with FAQPage schema). */
+export const faqSection = (faqs: { q: string; a: string }[], id = "faqs") =>
+  faqs.length
+    ? `<h2 id="${id}">Frequently asked questions</h2><div class="lg-faq-list">${faqs
+        .map((f) => `<details><summary>${f.q}</summary><p>${f.a}</p></details>`)
+        .join("")}</div>`
+    : "";
+
+/** Visible numbered "Sources & references" list; entries get id="src-N" for the [N] citations. */
+export const sourcesSection = (sources: { title: string; publisher: string; url: string }[], id = "sources") =>
+  sources.length
+    ? `<h2 id="${id}">Sources &amp; references</h2><ol class="lg-sources">${sources
+        .map(
+          (s, i) =>
+            `<li id="src-${i + 1}"><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title}</a><span>${s.publisher}</span></li>`
+        )
+        .join("")}</ol>`
+    : "";
+
+/** Short note shown at the top of illustrative case studies. */
+export const illustrativeNote = () =>
+  `<p class="lg-source-note"><em>Illustrative scenario: this case study is a composite example prepared for learning. It is not a report of a specific real company or incident.</em></p>`;

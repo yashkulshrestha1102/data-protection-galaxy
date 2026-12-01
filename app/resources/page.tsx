@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export default function ResourcesPage() {
   const resources = [
+    {
+      icon: BookOpen,
+      title: 'Privacy Guides',
+      description: 'In-depth guides to the DPDP Act, GDPR, CCPA, cross-border transfers, DPIAs and the DPO role, with official sources.',
+      slug: 'guides'
+    },
+    {
+      icon: FileText,
+      title: 'Insights',
+      description: 'Analysis of new rules, Board developments and practical compliance questions.',
+      slug: '/insight'
+    },
     { 
       icon: FileText, 
       title: 'Guidelines & Circulars', 
@@ -82,7 +94,22 @@ export default function ResourcesPage() {
         </Link>
 
         <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Resources</h1>
-        <p className="text-gray-300 text-lg max-w-3xl mb-12">Essential resources for data protection compliance under the DPDP Act 2023.</p>
+        <p className="text-gray-300 text-lg max-w-3xl mb-4">Essential resources for data protection compliance under the DPDP Act 2023.</p>
+        <p className="text-gray-400 max-w-3xl mb-4 leading-relaxed">
+          Everything here is free. Start with the{" "}
+          <Link href="/resources/guides/dpdpa-2023-complete-guide" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">DPDP Act 2023 complete guide</Link>
+          {" "}for the law in one place, check your readiness with the{" "}
+          <Link href="/scorecard" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">DPDPA readiness assessment</Link>
+          , and look up any term in the{" "}
+          <Link href="/glossary" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">glossary</Link>.
+          Our guides and insights cite the official Act, the DPDP Rules 2025 and regulator publications, and are reviewed when the law changes.
+        </p>
+        <p className="text-gray-400 max-w-3xl mb-12 leading-relaxed">
+          Teams can learn the Act lesson by lesson in the free{" "}
+          <Link href="/certificate-course" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">DPDPA certificate course</Link>
+          , and compliance leads can draft notices and policies with the{" "}
+          <Link href="/generator" className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">document generator</Link>.
+        </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {resources.map((item, index) => {
