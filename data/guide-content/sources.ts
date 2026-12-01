@@ -3,6 +3,16 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  labourCodes: {
+    title: "New labour codes implemented across the country effective 21 November 2025",
+    publisher: "EY India Tax Alerts",
+    url: "https://www.ey.com/en_in/technical/alerts-hub/2025/11/new-labour-codes-implemented-across-the-country-effective-21-november-2025",
+  },
+  msmeLimits2025: {
+    title: "Revised MSME classification — investment and turnover limits (S.O. 1364(E), 21 March 2025)",
+    publisher: "Taxmann",
+    url: "https://www.taxmann.com/post/blog/revised-msme-classification",
+  },
   recordRetention: {
     title: "Maintenance of records — an analysis of various laws (Companies Act, Income-tax Rules, CGST Act)",
     publisher: "Mondaq / MetaLegal",

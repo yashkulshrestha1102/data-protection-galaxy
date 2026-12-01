@@ -167,12 +167,19 @@
   }
 
   .lg-article blockquote:not(.not-prose *) {
-    margin: 1.8em 0;
-    padding: 0.4em 0 0.4em 1.2em;
+    margin: 1.4em 0;
+    padding: 1rem 1.2rem;
     border-left: 3px solid var(--lg-accent);
+    border-radius: 0 12px 12px 0;
+    background: var(--lg-panel);
     color: #dbe2ea;
-    font-family: var(--lg-serif);
-    font-style: italic;
+    font-size: 0.95em;
+  }
+  .lg-article blockquote:not(.not-prose *) p {
+    margin: 0 0 0.6em;
+  }
+  .lg-article blockquote:not(.not-prose *) p:last-child {
+    margin-bottom: 0;
   }
 
   .lg-article code:not(.not-prose *) {
