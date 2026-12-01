@@ -3,6 +3,11 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  darkPatternsMondaq: {
+    title: "CCPA issues Guidelines for Prevention and Regulation of Dark Patterns, 2023 — effective 30 November 2023",
+    publisher: "Mondaq",
+    url: "https://www.mondaq.com/india/consumer-trading-unfair-trading/1398262/ccpa-issues-guidelines-for-prevention-and-regulation-of-dark-patterns-2023-effective-30-november-2023",
+  },
   labourCodes: {
     title: "New labour codes implemented across the country effective 21 November 2025",
     publisher: "EY India Tax Alerts",
