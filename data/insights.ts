@@ -319,6 +319,150 @@ const rawInsights: Insight[] = [
     readTime: '5 min read',
     slug: 'data-protection-board-portal-launch-2026'
   },
+  {
+    id: 15,
+    category: 'Compliance',
+    categoryIcon: 'Building',
+    title: 'ROPA under the DPDP Act: Do You Need a Record of Processing?',
+    excerpt: '', // set in data/insight-content/ropa-under-dpdp-act.ts
+    content: '', // full text: data/insight-content/ropa-under-dpdp-act.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'ropa-under-dpdp-act'
+  },
+  {
+    id: 16,
+    category: 'Compliance',
+    categoryIcon: 'Users',
+    title: 'Employee Data under the DPDP Act: A Guide for HR Teams',
+    excerpt: '', // set in data/insight-content/employee-data-dpdp-act.ts
+    content: '', // full text: data/insight-content/employee-data-dpdp-act.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'employee-data-dpdp-act'
+  },
+  {
+    id: 17,
+    category: 'Compliance',
+    categoryIcon: 'Shield',
+    title: 'Cookie Consent under the DPDP Act: Do Indian Websites Need a Banner?',
+    excerpt: '', // set in data/insight-content/cookie-consent-dpdp-act.ts
+    content: '', // full text: data/insight-content/cookie-consent-dpdp-act.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'cookie-consent-dpdp-act'
+  },
+  {
+    id: 18,
+    category: 'Compliance',
+    categoryIcon: 'Users',
+    title: 'SMS, WhatsApp and Email Marketing under the DPDP Act',
+    excerpt: '', // set in data/insight-content/marketing-consent-dpdp-act.ts
+    content: '', // full text: data/insight-content/marketing-consent-dpdp-act.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'marketing-consent-dpdp-act'
+  },
+  {
+    id: 19,
+    category: 'Sector-Specific',
+    categoryIcon: 'Database',
+    title: 'EdTech and Children\'s Data under the DPDP Act: A Compliance Playbook',
+    excerpt: '', // set in data/insight-content/edtech-childrens-data-dpdp.ts
+    content: '', // full text: data/insight-content/edtech-childrens-data-dpdp.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'edtech-childrens-data-dpdp'
+  },
+  {
+    id: 20,
+    category: 'DPDP Act',
+    categoryIcon: 'Shield',
+    title: 'Consent Managers in India: How They Work under the DPDP Act',
+    excerpt: '', // set in data/insight-content/consent-managers-india.ts
+    content: '', // full text: data/insight-content/consent-managers-india.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'consent-managers-india'
+  },
+  {
+    id: 21,
+    category: 'Compliance',
+    categoryIcon: 'Building',
+    title: 'Choosing a Consent Management Platform for the DPDP Act',
+    excerpt: '', // set in data/insight-content/consent-management-platform-dpdp.ts
+    content: '', // full text: data/insight-content/consent-management-platform-dpdp.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'consent-management-platform-dpdp'
+  },
+  {
+    id: 22,
+    category: 'Data Rights',
+    categoryIcon: 'Users',
+    title: 'Grievance Officer vs DPO vs Contact Person: Who Do You Need in India?',
+    excerpt: '', // set in data/insight-content/grievance-officer-dpo-india.ts
+    content: '', // full text: data/insight-content/grievance-officer-dpo-india.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'grievance-officer-dpo-india'
+  },
+  {
+    id: 23,
+    category: 'Compliance',
+    categoryIcon: 'Building',
+    title: 'Data Processing Agreements under the DPDP Act: Clause Checklist',
+    excerpt: '', // set in data/insight-content/data-processing-agreement-dpdp.ts
+    content: '', // full text: data/insight-content/data-processing-agreement-dpdp.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'data-processing-agreement-dpdp'
+  },
+  {
+    id: 24,
+    category: 'Compliance',
+    categoryIcon: 'Database',
+    title: 'SaaS Companies under the DPDP Act: Data Fiduciary or Data Processor?',
+    excerpt: '', // set in data/insight-content/saas-data-fiduciary-or-processor.ts
+    content: '', // full text: data/insight-content/saas-data-fiduciary-or-processor.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'saas-data-fiduciary-or-processor'
+  },
+  {
+    id: 25,
+    category: 'DPDP Act',
+    categoryIcon: 'Scale',
+    title: 'From IT Act SPDI Rules to the DPDP Act: What Changes in 2027',
+    excerpt: '', // set in data/insight-content/it-act-spdi-rules-to-dpdp-act.ts
+    content: '', // full text: data/insight-content/it-act-spdi-rules-to-dpdp-act.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'it-act-spdi-rules-to-dpdp-act'
+  },
+  {
+    id: 26,
+    category: 'Compliance',
+    categoryIcon: 'Building',
+    title: 'DPDP Act Compliance for Startups and Small Businesses',
+    excerpt: '', // set in data/insight-content/dpdp-compliance-startups-smes.ts
+    content: '', // full text: data/insight-content/dpdp-compliance-startups-smes.ts
+    author: 'Legal Galaxy Editorial Team',
+    date: '1 Dec 2026',
+    readTime: '',
+    slug: 'dpdp-compliance-startups-smes'
+  },
 ];
 
 // Newest first, everywhere on the site (home page, insights list, sitemap, llms.txt).

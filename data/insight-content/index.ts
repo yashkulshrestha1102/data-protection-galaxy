@@ -13,6 +13,18 @@ import { aiAndDataProtection } from "./ai-and-data-protection";
 import { clickWrapConsent } from "./click-wrap-agreements-consent";
 import { globalLaws } from "./global-data-protection-laws";
 import { breachResponse } from "./data-breach-response-dpdp";
+import { ropaDpdp } from "./ropa-under-dpdp-act";
+import { employeeData } from "./employee-data-dpdp-act";
+import { cookieConsent } from "./cookie-consent-dpdp-act";
+import { marketingConsent } from "./marketing-consent-dpdp-act";
+import { edtechChildren } from "./edtech-childrens-data-dpdp";
+import { consentManagers } from "./consent-managers-india";
+import { cmpSelection } from "./consent-management-platform-dpdp";
+import { grievanceOfficer } from "./grievance-officer-dpo-india";
+import { dpaChecklist } from "./data-processing-agreement-dpdp";
+import { saasRoles } from "./saas-data-fiduciary-or-processor";
+import { itActTransition } from "./it-act-spdi-rules-to-dpdp-act";
+import { startupsSmes } from "./dpdp-compliance-startups-smes";
 
 export const INSIGHT_UPDATES: Record<string, InsightUpdate> = {
   "dpdp-compliance-guide": dpdpComplianceGuide,
@@ -26,4 +38,16 @@ export const INSIGHT_UPDATES: Record<string, InsightUpdate> = {
   "click-wrap-agreements-consent": clickWrapConsent,
   "global-data-protection-laws": globalLaws,
   "data-breach-response-dpdp": breachResponse,
+  "ropa-under-dpdp-act": ropaDpdp,
+  "employee-data-dpdp-act": employeeData,
+  "cookie-consent-dpdp-act": cookieConsent,
+  "marketing-consent-dpdp-act": marketingConsent,
+  "edtech-childrens-data-dpdp": edtechChildren,
+  "consent-managers-india": consentManagers,
+  "consent-management-platform-dpdp": cmpSelection,
+  "grievance-officer-dpo-india": grievanceOfficer,
+  "data-processing-agreement-dpdp": dpaChecklist,
+  "saas-data-fiduciary-or-processor": saasRoles,
+  "it-act-spdi-rules-to-dpdp-act": itActTransition,
+  "dpdp-compliance-startups-smes": startupsSmes,
 };

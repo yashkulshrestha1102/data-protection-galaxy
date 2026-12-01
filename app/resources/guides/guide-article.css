@@ -8,9 +8,9 @@
 @layer components {
   .lg-guide {
     --lg-ink: #f8fafc;
-    --lg-body: #c3c9d2;
-    --lg-muted: #8b94a3;
-    --lg-faint: #5d6675;
+    --lg-body: #d3d9e1;
+    --lg-muted: #a3acba;
+    --lg-faint: #939cab;
     --lg-line: rgba(255, 255, 255, 0.08);
     --lg-panel: rgba(255, 255, 255, 0.025);
     --lg-accent: #2fc4b6;

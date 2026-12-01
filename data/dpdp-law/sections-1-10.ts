@@ -373,6 +373,7 @@ ${callout("warn", "Highest penalties in the Act", "<p>Failing to take reasonable
     ],
     meaning: `
 <p>Section 9 is one of the toughest children's-data rules anywhere, because "child" means anyone under 18 (section 2(f)).</p>
+<p class="lg-source-note">The DPDP (Removal of Difficulties) Order, 2026 (S.O. 5458(E), 5 October 2026) inserted the word "of" in sub-section (1), so it now refers to personal data "of a child or of a person with disability", making clear that verifiable consent applies to each group separately.</p>
 <p><strong>Verifiable parental consent.</strong> Rule 10 explains how: the Data Fiduciary must check that the person consenting is an identifiable adult, using identity and age details it already holds, or details or a virtual token from an authorised entity such as a DigiLocker service provider. Rule 11 sets a parallel process for lawful guardians of persons with disability.</p>
 <p><strong>Absolute bans.</strong> Tracking, behavioural monitoring and targeted advertising directed at children are prohibited, and so is any processing likely to harm a child's well-being.</p>
 <p><strong>Exemptions.</strong> Rule 12 and the Fourth Schedule switch off sub-sections (1) and (3) in defined cases:</p>
@@ -412,7 +413,7 @@ ${table(
       "(1) The Central Government may notify any Data Fiduciary or class of Data Fiduciaries as a Significant Data Fiduciary, on an assessment of relevant factors including (a) the volume and sensitivity of personal data processed, (b) risk to the rights of Data Principals, (c) potential impact on the sovereignty and integrity of India, (d) risk to electoral democracy, (e) security of the State, and (f) public order.",
       "(2)(a) A Significant Data Fiduciary must appoint a Data Protection Officer who represents it under the Act, is based in India, is responsible to its Board of Directors or similar governing body, and is the point of contact for grievance redressal.",
       "(2)(b) It must appoint an independent data auditor to carry out a data audit evaluating its compliance.",
-      "(2)(c) It must undertake (i) periodic Data Protection Impact Assessments — describing the rights of Data Principals and the purpose of processing, and assessing and managing the risk — (ii) periodic audits, and (iii) other prescribed measures.",
+      "(2)(c) It must undertake (i) periodic Data Protection Impact Assessments — describing the rights of Data Principals and the purpose of processing, and assessing and managing the risk — (ii) periodic data audits, and (iii) other prescribed measures.",
     ],
     meaning: `
 <p>Not every company is a Significant Data Fiduciary (SDF). The status arises only when the Central Government notifies a company or a class of companies. We found no such notification published as of December 2026; check the e-Gazette for the latest position.</p>
@@ -428,6 +429,7 @@ ${table(
   ],
   "What a Significant Data Fiduciary must do"
 )}
+<p class="lg-source-note">The DPDP (Removal of Difficulties) Order, 2026 (S.O. 5458(E), 5 October 2026) replaced "audit" with "data audit" in section 10(2)(c)(ii), aligning it with the independent data auditor in section 10(2)(b).</p>
 <p>Large platforms, banks, telecom operators, health networks and companies handling large volumes of sensitive data should plan as if they may be notified: the factors in section 10(1) point to them, and the Seventh Schedule to the Rules lets the Government call for information to assess SDF status.</p>`,
     rules: [13, 23],
     related: [2, 8, 33],

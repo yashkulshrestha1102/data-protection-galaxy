@@ -92,7 +92,9 @@ export default async function InsightDetailPage({ params }: PageProps) {
     description: truncate(insight.excerpt),
     author: isShilpi
       ? { '@type': 'Person', "@id": authorId("shilpi-kulshrestha"), name: defaultAuthor.name, url: `${SITE_URL}/authors/${defaultAuthor.id}` }
-      : { '@type': 'Person', name: insight.author.trim(), worksFor: { '@id': ORG_ID } },
+      : /editorial team/i.test(insight.author)
+        ? { '@type': 'Organization', '@id': ORG_ID, name: 'Legal Galaxy' }
+        : { '@type': 'Person', name: insight.author.trim(), worksFor: { '@id': ORG_ID } },
     publisher: {
       '@type': 'Organization',
       "@id": ORG_ID,

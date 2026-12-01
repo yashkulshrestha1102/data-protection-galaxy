@@ -3,6 +3,41 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  trai2025: {
+    title: "TRAI amends the Telecom Commercial Communications Customer Preference Regulations, 2018 (Press Release No. 11/2025, 12 February 2025)",
+    publisher: "Telecom Regulatory Authority of India (TRAI)",
+    url: "https://cms.trai.gov.in/sites/default/files/2025-02/PR_No.11of2025.pdf",
+  },
+  itRules2022: {
+    title: "Government amends the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 — summary of the October 2022 amendment",
+    publisher: "AZB & Partners",
+    url: "https://www.azbpartners.com/bank/government-amends-intermediary-rules/",
+  },
+  ecomRules: {
+    title: "Stricter regulations on e-commerce — the Consumer Protection (E-Commerce) Rules, 2020",
+    publisher: "Khaitan & Co",
+    url: "https://khaitanco.com/thought-leaderships/Stricter-Regulations-on-E-Commerce-The-Consumer-Protection-E-Commerce-Rules-2020",
+  },
+  dpiitStartup2026: {
+    title: "DPIIT revises the startup definition and introduces a deep tech framework (G.S.R. 108(E), 4 February 2026)",
+    publisher: "Taxmann",
+    url: "https://www.taxmann.com/post/blog/dpiit-revises-startup-definition-introduces-deep-tech-framework/",
+  },
+  rodOrder2026: {
+    title: "Digital Personal Data Protection (Removal of Difficulties) Order, 2026 — S.O. 5458(E)",
+    publisher: "Gazette of India, Ministry of Electronics and Information Technology",
+    url: "https://egazette.gov.in/WriteReadData/2026/276885.pdf",
+  },
+  dpbiPortal: {
+    title: "Data Protection Board of India — official portal",
+    publisher: "Data Protection Board of India",
+    url: "https://dpbi.gov.in/",
+  },
+  whatsappPolicy: {
+    title: "WhatsApp Business Messaging Policy",
+    publisher: "WhatsApp (Meta)",
+    url: "https://business.whatsapp.com/policy",
+  },
   dpdpAct: {
     title: "Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023)",
     publisher: "Ministry of Electronics and Information Technology (MeitY), Government of India",

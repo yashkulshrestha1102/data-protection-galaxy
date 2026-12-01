@@ -23,7 +23,7 @@ export const SECTIONS_18_44: ActSection[] = [
     ],
     meaning: `
 <p>The Data Protection Board of India is the body that enforces the DPDP Act. It is not a regulator in the full sense — it does not issue codes or guidance under the Act — but an adjudicating body that handles breach intimations and complaints, runs inquiries, issues directions and imposes penalties (section 27).</p>
-<p>Section 18 came into force on 13 November 2025, so the Board could be set up before the main duties start in May 2027. As a body corporate it can hold property, sign contracts and be a party to court cases in its own name.</p>
+<p>Section 18 came into force on 13 November 2025, and the Government established the Board the same day by notification G.S.R. 844(E), with its headquarters in the National Capital Region. The Board's portal, <a href="https://dpbi.gov.in/" target="_blank" rel="noopener noreferrer">dpbi.gov.in</a>, went live on 13 November 2026 with Consent Manager registration. As a body corporate it can hold property, sign contracts and be a party to court cases in its own name.</p>
 <p>Its independence is addressed in section 28(1), and its members' appointment, pay and removal in sections 19 to 22 and Rules 17 and 18.</p>`,
     related: [19, 27, 28],
     rules: [17],
@@ -47,7 +47,7 @@ export const SECTIONS_18_44: ActSection[] = [
       "(3) Each must be a person of ability, integrity and standing with special knowledge or practical experience in data governance, administration or implementation of laws on social or consumer protection, dispute resolution, information and communication technology, the digital economy, law, regulation or techno-regulation, or another field useful to the Board; at least one must be an expert in law.",
     ],
     meaning: `
-<p>The Act leaves the Board's size to the Government. The Government announced in November 2025 that the Board will have four Members.</p>
+<p>The Act leaves the Board's size to the Government. Notification G.S.R. 845(E) of 13 November 2025 fixed it at four Members; the Chairperson is a separate post, so MeitY's recruitment in 2026 sought one Chairperson and four Members. No appointments had been announced as of mid-November 2026.</p>
 <p>Rule 17 sets the selection process: a Search-cum-Selection Committee chaired by the Cabinet Secretary recommends the Chairperson, and one chaired by the MeitY Secretary recommends other Members. Each committee includes the Secretary of the Department of Legal Affairs and two experts; the Government appoints after considering the recommendations.</p>
 <p>The mix of skills in sub-section (3) reflects the Board's work: technical breach analysis, consumer-protection style complaints, and legal adjudication.</p>`,
     rules: [17],
@@ -55,7 +55,7 @@ export const SECTIONS_18_44: ActSection[] = [
     gdpr: "Article 53 (general conditions for members of the supervisory authority).",
     links: boardLinks,
     faqs: [
-      { q: "How many members does the Data Protection Board have?", a: "The Act leaves it to the Central Government. The Government announced in November 2025 that the Board will have four Members, including the Chairperson." },
+      { q: "How many members does the Data Protection Board have?", a: "Four Members, fixed by notification G.S.R. 845(E) of 13 November 2025, in addition to the Chairperson. Recruitment for the posts began in 2026." },
       { q: "Who selects the Board's Chairperson?", a: "A Search-cum-Selection Committee chaired by the Cabinet Secretary recommends the Chairperson, and the Central Government appoints (Rule 17)." },
     ],
   },
@@ -627,7 +627,7 @@ ${table(["Schedule item", "Maximum today", "Highest possible by notification"], 
     ],
     meaning: `
 <p>A "removal of difficulties" order is a limited tool for fixing practical problems in implementation. It must be consistent with the Act, so it cannot rewrite substantive duties, and the power lapses three years after commencement.</p>
-<p>Read our note on the <a href="/insight/dpdp-removal-of-difficulties-order-2026">Removal of Difficulties Order, 2026</a> for how the power has been used.</p>`,
+<p>The power has been used once so far: the DPDP (Removal of Difficulties) Order, 2026 (S.O. 5458(E), 5 October 2026) made two small wording changes — inserting "of" in section 9(1) and replacing "audit" with "data audit" in section 10(2)(c)(ii). Read our note on the <a href="/insight/dpdp-removal-of-difficulties-order-2026">Removal of Difficulties Order, 2026</a>.</p>`,
     related: [1, 40],
     links: [{ href: "/insight/dpdp-removal-of-difficulties-order-2026", label: "DPDP Removal of Difficulties Order, 2026" }],
     faqs: [
