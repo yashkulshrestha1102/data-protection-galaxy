@@ -576,4 +576,24 @@
     color: var(--lg-accent, #2fc4b6);
     margin-right: 0.25rem;
   }
+
+  /* Code / template blocks: wrap long lines so they never overflow on phones */
+  .lg-article pre:not(.not-prose *) {
+    margin: 1.2em 0 1.6em;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--lg-line);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 0.82em;
+    line-height: 1.7;
+  }
+  .lg-article pre:not(.not-prose *) code {
+    padding: 0;
+    background: none;
+    border: 0;
+    font-size: inherit;
+    white-space: inherit;
+  }
 }

@@ -3,6 +3,11 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  recordRetention: {
+    title: "Maintenance of records — an analysis of various laws (Companies Act, Income-tax Rules, CGST Act)",
+    publisher: "Mondaq / MetaLegal",
+    url: "https://www.mondaq.com/india/corporate-and-company-law/1326204/maintenance-of-records-an-analysis-of-various-laws",
+  },
   trai2025: {
     title: "TRAI amends the Telecom Commercial Communications Customer Preference Regulations, 2018 (Press Release No. 11/2025, 12 February 2025)",
     publisher: "Telecom Regulatory Authority of India (TRAI)",
