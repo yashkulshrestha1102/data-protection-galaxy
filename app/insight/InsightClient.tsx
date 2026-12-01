@@ -1,7 +1,6 @@
 "use client";
 import { insightsData } from "@/data/insights";
 import { useState, useEffect } from "react";
-import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -57,12 +56,10 @@ interface InsightCardProps {
 }
 
 const InsightCard = ({ insight }: InsightCardProps) => {
-  const router = useRouter();
   const Icon = iconMap[insight.categoryIcon] || Shield;
 
   return (
     <motion.div
-      onClick={() => router.push(`/insight/${insight.slug}`)}
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       whileHover={{
@@ -70,8 +67,9 @@ const InsightCard = ({ insight }: InsightCardProps) => {
         boxShadow: "0 20px 60px rgba(139, 92, 246, 0.15)",
       }}
       transition={{ duration: 0.3 }}
-      className="group relative bg-white/10 border border-white/20 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300 cursor-pointer"
+      className="group relative bg-white/10 border border-white/20 backdrop-blur-sm rounded-2xl hover:bg-white/20 transition-all duration-300"
     >
+      <Link href={`/insight/${insight.slug}`} className="block h-full p-6">
       {/* Category Tag */}
       <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/20 border border-blue-500/30 text-xs font-semibold text-blue-400 mb-4">
         <Icon className="w-3.5 h-3.5" />
@@ -99,6 +97,7 @@ const InsightCard = ({ insight }: InsightCardProps) => {
           {insight.date}
         </span>
       </div>
+      </Link>
     </motion.div>
   );
 };
