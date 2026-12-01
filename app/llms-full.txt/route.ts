@@ -15,6 +15,7 @@ import {
 } from '@/data/page-faqs'
 import { SITE_URL } from '@/lib/constants'
 import { OFFICIAL_SOURCES } from '@/lib/seo'
+import { ACT_SECTIONS, RULES, PHASE_LABEL, sectionHref, ruleHref } from '@/data/dpdp-law'
 
 export const dynamic = 'force-static'
 
@@ -84,6 +85,24 @@ This content is for educational/informational purposes only and does not constit
   for (const cs of caseStudiesData) {
     parts.push(
       `## ${cs.title}\nURL: ${SITE_URL}/resources/case-studies/${cs.slug}\nIndustry: ${cs.industry} · Date: ${cs.date}\n\n${cs.description}\n\n${toText(cs.content)}`,
+    )
+  }
+
+  parts.push('# DPDP Act 2023, section by section')
+  for (const x of ACT_SECTIONS) {
+    parts.push(
+      `## Section ${x.n} DPDP Act 2023: ${x.heading}\nURL: ${SITE_URL}${sectionHref(x.n)}\nStatus: ${PHASE_LABEL[x.phase]}${x.phaseNote ? `. ${x.phaseNote}` : ''}\n\n${x.summary}\n\nWhat it says (plain-English summary):\n${x.text.map((t) => `- ${toText(t)}`).join('\n')}\n\n${toText(x.meaning)}` +
+        (x.penalty ? `\n\nPenalty: ${x.penalty}` : '') +
+        `\n\nFrequently asked questions:\n${x.faqs.map((f) => `Q: ${f.q}\nA: ${f.a}`).join('\n\n')}`,
+    )
+  }
+
+  parts.push('# DPDP Rules 2025, rule by rule')
+  for (const r of RULES) {
+    parts.push(
+      `## Rule ${r.n} DPDP Rules 2025: ${r.heading}\nURL: ${SITE_URL}${ruleHref(r.n)}\nStatus: ${PHASE_LABEL[r.phase]} · Carries out section(s) ${r.sections.join(', ')} of the Act\n\n${r.summary}\n\nWhat it says (plain-English summary):\n${r.text.map((t) => `- ${toText(t)}`).join('\n')}\n\n${toText(r.meaning)}` +
+        (r.schedule ? `\n\n${toText(r.schedule)}` : '') +
+        `\n\nFrequently asked questions:\n${r.faqs.map((f) => `Q: ${f.q}\nA: ${f.a}`).join('\n\n')}`,
     )
   }
 

@@ -5,6 +5,7 @@ import { guidesData } from '@/data/guides'
 import { caseStudiesData } from '@/data/case-studies'
 import { countries } from '@/data/countries'
 import { fullModulesData } from '@/data/modules'
+import { ACT_SECTIONS, RULES, LAW_REVIEWED_ISO, sectionHref, ruleHref } from '@/data/dpdp-law'
 
 import { SITE_URL } from "@/lib/constants";
 
@@ -41,6 +42,7 @@ const staticPaths = [
   '/obligations',
   '/penalties',
   '/provisions',
+  '/dpdp-rules',
   '/lawful-processing',
   '/cross-border',
   '/compare',
@@ -99,8 +101,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
   )
 
+  // Section-by-section DPDP Act and rule-by-rule DPDP Rules
+  const lawUpdated = new Date(LAW_REVIEWED_ISO)
+  const lawPages = [
+    ...ACT_SECTIONS.map((x) => ({ url: `${SITE_URL}${sectionHref(x.n)}`, lastModified: lawUpdated })),
+    ...RULES.map((x) => ({ url: `${SITE_URL}${ruleHref(x.n)}`, lastModified: lawUpdated })),
+  ]
+
   return [
     ...staticPages,
+    ...lawPages,
     ...insightPages,
     ...guidePages,
     ...caseStudyPages,

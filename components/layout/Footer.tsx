@@ -55,6 +55,8 @@ const DPDP_TOPICS = [
   { href: '/cross-border', title: 'Cross-Border Transfers' },
   { href: '/board', title: 'Data Protection Board' },
   { href: '/provisions', title: 'Key Provisions' },
+  { href: '/provisions#all-sections', title: 'DPDP Act Section by Section' },
+  { href: '/dpdp-rules', title: 'DPDP Rules 2025' },
 ];
 
 export function Footer() {

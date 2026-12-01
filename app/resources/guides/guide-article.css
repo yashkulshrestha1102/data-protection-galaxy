@@ -128,7 +128,7 @@
 
   /* lists */
   .lg-article ul:not(.not-prose *):not(.lg-checklist),
-  .lg-article ol:not(.not-prose *):not(.lg-steps) {
+  .lg-article ol:not(.not-prose *):not(.lg-steps):not(.lg-clauses):not(.lg-sources) {
     margin: 0 0 1.5em;
     padding-left: 1.4em;
   }
@@ -150,10 +150,10 @@
     background: var(--lg-accent-2);
     box-shadow: 0 0 0 3px rgba(70, 208, 155, 0.12);
   }
-  .lg-article ol:not(.not-prose *):not(.lg-steps) {
+  .lg-article ol:not(.not-prose *):not(.lg-steps):not(.lg-clauses):not(.lg-sources) {
     list-style: decimal;
   }
-  .lg-article ol:not(.not-prose *):not(.lg-steps) > li::marker {
+  .lg-article ol:not(.not-prose *):not(.lg-steps):not(.lg-clauses):not(.lg-sources) > li::marker {
     color: var(--lg-accent);
     font-weight: 600;
     font-variant-numeric: tabular-nums;
@@ -554,5 +554,26 @@
     display: block;
     font-size: 0.85em;
     color: var(--lg-muted);
+  }
+
+  /* Clause-by-clause summaries on DPDP Act section and DPDP Rule pages */
+  .lg-article ol.lg-clauses {
+    list-style: none;
+    margin: 1em 0 1.2em;
+    padding: 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .lg-article ol.lg-clauses > li {
+    margin: 0;
+    padding: 0.8rem 1rem;
+    border-left: 3px solid var(--lg-accent, #2fc4b6);
+    border-radius: 0 10px 10px 0;
+    background: var(--lg-panel);
+    line-height: 1.65;
+  }
+  .lg-article ol.lg-clauses > li strong {
+    color: var(--lg-accent, #2fc4b6);
+    margin-right: 0.25rem;
   }
 }

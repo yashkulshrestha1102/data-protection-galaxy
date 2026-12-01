@@ -21,6 +21,8 @@ export async function GET() {
 - [Cross-Border Data Transfer](${SITE_URL}/cross-border): Section 16 blacklist approach, comparison with GDPR, sectoral localisation (RBI, IRDAI, SEBI), and real-world scenarios.
 - [Lawful Processing](${SITE_URL}/lawful-processing): The two lawful bases — consent (Section 6) and legitimate uses (Section 7). Includes Consent Manager framework.
 - [Key Provisions of DPDPA](${SITE_URL}/provisions): Chapter-wise overview of the 44 sections of the DPDP Act, 2023.
+- [DPDP Act section by section](${SITE_URL}/provisions#all-sections): One page for each of the 44 sections, e.g. ${SITE_URL}/dpdpa-act/section-8 (general obligations of Data Fiduciary).
+- [DPDP Rules 2025, rule by rule](${SITE_URL}/dpdp-rules): All 23 rules with commencement dates and a section-to-rule map, e.g. ${SITE_URL}/dpdp-rules/rule-7 (breach intimation).
 
 ## Free Tools
 

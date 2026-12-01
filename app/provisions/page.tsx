@@ -30,6 +30,7 @@ import {
 
 import { PROVISIONS_FAQS } from '@/data/page-faqs';
 import { SourceNote } from "@/components/seo/SourceNote";
+import { ActSectionIndex } from "@/components/law/LawIndex";
 
 const LAST_UPDATED = 'November 2026';
 
@@ -367,6 +368,9 @@ export default function ProvisionsPage() {
             })}
           </div>
         </section>
+
+        {/* ===== EVERY SECTION, ONE PAGE EACH ===== */}
+        <ActSectionIndex />
 
         {/* ===== SECTION 1: INTRODUCTION ===== */}
         <section className="mb-16">
