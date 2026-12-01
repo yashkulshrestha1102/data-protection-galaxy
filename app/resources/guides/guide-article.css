@@ -27,7 +27,7 @@
   .lg-article {
     color: var(--lg-body);
     font-size: 1.0625rem;
-    line-height: 1.85;
+    line-height: 1.65;
     letter-spacing: 0.002em;
     font-feature-settings: "kern", "liga", "calt";
     text-rendering: optimizeLegibility;
@@ -44,7 +44,7 @@
   }
 
   .lg-article p:not(.not-prose *) {
-    margin: 0 0 1.35em;
+    margin: 0 0 0.95em;
   }
 
   .lg-article .lg-lead {
@@ -63,8 +63,8 @@
     line-height: 1.25;
     letter-spacing: -0.01em;
     color: var(--lg-ink);
-    margin: 3.2rem 0 1.1rem;
-    padding-top: 2.4rem;
+    margin: 2.4rem 0 0.8rem;
+    padding-top: 1.6rem;
     border-top: 1px solid var(--lg-line);
     scroll-margin-top: 110px;
   }
@@ -94,7 +94,7 @@
     line-height: 1.4;
     letter-spacing: -0.005em;
     color: #eef2f6;
-    margin: 2.1rem 0 0.7rem;
+    margin: 1.6rem 0 0.5rem;
     scroll-margin-top: 110px;
   }
 
@@ -129,7 +129,7 @@
   /* lists */
   .lg-article ul:not(.not-prose *):not(.lg-checklist),
   .lg-article ol:not(.not-prose *):not(.lg-steps):not(.lg-clauses):not(.lg-sources) {
-    margin: 0 0 1.5em;
+    margin: 0 0 1.1em;
     padding-left: 1.4em;
   }
   .lg-article ul:not(.not-prose *):not(.lg-checklist) {
@@ -143,7 +143,7 @@
     content: "";
     position: absolute;
     left: -1.05em;
-    top: 0.78em;
+    top: 0.68em;
     width: 6px;
     height: 6px;
     border-radius: 999px;
@@ -159,7 +159,7 @@
     font-variant-numeric: tabular-nums;
   }
   .lg-article li:not(.not-prose *) {
-    margin: 0.45em 0;
+    margin: 0.3em 0;
     padding-left: 0.2em;
   }
   .lg-article li > p {
@@ -234,7 +234,7 @@
     border-radius: 14px;
     background: linear-gradient(135deg, color-mix(in srgb, var(--c) 9%, transparent), rgba(255, 255, 255, 0.015));
     font-size: 0.95em;
-    line-height: 1.75;
+    line-height: 1.6;
   }
   .lg-callout--tip {
     --c: #a3e635;
