@@ -7,8 +7,17 @@ import {
 } from "@/data/case-studies";
 import CaseStudyClient from "./CaseStudyClient";
 
-import { SITE_URL } from "@/lib/constants";;
+import { SITE_URL } from "@/lib/constants";
 import { ORG_ID } from "@/lib/seo";
+
+/** "15 Jul 2026" -> "2026-07-15" for schema and Open Graph. */
+function toIsoDate(d?: string): string | undefined {
+  if (!d) return undefined;
+  const t = new Date(d);
+  if (Number.isNaN(t.getTime())) return undefined;
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
+}
 
 export function generateStaticParams() {
   return caseStudiesData.map((cs) => ({ slug: cs.slug }));
@@ -35,7 +44,8 @@ export async function generateMetadata({
       title: caseStudy.title,
       description: caseStudy.description,
       url: `/resources/case-studies/${slug}`,
-      publishedTime: caseStudy.date,
+      publishedTime: toIsoDate(caseStudy.date),
+      modifiedTime: toIsoDate(caseStudy.updated ?? caseStudy.date),
       authors: ["Businezexcellence StartX LLP"],
       // The preview image comes from ./opengraph-image.tsx (title of this case study).
     },
@@ -79,21 +89,40 @@ export default async function CaseStudyDetailPage({
         url: `${SITE_URL}/images/logo.png`,
       },
     },
-    datePublished: caseStudy.date,
-    dateModified: caseStudy.date,
+    datePublished: toIsoDate(caseStudy.date),
+    dateModified: toIsoDate(caseStudy.updated ?? caseStudy.date),
+    inLanguage: "en-IN",
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${SITE_URL}/resources/case-studies/${slug}`,
     },
-    image: {
-      "@type": "ImageObject",
-      url: `${SITE_URL}/images/home1.webp`,
-      width: 1200,
-      height: 630,
-    },
+    image: `${SITE_URL}/resources/case-studies/${slug}/opengraph-image`,
     articleSection: caseStudy.category,
     keywords: caseStudy.tags.join(", "),
+    ...(caseStudy.sources?.length
+      ? {
+          citation: caseStudy.sources.map((s) => ({
+            "@type": "CreativeWork",
+            name: s.title,
+            url: s.url,
+            publisher: { "@type": "Organization", name: s.publisher },
+          })),
+        }
+      : {}),
   };
+
+  // FAQ Schema (questions are shown on the page)
+  const faqSchema = caseStudy.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: caseStudy.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }
+    : null;
 
   // Breadcrumb Schema
   const breadcrumbSchema = {
@@ -132,6 +161,12 @@ export default async function CaseStudyDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <CaseStudyClient
         caseStudy={caseStudy}
         relatedCaseStudies={relatedCaseStudies}

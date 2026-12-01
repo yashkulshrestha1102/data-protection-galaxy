@@ -13,6 +13,8 @@ import {
   ChevronUp,
 } from "lucide-react";
 import { CaseStudy } from "@/data/case-studies";
+import { faqSection, sourcesSection } from "@/data/guide-content/html";
+import "@/app/resources/guides/guide-article.css";
 
 interface CaseStudyClientProps {
   caseStudy: CaseStudy;
@@ -56,6 +58,7 @@ export default function CaseStudyClient({
           <span className="text-xs text-gray-400 flex items-center gap-1">
             <Calendar className="w-3 h-3" />
             {caseStudy.date}
+            {caseStudy.updated && caseStudy.updated !== caseStudy.date ? ` · Updated ${caseStudy.updated}` : ""}
           </span>
           <span className="text-xs text-gray-400 flex items-center gap-1">
             <Users className="w-3 h-3" />
@@ -83,19 +86,7 @@ export default function CaseStudyClient({
 
         {/* Content with proper formatting */}
         <article
-          className="
-            text-gray-300
-            [&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:font-bold [&_h2]:text-white
-            [&_h2]:mt-12 [&_h2]:mb-5 [&_h2]:pb-3 [&_h2]:border-b [&_h2]:border-white/15
-            [&_h2]:tracking-tight
-            [&_h3]:text-xl [&_h3]:md:text-2xl [&_h3]:font-semibold [&_h3]:text-blue-300
-            [&_h3]:mt-8 [&_h3]:mb-4
-            [&_p]:text-[15px] [&_p]:md:text-base [&_p]:leading-8 [&_p]:my-5
-            [&_strong]:text-white [&_strong]:font-semibold
-            [&_ul]:my-5 [&_ul]:pl-6 [&_ul]:space-y-2 [&_ul]:list-disc [&_ul]:marker:text-cyan-400
-            [&_li]:text-[15px] [&_li]:leading-7
-            [&_a]:text-blue-400 [&_a]:underline [&_a]:hover:text-blue-300
-          "
+          className="lg-guide lg-article"
           dangerouslySetInnerHTML={{ __html: caseStudy.content }}
         />
 
@@ -114,6 +105,16 @@ export default function CaseStudyClient({
             ))}
           </ul>
         </div>
+
+        {/* FAQs and sources (also used for FAQPage schema and citations) */}
+        {(caseStudy.faqs?.length || caseStudy.sources?.length) ? (
+          <div
+            className="lg-guide lg-article mt-12"
+            dangerouslySetInnerHTML={{
+              __html: faqSection(caseStudy.faqs ?? []) + sourcesSection(caseStudy.sources ?? []),
+            }}
+          />
+        ) : null}
 
         {/* Related Case Studies */}
         {relatedCaseStudies.length > 0 && (

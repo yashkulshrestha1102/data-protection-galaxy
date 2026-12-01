@@ -87,44 +87,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Shield',
     title: 'Data Breach Response & Notification Counsel under India\'s DPDP Act',
     excerpt: 'The DPDP Rule 7 breach-notification timeline, what to tell affected individuals and the Data Protection Board, the 72-hour detailed report and how organisations should prepare.',
-    content: `
-      <h2>Introduction</h2>
-      <p>Data breaches are inevitable in today's digital landscape. The DPDP Act establishes clear timelines and requirements for breach notification. This article provides a comprehensive guide to data breach response under the DPDP Act.</p>
-      
-      <h2>DPDP Rule 7: Breach Notification Timeline</h2>
-      <p>Under Rule 7 of the DPDP Rules, 2025, a data fiduciary must intimate the Data Protection Board and each affected Data Principal <strong>without delay</strong> on becoming aware of a breach, and then give the Board a detailed report within <strong>72 hours</strong> (or a longer period the Board allows).</p>
-      
-      <h2>What to Tell Affected Individuals</h2>
-      <p>Affected individuals must be informed of the breach, including:</p>
-      <p>To see a real-world example of how a failure to respond leads to severe consequences, check out our <a href="/resources/case-studies/data-breach-healthcare" class="text-blue-400 hover:text-blue-300 underline">Healthcare Data Breach Case Study</a>.</p>
-      <ul>
-        <li>The nature of the breach</li>
-        <li>Type of data compromised</li>
-        <li>Potential impact</li>
-        <li>Remedial actions taken</li>
-        <li>Contact details for queries</li>
-      </ul>
-      
-      <h2>72-Hour Detailed Report</h2>
-      <p>The detailed report to the Board must include:</p>
-      <ul>
-        <li>Cause of the breach</li>
-        <li>Number of affected individuals</li>
-        <li>Type of data compromised</li>
-        <li>Immediate remedial actions</li>
-        <li>Long-term preventive measures</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>Preparation is key to effective breach response. Organisations must invest in robust security infrastructure and have a well-documented incident response plan.</p>
-
-      <h2>Related Reading</h2>
-      <ul>
-        <li><a href="/board" class="text-blue-400 hover:text-blue-300 underline">Data Protection Board of India</a> — Where you report breaches</li>
-        <li><a href="/penalties" class="text-blue-400 hover:text-blue-300 underline">Penalties for Breach</a> — Up to ₹250 crore</li>
-        <li><a href="/resources/case-studies/data-breach-healthcare" class="text-blue-400 hover:text-blue-300 underline">Healthcare Data Breach Case Study</a> — Real-world example</li>
-      </ul>
-    `,
+    content: '', // full text: data/insight-content/data-breach-response-dpdp.ts
     author: 'Shilpi Kulshrestha',
     date: '20 Jul 2026',
     readTime: '6 min read',
@@ -136,40 +99,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Globe',
     title: 'GDPR Compliance: A Practical Guide for Indian Businesses Operating in the EU',
     excerpt: 'Understanding GDPR requirements for Indian companies with EU operations. Key obligations, data transfer mechanisms, and compliance strategies for cross-border data flows.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The General Data Protection Regulation (GDPR) applies to Indian companies that offer goods or services to individuals in the EU, or monitor their behaviour. This guide provides practical steps for Indian businesses to achieve GDPR compliance.</p>
-      
-      <h2>Key Obligations</h2>
-      <ul>
-        <li>Lawful processing of personal data</li>
-        <li>Privacy by design and default</li>
-        <li>Data protection impact assessments</li>
-        <li>Appointment of Data Protection Officer (DPO)</li>
-        <li>Maintaining records of processing</li>
-        <li>Data subject rights</li>
-      </ul>
-      
-      <h2>Data Transfer Mechanisms</h2>
-      <p>Indian companies must use one of the following mechanisms to transfer data from the EU:</p>
-      <p>To understand how India's local law handles this, read our <a href="/resources/guides/gdpr-vs-dpdpa" class="text-blue-400 hover:text-blue-300 underline">GDPR vs DPDPA Comparative Analysis</a>.</p>
-      <ul>
-        <li><strong>Adequacy Decision:</strong> EU has not yet issued an adequacy decision for India</li>
-        <li><strong>Standard Contractual Clauses (SCCs):</strong> Most common mechanism</li>
-        <li><strong>Binding Corporate Rules (BCRs):</strong> Suitable for multinational groups</li>
-        <li><strong>Derogations:</strong> Limited exceptions</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>GDPR compliance is a journey, not a destination. Indian companies must adopt a proactive approach to data protection to build trust with EU customers and avoid significant penalties.</p>
-
-      <h2>Related Reading</h2>
-      <ul>
-        <li><a href="/compare/dpdpa-vs-gdpr" class="text-blue-400 hover:text-blue-300 underline">DPDPA vs GDPR</a> — Full comparison</li>
-        <li><a href="/resources/guides/gdpr-vs-dpdpa" class="text-blue-400 hover:text-blue-300 underline">GDPR vs DPDPA Guide</a> — Detailed guide</li>
-        <li><a href="/cross-border" class="text-blue-400 hover:text-blue-300 underline">Cross-Border Transfers</a> — For Indian companies with EU operations</li>
-      </ul>
-    `,
+    content: '', // full text: data/insight-content/gdpr-compliance-guide.ts
     author: 'Shilpi Kulshrestha',
     date: '18 Jul 2026',
     readTime: '10 min read',
@@ -217,21 +147,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Database',
     title: 'Sector-Specific Data Protection Rules: Fintech, Healthtech, and E-Commerce',
     excerpt: 'Understanding sector-specific data protection requirements for fintech, healthtech, and e-commerce companies under India\'s data protection regime.',
-    content: `
-      <h2>Introduction</h2>
-      <p>Different sectors face different data protection challenges. This article explores sector-specific requirements for fintech, healthtech, and e-commerce companies.</p>
-      
-      <h2>Fintech</h2>
-      <ul>
-        <li>RBI guidelines on data localisation</li>
-        <li>KYC and AML compliance</li>
-        <li>Fraud detection and prevention</li>
-        <li>Consumer data protection</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>Sector-specific requirements add layers of complexity to data protection compliance. Companies must adopt a sector-agnostic approach while addressing sector-specific nuances.</p>
-    `,
+    content: '', // full text: data/insight-content/sector-specific-data-protection.ts
     author: 'Shilpi Kulshrestha',
     date: '10 Jul 2026',
     readTime: '6 min read',
@@ -243,21 +159,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Scale',
     title: 'AI and Data Protection: Navigating the Legal Landscape',
     excerpt: 'Exploring the intersection of artificial intelligence and data protection. Understanding algorithmic accountability, automated decision-making, and AI governance.',
-    content: `
-      <h2>Introduction</h2>
-      <p>AI is transforming industries, but it also raises significant data protection challenges. This article explores the legal landscape for AI and data protection.</p>
-      <p>To ensure your AI systems comply with the DPDPA, read our <a href="/resources/guides/dpdpa-2023-complete-guide" class="text-blue-400 hover:text-blue-300 underline">DPDPA 2023 Complete Guide</a>.</p>
-      <h2>Algorithmic Accountability</h2>
-      <ul>
-        <li>Transparency in AI decision-making</li>
-        <li>Explainability of AI outputs</li>
-        <li>Bias and fairness in AI</li>
-        <li>Human oversight</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>AI and data protection are increasingly intertwined. Organisations must adopt a governance-first approach to AI development and deployment.</p>
-    `,
+    content: '', // full text: data/insight-content/ai-and-data-protection.ts
     author: 'Shilpi Kulshrestha',
     date: '8 Jul 2026',
     readTime: '8 min read',
@@ -293,16 +195,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Users',
     title: 'Click-Wrap Agreements and India\'s Data Privacy Law: Aligning Digital Consent',
     excerpt: 'The architecture of modern digital commerce rests on an unassuming yet powerful legal device: the click-wrap agreement. Understanding digital consent under the DPDP framework.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The architecture of modern digital commerce rests on an unassuming yet powerful legal device: the click-wrap agreement. Whether subscribing to a service, downloading an app, or making a purchase, users routinely click "I agree" to terms that are often lengthy and technical.</p>
-      
-      <h2>Judicial Trends and Comparative Insights</h2>
-      <p>While Indian jurisprudence on data protection is still evolving, global developments offer instructive parallels. Courts and regulators in jurisdictions such as the <strong>European Union</strong> have increasingly invalidated consent mechanisms that rely on pre-ticked boxes, vague language or bundled permissions.</p>
-      
-      <h2>Conclusion</h2>
-      <p>As India's digital economy expands, the convergence of contract law and data protection will continue to shape how agreements are formed, interpreted, and enforced. Click-wrap agreements, once a symbol of convenience, must now evolve into <strong>instruments of informed choice</strong>.</p>
-    `,
+    content: '', // full text: data/insight-content/click-wrap-agreements-consent.ts
     author: 'Shilpi Kulshrestha',
     date: '2 Jul 2026',
     readTime: '7 min read',
@@ -314,21 +207,7 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Globe',
     title: 'Global Data Protection Laws: A Comparative Analysis',
     excerpt: 'Comparing data protection frameworks across jurisdictions — GDPR, DPDP Act, CCPA/CPRA, LGPD, PIPL, and POPIA. Understanding the global regulatory landscape.',
-    content: `
-      <h2>Introduction</h2>
-      <p>Data protection laws are evolving rapidly across the globe. This article provides a comparative analysis of major data protection frameworks.</p>
-      
-      <h2>European Union: GDPR</h2>
-      <ul>
-        <li>Comprehensive rights for data subjects</li>
-        <li>Strict obligations for controllers and processors</li>
-        <li>Extraterritorial applicability</li>
-        <li>Significant penalties (up to €20 million or 4% of global turnover)</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>While each framework has its unique features, there is convergence around key principles: individual rights, accountability, and transparency. Multinational organisations must navigate this complex landscape with care.</p>
-    `,
+    content: '', // full text: data/insight-content/global-data-protection-laws.ts
     author: 'Vaibhav Pasrija',
     date: '30 Jun 2026',
     readTime: '15 min read',
