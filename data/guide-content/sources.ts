@@ -3,6 +3,31 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  localisationHandbook: {
+    title: "India: Data localization and regulation of non-personal data (Global Data and Cyber Handbook)",
+    publisher: "Baker McKenzie",
+    url: "https://resourcehub.bakermckenzie.com/en/resources/global-data-and-cyber-handbook/asia-pacific/india/topics/data-localization-and-regulation-of-non-personal-data",
+  },
+  mcaBackup2022: {
+    title: "Record keeping requirements modified vide Companies (Accounts) Fourth Amendment Rules, 2022",
+    publisher: "SCC Online Blog",
+    url: "https://www.scconline.com/blog/post/2022/08/16/record-keeping-requirements-modified-vide-companies-accounts-fourth-amendment-rules-2022",
+  },
+  sdfProposal2026: {
+    title: "MeitY plans to cut short DPDP compliance timeline and notify cross-border restrictions for SDFs (13 February 2026)",
+    publisher: "S.S. Rana & Co.",
+    url: "https://ssrana.in/articles/meity-plans-to-cut-short-dpdp-compliance-timeline-and-notify-cross-border-restrictions-for-sdfs/",
+  },
+  xborderStatus2026: {
+    title: "No country is restricted — your data still cannot move freely (status review, 31 August 2026)",
+    publisher: "The Desk (newsletter)",
+    url: "https://buttondown.com/the_desk/archive/no-country-is-restricted-your-data-still-cannot/",
+  },
+  rodOrderBriefing: {
+    title: "DPDP (Removal of Difficulties) Order 2026: consent wording and data audit",
+    publisher: "India Briefing",
+    url: "https://www.india-briefing.com/news/dpdp-removal-of-difficulties-order-2026-consent-data-audit-47274.html/",
+  },
   spdiRules: {
     title: "Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 — G.S.R. 313(E), 11 April 2011",
     publisher: "PRS Legislative Research (copy of the official notification)",
