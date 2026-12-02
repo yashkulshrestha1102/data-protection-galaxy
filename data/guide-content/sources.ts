@@ -3,6 +3,16 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  spdiRules: {
+    title: "Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 — G.S.R. 313(E), 11 April 2011",
+    publisher: "PRS Legislative Research (copy of the official notification)",
+    url: "https://prsindia.org/files/bills_acts/bills_parliament/2011/IT_Rules_2011.pdf",
+  },
+  spdiClarification: {
+    title: "Clarification to the Indian data protection laws (Ministry of Communications and IT press note, 24 August 2011)",
+    publisher: "Nishith Desai Associates",
+    url: "https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/clarification-to-the-indian-data-protection-laws-5023",
+  },
   cmPortalPib: {
     title: "Consent Manager registration framework takes effect; MeitY launches online portal for registration (14 November 2026)",
     publisher: "Press Information Bureau, Ministry of Electronics and Information Technology",
