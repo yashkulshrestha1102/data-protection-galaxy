@@ -3,6 +3,16 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  metaTransfers2023: {
+    title: "Data Protection Commission announces conclusion of inquiry into Meta Ireland (€1.2 billion fine for EU–US transfers, 22 May 2023)",
+    publisher: "Data Protection Commission (Ireland)",
+    url: "https://www.dataprotection.ie/news-media/press-releases/Data-Protection-Commission-announces-conclusion-of-inquiry-into-Meta-Ireland",
+  },
+  uberTransfers2024: {
+    title: "Dutch SA imposes a fine of 290 million euro on Uber because of transfers of drivers' data to the US",
+    publisher: "European Data Protection Board",
+    url: "https://www.edpb.europa.eu/news/dutch-sa-imposes-a-fine-of-290-million-euro-on-uber-because-of-transfers-of-drivers-data-to_en",
+  },
   localisationHandbook: {
     title: "India: Data localization and regulation of non-personal data (Global Data and Cyber Handbook)",
     publisher: "Baker McKenzie",
