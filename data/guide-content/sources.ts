@@ -3,6 +3,36 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  cybercrimePortal: {
+    title: "National Cyber Crime Reporting Portal",
+    publisher: "Indian Cyber Crime Coordination Centre, Ministry of Home Affairs",
+    url: "https://cybercrime.gov.in/",
+  },
+  kskDirector: {
+    title: "DPDP Act director liability: board responsibilities and data privacy compliance",
+    publisher: "King Stubb & Kasiva",
+    url: "https://ksandk.com/data-protection-and-data-privacy/dpdp-act-director-liability/",
+  },
+  icsiDpdpBoard: {
+    title: "DPDP Rules 2025 and the Company Secretary as Data Governance Officer (Chartered Secretary, June 2026)",
+    publisher: "Institute of Company Secretaries of India (ICSI)",
+    url: "https://www.icsi.edu/media/webmodules/CSJ/June2026/24.pdf",
+  },
+  idLiability149: {
+    title: "Corporate governance — liability of independent directors (section 149(12), Companies Act, 2013)",
+    publisher: "Bar & Bench",
+    url: "https://www.barandbench.com/law-firms/view-point/corporate-governance-liability-of-independent-directors",
+  },
+  lodrReg21: {
+    title: "SEBI LODR Regulation 21 — Risk Management Committee (cyber security)",
+    publisher: "ca2013.com",
+    url: "https://ca2013.com/lodr-regulation-21/",
+  },
+  rbiItGov2023: {
+    title: "RBI issues Master Directions on Information Technology Governance, Risk, Controls and Assurance Practices (7 November 2023)",
+    publisher: "Mondaq",
+    url: "https://www.mondaq.com/india/it-and-internet/1445244/rbi-issues-master-directions-on-information-technology-governance-risk-controls-and-assurance-practices",
+  },
   cpa2019: {
     title: "The Consumer Protection Act, 2019 (unfair contracts — sections 2(46), 49(2) and 59(2))",
     publisher: "India Code, Legislative Department",
