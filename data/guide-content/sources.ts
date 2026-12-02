@@ -3,6 +3,31 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  aiOmnibusFinal: {
+    title: "Artificial Intelligence: Council gives final green light to simplify and streamline rules (June 2026)",
+    publisher: "Council of the EU, via the European External Action Service",
+    url: "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en",
+  },
+  indiaAiSutras: {
+    title: "India AI Governance Guidelines — seven sutras, institutions and recommendations (analysis, November 2025)",
+    publisher: "JSA Advocates & Solicitors",
+    url: "https://www.jsalaw.com/?p=55514",
+  },
+  itSgiRules2026: {
+    title: "Deepfakes, disclosure and due diligence: unpacking India's SGI amendments to the IT Rules (2026)",
+    publisher: "Nishith Desai Associates",
+    url: "https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/deepfakes-disclosure-and-due-diligence-unpacking-indias-sgi-amendments-15532",
+  },
+  edpbAiModels: {
+    title: "Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models (17 December 2024)",
+    publisher: "European Data Protection Board",
+    url: "https://edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf",
+  },
+  cyberIndia2026: {
+    title: "Cybersecurity 2026 — India: Law and Practice (sector frameworks and incident reporting)",
+    publisher: "Chambers and Partners",
+    url: "https://chambers.com/practice-guides/guides/cybersecurity-2026/india/law-and-practice",
+  },
   metaTransfers2023: {
     title: "Data Protection Commission announces conclusion of inquiry into Meta Ireland (€1.2 billion fine for EU–US transfers, 22 May 2023)",
     publisher: "Data Protection Commission (Ireland)",
