@@ -3,6 +3,26 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  cmPortalPib: {
+    title: "Consent Manager registration framework takes effect; MeitY launches online portal for registration (14 November 2026)",
+    publisher: "Press Information Bureau, Ministry of Electronics and Information Technology",
+    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336151",
+  },
+  coachingAds2024: {
+    title: "CCPA issues Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024",
+    publisher: "Press Information Bureau, Ministry of Consumer Affairs",
+    url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2073013",
+  },
+  coachingCentres2024: {
+    title: "No intake of students below 16 years, no misleading promises: Guidelines for coaching centres (Ministry of Education, January 2024)",
+    publisher: "ThePrint (PTI)",
+    url: "https://theprint.in/india/no-intake-of-students-below-16-years-no-misleading-promises-guidelines-for-coaching-centres/1929037/",
+  },
+  apaarSc2026: {
+    title: "Supreme Court orders pan-India implementation of Odisha High Court's ruling on APAAR ID consent form (Abishek Baxi v. Union of India, 20 July 2026)",
+    publisher: "Internet Freedom Foundation",
+    url: "https://internetfreedom.in/supreme-court-orders-pan-india-implementation-of-odisha-high-courts-ruling-on-apaar-ids-consent-form/",
+  },
   darkPatternsMondaq: {
     title: "CCPA issues Guidelines for Prevention and Regulation of Dark Patterns, 2023 — effective 30 November 2023",
     publisher: "Mondaq",
