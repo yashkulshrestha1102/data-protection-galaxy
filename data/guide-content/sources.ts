@@ -3,6 +3,86 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  cpa2019: {
+    title: "The Consumer Protection Act, 2019 (unfair contracts — sections 2(46), 49(2) and 59(2))",
+    publisher: "India Code, Legislative Department",
+    url: "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf",
+  },
+  itAct2000: {
+    title: "The Information Technology Act, 2000 (section 10A — contracts formed through electronic means)",
+    publisher: "PRS Legislative Research",
+    url: "https://prsindia.org/files/bills_acts/bills_parliament/2021/IT%20Act,%202000.pdf",
+  },
+  bsaEvidence: {
+    title: "Admissibility of electronic evidence under section 63 of the Bharatiya Sakshya Adhiniyam, 2023",
+    publisher: "LiveLaw",
+    url: "https://livelaw.in/articles/electronic-evidence-admissibility-section-63-bhartiya-saksha-adhiniyam-2023-261511",
+  },
+  oravelDelhi2024: {
+    title: "Oravel Stays Pvt Ltd v Nikhil Bhalla (Delhi High Court, 23 April 2024) — arbitration clause in website terms incorporated by hyperlink",
+    publisher: "LiveLaw",
+    url: "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-arbitration-clause-terms-conditions-hyperlink-website-agreement-256420",
+  },
+  clickwrapCases: {
+    title: "An analysis of three case laws on clickwrap agreements (Specht, Bragg, Feldman; Indian unconscionability cases)",
+    publisher: "iPleaders",
+    url: "https://blog.ipleaders.in/an-analysis-of-three-case-laws-on-clickwrap-agreements/",
+  },
+  vietnamPdpl: {
+    title: "Vietnam's new Personal Data Protection Law (Law No. 91/2025/QH15): a closer look",
+    publisher: "Tilleke & Gibbins",
+    url: "https://www.tilleke.com/insights/vietnams-new-personal-data-protection-law-a-closer-look/",
+  },
+  usStates2026: {
+    title: "New year, new rules: US state privacy requirements coming online as 2026 begins",
+    publisher: "IAPP",
+    url: "https://iapp.org/news/a/new-year-new-rules-us-state-privacy-requirements-coming-online-as-2026-begins",
+  },
+  australiaPrivacy2024: {
+    title: "Australia: Privacy Act amendments and Cyber Security Act become law (December 2024)",
+    publisher: "DLA Piper Privacy Matters",
+    url: "https://privacymatters.dlapiper.com/2024/12/australia-privacy-act-amendments-and-cyber-security-act-become-law/",
+  },
+  ukDuaa2026: {
+    title: "UK: commencement of the data protection provisions in the Data (Use and Access) Act (February 2026)",
+    publisher: "DLA Piper Privacy Matters",
+    url: "https://privacymatters.dlapiper.com/2026/02/uk-commencement-of-the-data-protection-provisions-in-the-data-use-and-access-act/",
+  },
+  euDigitalOmnibus: {
+    title: "EU Digital Omnibus: Council of the EU adopts its position (2026)",
+    publisher: "Addleshaw Goddard",
+    url: "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/data-protection/eu-digital-omnibus-european-council-adopts-its-position/",
+  },
+  saudiPdpl: {
+    title: "Data protection laws of the world — Saudi Arabia",
+    publisher: "DLA Piper",
+    url: "https://www.dlapiperdataprotection.com/index.html?c=SA&t=law",
+  },
+  saudiPdplEnforce: {
+    title: "Saudi Arabia's Personal Data Protection Law becomes enforceable: essential insights for businesses (September 2024)",
+    publisher: "Clyde & Co",
+    url: "https://www.clydeco.com/en/insights/2024/09/saudi-arabia-s-personal-data-protection-law-become",
+  },
+  chinaXborder2024: {
+    title: "New era of regulation for cross-border transfers in China (Provisions of 22 March 2024)",
+    publisher: "Hunton Andrews Kurth",
+    url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/new-era-of-regulation-for-cross-border-transfers-in-china",
+  },
+  koreaPipa2026: {
+    title: "South Korea amends privacy law to authorize fines of up to 10% of total revenue (2026)",
+    publisher: "Hunton Andrews Kurth",
+    url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/south-korea-amends-privacy-law-to-authorize-fines-of-up-to-10-of-total-revenue",
+  },
+  nigeriaNdpa: {
+    title: "Data protection laws of the world — Nigeria",
+    publisher: "DLA Piper",
+    url: "https://www.dlapiperdataprotection.com/index.html?c=NG&t=law",
+  },
+  japanBreach: {
+    title: "Global Data and Cyber Handbook — Japan: security requirements and breach notification",
+    publisher: "Baker McKenzie",
+    url: "https://resourcehub.bakermckenzie.com/en/resources/global-data-and-cyber-handbook/asia-pacific/japan/topics/security-requirements-and-breach-notification",
+  },
   aiOmnibusFinal: {
     title: "Artificial Intelligence: Council gives final green light to simplify and streamline rules (June 2026)",
     publisher: "Council of the EU, via the European External Action Service",

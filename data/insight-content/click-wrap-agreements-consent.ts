@@ -2,9 +2,16 @@
 import type { InsightUpdate } from "./types";
 import { SRC } from "../guide-content/sources";
 import { cite, callout, table, checklist, faqSection, sourcesSection, readTimeOf } from "../guide-content/html";
+import { CW_PART_2 } from "./click-wrap-agreements-consent-part2";
+import { CW_PART_3 } from "./click-wrap-agreements-consent-part3";
+import { CW_PART_4 } from "./click-wrap-agreements-consent-part4";
+import { CW_PART_5 } from "./click-wrap-agreements-consent-part5";
+import { CW_PART_6 } from "./click-wrap-agreements-consent-part6";
+import { CW_PART_7 } from "./click-wrap-agreements-consent-part7";
 
-// Sources: 1 DPDP Act · 2 DPDP Rules · 3 Planet49 (CJEU) · 4 Dark patterns guidelines · 5 GDPR
-const sources = [SRC.dpdpAct, SRC.dpdpRules, SRC.planet49, SRC.darkPatterns, SRC.gdpr];
+// Sources: 1 DPDP Act · 2 DPDP Rules · 3 Planet49 (CJEU) · 4 Dark patterns guidelines · 5 GDPR · 6 Oravel v Bhalla
+// 7 Clickwrap cases · 8 E-Commerce Rules · 9 Consumer Protection Act · 10 IT Act · 11 BSA section 63 · 12 Consent Manager portal · 13 IT Rules amendment · 14 RBI Digital Lending · 15 TRAI 2025
+const sources = [SRC.dpdpAct, SRC.dpdpRules, SRC.planet49, SRC.darkPatterns, SRC.gdpr, SRC.oravelDelhi2024, SRC.clickwrapCases, SRC.ecomRules, SRC.cpa2019, SRC.itAct2000, SRC.bsaEvidence, SRC.cmPortalPib, SRC.itRules2022, SRC.rbiDigitalLending, SRC.trai2025];
 
 const faqs = [
   {
@@ -23,13 +30,71 @@ const faqs = [
     q: "Who has to prove that consent was given?",
     a: "The Data Fiduciary. Where consent is the basis for processing, section 6(10) of the DPDP Act places the burden on the Data Fiduciary to prove that notice was given and consent was obtained in line with the Act and Rules.",
   },
+  {
+    q: "Are hyperlinked website terms binding in India?",
+    a: "They can be. In Oravel Stays v Nikhil Bhalla (2024), the Delhi High Court held that an arbitration clause in website terms was incorporated into an agreement that expressly referred and hyperlinked to those terms. The key is a clear reference and a fair chance to see the terms.",
+  },
+  {
+    q: "Is a click-wrap agreement with a minor valid?",
+    a: "Under Indian contract law a person under 18 cannot contract, so the agreement is void as against the minor. Separately, the DPDP Act requires verifiable parental consent before processing a child's personal data, so an age checkbox is not enough.",
+  },
+  {
+    q: "Can consumer commissions strike down online terms?",
+    a: "Yes. The Consumer Protection Act, 2019 defines unfair contracts and lets State Commissions and the National Commission declare unfair terms null and void under sections 49(2) and 59(2).",
+  },
+  {
+    q: "Does every field in a sign-up form need consent?",
+    a: "No. Data a user voluntarily provides to get the service — login details, delivery address, payment details — can usually rely on section 7(a) for that purpose. Optional purposes such as marketing, personalisation and partner sharing need separate consent.",
+  },
+  {
+    q: "Are pre-ticked boxes allowed for consent in India?",
+    a: "No. They are not a clear affirmative action under the DPDP Act, and the E-Commerce Rules prohibit recording purchase consent automatically, including through pre-ticked checkboxes.",
+  },
+  {
+    q: "How do we prove a user accepted our terms?",
+    a: "Keep per-user logs of the terms version, timestamp, channel and action, archived copies of each terms version and screen, and tamper-evident storage. Electronic records are proved under section 63 of the Bharatiya Sakshya Adhiniyam, 2023, which prescribes a certificate.",
+  },
+  {
+    q: "Do we need fresh consent when we change our privacy policy?",
+    a: "Only if the change adds a new purpose or new data that relies on consent. Minor clarifications need a notice of the update, but a new purpose needs a new notice and fresh consent or another valid ground.",
+  },
+  {
+    q: "How easy must withdrawal be?",
+    a: "Comparable to how consent was given (section 6(4)). If consent took one tap, withdrawal should take about one tap — for example a toggle in settings or an unsubscribe link — and processing must stop within a reasonable time.",
+  },
+  {
+    q: "Is an Android or iOS permission prompt DPDP consent?",
+    a: "No. A permission prompt controls technical access, not the purposes of processing. The notice and consent for the purpose still need to meet the DPDP Act, and the app should request only permissions the feature needs.",
+  },
+  {
+    q: "What dark patterns affect consent screens?",
+    a: "Forced action, confirm shaming, interface interference, nagging, trick questions, subscription traps, basket sneaking and false urgency are among the patterns listed in the 2023 guidelines that commonly appear in sign-up and checkout flows.",
+  },
+  {
+    q: "What about consents collected before the DPDP Act?",
+    a: "Section 5(2) requires a notice to those Data Principals as soon as reasonably practicable, and processing may continue until they withdraw consent. Where old consent was bundled or vague, seeking fresh specific consent for optional purposes is the safer course.",
+  },
+  {
+    q: "Who is responsible for consent on a marketplace?",
+    a: "Each party for its own role. The marketplace operator is usually the Data Fiduciary for accounts and its own marketing; sellers may be separate Data Fiduciaries for fulfilment; logistics partners are usually processors. The notice should tell users who receives their data and why.",
+  },
+  {
+    q: "Can our terms say users cannot withdraw consent?",
+    a: "No. Section 6(4) gives a right to withdraw at any time, and section 6(2) makes any part of a consent that infringes the Act invalid to that extent.",
+  },
+  {
+    q: "Should optional consents be asked for at sign-up?",
+    a: "Only the ones the user is likely to want straight away. Asking for each optional consent when it becomes relevant — for example personalisation when the user first opens recommendations — reduces consent fatigue and produces clearer, more defensible choices. Each request still needs its own notice, a clear affirmative action and an easy withdrawal route in account settings.",
+  },
 ];
 
 const body = `
 <p class="lg-lead">The architecture of modern digital commerce rests on an unassuming yet powerful legal device: the click-wrap agreement. Whether subscribing to a service, downloading an app or making a purchase, users routinely click "I agree" to terms that are often lengthy and technical. Contract law has long accepted that click as a valid acceptance. India's Digital Personal Data Protection Act, 2023 (DPDP Act) now asks a harder question: is that same click valid <em>consent</em> to process personal data? Often, it is not.</p>
 
+<nav class="lg-source-note" aria-label="In this guide"><strong>In this guide:</strong> click-wrap under contract law · why acceptance is not consent · the notice · lessons abroad · dark patterns · design checklist · formation online · hyperlinked terms · minors · standard-form and unfair terms · e-commerce rules · proving acceptance · foreign cases · section 6(1) element by element · consent or section 7(a) · notices · withdrawal · consent managers · legacy consents · burden of proof · sign-up flow · checkout · app permissions · updating terms · B2B click-wrap · assisted channels · sample wording · consent records · dark patterns map · platforms and IT Rules · GDPR comparison · worked examples · myths · audit checklist · click vs e-signature · jurisdiction clauses · digital lending · telecom marketing · health apps · gaming · chat-based acceptance · accessibility · selling abroad · clause-by-clause review · marketplace roles · 30-day plan · product team questions · before and after · FAQs</nav>
+
 <h2 id="contract-law">Click-wrap under Indian contract law</h2>
-<p>Indian law recognises contracts formed online. Section 10A of the Information Technology Act, 2000 provides that a contract is not unenforceable merely because it was formed using electronic records, and the essentials of a valid contract under the Indian Contract Act, 1872 — offer, acceptance, consideration, free consent and capacity — still apply. Courts generally look at whether the user had reasonable notice of the terms and took a clear step to accept them.</p>
+<p>Indian law recognises contracts formed online. Section 10A of the Information Technology Act, 2000 provides that a contract is not unenforceable merely because it was formed using electronic records, and the essentials of a valid contract under the Indian Contract Act, 1872 — offer, acceptance, consideration, free consent and capacity — still apply. Courts generally look at whether the user had reasonable notice of the terms and took a clear step to accept them.${cite(7, 10)}</p>
 ${table(
   ["Type", "How acceptance happens", "Enforceability"],
   [
@@ -83,14 +148,14 @@ ${checklist([
 <p>See how a large platform rebuilt its consent journey in our <a href="/resources/case-studies/consent-management-ecommerce">consent management case study</a>, and read <a href="/lawful-processing">lawful processing and consent</a> for the legal detail. You can draft a compliant notice with the <a href="/generator">document generator</a>.</p>
 `;
 
-const content = body + faqSection(faqs) + sourcesSection(sources);
+const content = body + CW_PART_2 + CW_PART_3 + CW_PART_4 + CW_PART_5 + CW_PART_6 + CW_PART_7 + faqSection(faqs) + sourcesSection(sources);
 
 export const clickWrapConsent: InsightUpdate = {
   excerpt:
     "Click-wrap agreements are valid contracts in India, but clicking 'I agree' is rarely valid consent under the DPDP Act. The legal tests, the notice rules, lessons from Planet49 and dark-patterns rules, and a design checklist.",
   content,
   readTime: readTimeOf(content),
-  updated: "1 Dec 2026",
+  updated: "2 Dec 2026",
   faqs,
   sources,
 };
