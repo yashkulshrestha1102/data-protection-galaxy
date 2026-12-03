@@ -3,6 +3,86 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  scconlineRod: {
+    title: "DPDP (Removal of Difficulties) Order 2026 (15 October 2026)",
+    publisher: "SCC Online Blog",
+    url: "https://www.scconline.com/blog/post/2026/10/15/dpdp-removal-of-difficulties-order-2026/",
+  },
+  sansaRod: {
+    title: "Removal of Difficulties Order corrects the DPDP Act on children's consent and Significant Data Fiduciary audits",
+    publisher: "Sansa Legal",
+    url: "https://www.sansalegal.com/post/removal-of-difficulties-order-corrects-the-dpdp-act-on-children-s-consent-and-significant-data-fiduc",
+  },
+  conventusRod: {
+    title: "India: a missing 'of' and a missing 'data' — the DPDP Removal of Difficulties Order 2026",
+    publisher: "Conventus Law (Agama Law Associates)",
+    url: "https://conventuslaw.com/report/india-a-missing-of-and-a-missing-data-the-dpdp-removal-of-difficulties-order-2026/",
+  },
+  ksandkRod: {
+    title: "DPDP Removal of Difficulties Order 2026",
+    publisher: "King Stubb & Kasiva",
+    url: "https://ksandk.com/data-protection-and-data-privacy/dpdp-removal-of-difficulties-order-2026/",
+  },
+  dpdpaS43: {
+    title: "Section 43, DPDP Act 2023 — power to remove difficulties",
+    publisher: "dpdpa.com",
+    url: "https://www.dpdpa.com/dpdpa2023/chapter-9/section43.html",
+  },
+  mahadevaSinai: {
+    title: "Mahadeva Upendra Sinai v Union of India, (1975) 3 SCC 765 — limits of removal of difficulties powers",
+    publisher: "Legitquest",
+    url: "https://www.legitquest.com/case/mahadeva-upendra-sinai-etc-v-union-of-india-others/21FC4",
+  },
+  henryViiiIpleaders: {
+    title: "Constitutionality of the Henry VIII clause (Jalan Trading, Gammon India and related cases)",
+    publisher: "iPleaders",
+    url: "https://blog.ipleaders.in/constitutionality-of-the-henry-viii-clause/",
+  },
+  privacyLabsNov2026: {
+    title: "DPDP 13 November 2026: what actually starts (and what does not)",
+    publisher: "The Privacy Labs",
+    url: "https://theprivacylabs.com/blogs/dpdp-13-november-2026-what-starts",
+  },
+  ppcBoard: {
+    title: "A year after India fixed its data board at 4 members, none are appointed (November 2026)",
+    publisher: "PPC Land",
+    url: "https://ppc.land/a-year-after-india-fixed-its-data-board-at-4-members-none-are-appointed/",
+  },
+  indiaDataLawBoard: {
+    title: "Is the Data Protection Board of India operational? (verified November 2026)",
+    publisher: "India Data Law",
+    url: "https://indiadatalaw.org/is-the-board-operational/",
+  },
+  indiaDataLawNews: {
+    title: "Weekly DPDP updates (entries to 23 November 2026)",
+    publisher: "India Data Law",
+    url: "https://indiadatalaw.org/news/",
+  },
+  ksandkPortal: {
+    title: "MeitY launches official DPBI portal (dpbi.gov.in) as Consent Manager registration framework takes effect (24 November 2026)",
+    publisher: "King Stubb & Kasiva",
+    url: "https://ksandk.com/newsletter/meity-dpbi-portal-consent-manager-registration/",
+  },
+  dicDigitalOffice: {
+    title: "DPDP Digital Office — digital complaint management system for the Data Protection Board",
+    publisher: "Digital India Corporation",
+    url: "https://dic.gov.in/dic_journey/dpdp-digital-office/",
+  },
+  dpdpRulesSch1: {
+    title: "DPDP Rules, 2025 — First Schedule: conditions of registration and obligations of Consent Managers",
+    publisher: "dpdpa.com",
+    url: "https://dpdpa.com/schedule/schedule1.html",
+  },
+  dpdpRulesR1: {
+    title: "DPDP Rules, 2025 — Rule 1: short title and commencement",
+    publisher: "dpdpa.com",
+    url: "https://dpdpa.com/dpdparules/rule1.html",
+  },
+  dpbSelection: {
+    title: "Cabinet Secretary to head search panel for India's new Data Protection Board chairperson",
+    publisher: "Storyboard18",
+    url: "https://www.storyboard18.com/digital/cabinet-secretary-to-head-search-panel-for-indias-new-data-protection-board-chairperson-84218.htm",
+  },
   cybercrimePortal: {
     title: "National Cyber Crime Reporting Portal",
     publisher: "Indian Cyber Crime Coordination Centre, Ministry of Home Affairs",

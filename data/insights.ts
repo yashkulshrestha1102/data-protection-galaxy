@@ -30,55 +30,10 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Shield',
     title: 'DPDP Act 2023: Director Liability, Board Responsibilities and Data Privacy Compliance for Indian Companies',
     excerpt: 'Are directors personally liable under India\'s DPDP Act 2023? What the Act actually says about penalties on the Data Fiduciary, why there are no criminal offences, and what boards should still do.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The Digital Personal Data Protection Act, 2023 (DPDP Act) introduces significant compliance obligations for companies operating in India. One of the most critical questions for corporate boards and directors is: <strong>Can directors be held personally liable for data protection failures?</strong></p>
-      
-      <h2>Director Liability under the DPDP Act</h2>
-      <p>The DPDP Act imposes obligations on "data fiduciaries" — entities that determine the purpose and means of processing personal data. Monetary penalties are imposed on the Data Fiduciary after an inquiry by the Data Protection Board. The Act does not contain a separate provision that makes directors or officers personally liable for a company's contraventions, and it does not create criminal offences.</p>
-
-      <h3>What this means in practice</h3>
-      <ul>
-        <li><strong>Penalties fall on the Data Fiduciary:</strong> up to ₹250 crore for failing to take reasonable security safeguards, with other tiers of ₹200 crore, ₹150 crore and ₹50 crore</li>
-        <li><strong>No criminal liability under this Act:</strong> the DPDP Act imposes civil monetary penalties only</li>
-        <li><strong>Company law still applies:</strong> directors owe duties of good faith and due care, and a serious breach can bring governance, shareholder and reputational consequences</li>
-      </ul>
-
-      <h2>Board Responsibilities</h2>
-      <p>Boards must ensure that their organisations have robust data protection frameworks in place. This includes:</p>
-      <p>For a complete understanding of the legal framework, read our <a href="/resources/guides/dpdpa-2023-complete-guide" class="text-blue-400 hover:text-blue-300 underline">DPDPA 2023 Complete Guide</a>.</p>
-      <ul>
-        <li>Appointing an India-based Data Protection Officer and an independent data auditor, if the company is notified as a Significant Data Fiduciary</li>
-        <li>Implementing consent management mechanisms</li>
-        <li>Carrying out periodic Data Protection Impact Assessments (a duty of Significant Data Fiduciaries)</li>
-        <li>Establishing data breach response protocols</li>
-      </ul>
-      
-      <h2>CEO Accountability</h2>
-      <p>The CEO, as the chief executive officer of the company, bears ultimate responsibility for data protection compliance. CEOs must ensure that data protection is treated as a strategic priority, not just a legal obligation.</p>
-      
-      <h2>Compliance Requirements</h2>
-      <p>Companies must comply with the following key requirements:</p>
-      <ul>
-        <li><strong>Notice and Consent:</strong> Provide clear notices and obtain valid consent</li>
-        <li><strong>Data Security:</strong> Implement reasonable security safeguards</li>
-        <li><strong>Data Breach Notification:</strong> Intimate the Board and affected individuals without delay, and give the Board a detailed report within 72 hours</li>
-        <li><strong>Data Principal Rights:</strong> Enable individuals to exercise their rights</li>
-      </ul>
-      
-      <h2>Conclusion</h2>
-      <p>Directors and boards must take proactive steps to ensure compliance with the DPDP Act. Although the Act itself targets the Data Fiduciary, a large penalty or breach is a board-level risk, best managed through proper governance, training and robust data protection frameworks.</p>
-
-      <h2>Related Reading</h2>
-      <ul>
-        <li><a href="/obligations" class="text-blue-400 hover:text-blue-300 underline">Obligations of Data Fiduciaries</a> — Board-level compliance responsibilities</li>
-        <li><a href="/penalties" class="text-blue-400 hover:text-blue-300 underline">DPDPA Penalties</a> — What happens when boards fail to comply</li>
-        <li><a href="/resources/guides/dpdpa-2023-complete-guide" class="text-blue-400 hover:text-blue-300 underline">DPDPA 2023 Complete Guide</a> — End-to-end guide to the Act</li>
-      </ul>
-    `,
+    content: '', // full text: data/insight-content/dpdp-act-director-liability.ts
     author: 'Vaibhav Pasrija',
     date: '22 Jul 2026',
-    readTime: '8 min read',
+    readTime: '',
     slug: 'dpdp-act-director-liability'
   },
   {
@@ -221,35 +176,10 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Shield',
     title: 'DPDP (Removal of Difficulties) Order, 2026: Key Amendments to Sections 9(1) and 10(2)(c)(ii)',
     excerpt: 'MeitY has issued the Digital Personal Data Protection (Removal of Difficulties) Order, 2026, clarifying textual ambiguities in Sections 9(1) and 10(2)(c)(ii) of the DPDP Act, 2023. Here\'s what businesses need to know.',
-    content: `
-      <h2>Introduction</h2>
-      <p>The Ministry of Electronics and Information Technology (MeitY), Government of India, has issued the <strong>Digital Personal Data Protection (Removal of Difficulties) Order, 2026</strong>, dated 5 October 2026 and published in the Official Gazette on 7 October 2026. The Order addresses textual ambiguities in the Digital Personal Data Protection Act, 2023.</p>
-
-      <h2>Key Amendments</h2>
-
-      <h3>1. Section 9(1): Processing of Personal Data of Children and Persons with Disabilities</h3>
-      <p>The Order clarifies the wording concerning the personal data of children and persons with disabilities who have lawful guardians, reinforcing the intended application of <strong>verifiable parental or lawful-guardian consent</strong> requirements.</p>
-      <p><strong>Business Impact:</strong> Businesses processing such personal data should review their consent collection mechanisms, guardian verification procedures and supporting documentation.</p>
-
-      <h3>2. Section 10(2)(c)(ii): Periodic Data Audits</h3>
-      <p>The Order replaces the word <strong>"audit" with "data audit"</strong> in the provision concerning periodic audits by Significant Data Fiduciaries (SDFs), clarifying the intended scope of the audit requirement.</p>
-      <p><strong>Business Impact:</strong> SDFs should review their data-audit processes and compliance frameworks to ensure alignment with the clarified provision.</p>
-
-      <h2>What Should Businesses Do?</h2>
-      <ul>
-        <li>Assess the applicability of these amendments to their operations</li>
-        <li>Review relevant privacy and consent procedures</li>
-        <li>Ensure that data-governance and audit frameworks remain aligned with the DPDP Act and applicable rules</li>
-      </ul>
-      <p>The Order primarily addresses <strong>textual and interpretative ambiguities</strong>, rather than introducing an entirely new set of compliance obligations.</p>
-
-      <h2>Read the Official Order</h2>
-<p>For the complete text, refer to the <strong>Digital Personal Data Protection (Removal of Difficulties) Order, 2026</strong> — <a href="https://egazette.gov.in/WriteReadData/2026/276885.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-400 underline hover:text-blue-300">Official Gazette notification (S.O. 5458(E))</a>.</p>
-      <p><em>This update is for general informational purposes and should not be construed as legal advice.</em></p>
-    `,
+    content: '', // full text: data/insight-content/dpdp-removal-of-difficulties-order-2026.ts
     author: 'Rojalin Panda',
     date: '7 Oct 2026',
-    readTime: '4 min read',
+    readTime: '',
     slug: 'dpdp-removal-of-difficulties-order-2026'
   },
   {
@@ -258,65 +188,10 @@ const rawInsights: Insight[] = [
     categoryIcon: 'Shield',
     title: 'India Launches Data Protection Board Portal: A Major Step Towards Strengthening Digital Privacy Governance',
     excerpt: 'The official portal of the Data Protection Board of India (DPBI) went live on 13 November 2026, opening Consent Manager registration. What the portal does, what it does not yet do, and how businesses should prepare.',
-    content: `
-      <p><em>New Delhi, 17 November 2026</em></p>
-      <p>India has taken another significant step towards strengthening its digital personal data protection framework with the launch of the official online portal of the Data Protection Board of India (DPBI) on 13 November 2026.</p>
-      <p>The development marks an important milestone in the implementation of the Digital Personal Data Protection Act, 2023 (DPDPA), which aims to establish a comprehensive legal framework for protecting individuals' digital personal data while enabling organisations to process such information for lawful purposes.</p>
-      <p>The Data Protection Board of India was formally established by the Ministry of Electronics and Information Technology (MeitY) through Gazette Notification G.S.R. 844(E), dated 13 November 2025, under Section 18 of the DPDP Act, 2023. Its headquarters are designated to be in the National Capital Region.</p>
-
-      <h2>What Is the Data Protection Board of India?</h2>
-      <p>The Data Protection Board of India is a statutory body established under the DPDP Act, 2023. It is intended to function as an independent, digital-first adjudicatory authority responsible for overseeing compliance and addressing matters arising under the data protection framework.</p>
-      <p>Its key responsibilities include:</p>
-      <ul>
-        <li>Inquiring into personal data breaches and instances of non-compliance.</li>
-        <li>Addressing complaints and grievances under the DPDP Act.</li>
-        <li>Issuing directions for corrective and remedial measures.</li>
-        <li>Imposing monetary penalties for violations in accordance with the Act.</li>
-        <li>Performing other functions assigned under the applicable provisions of the Act.</li>
-      </ul>
-      <p>The Board is designed to operate through a technology-enabled and digital-by-design framework, supporting transparency, accessibility and efficient resolution of data protection matters.</p>
-
-      <h2>Official Portal Goes Live</h2>
-      <p>The launch of the official DPBI portal on 13 November 2026 represents an important step towards operationalising India's data protection ecosystem.</p>
-      <p>The portal, available at <a href="https://dpbi.gov.in/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 underline">dpbi.gov.in</a>, provides an online interface for Consent Manager registration and related information.</p>
-      <p>Consent Managers have an important role under the DPDP Act. They enable individuals, known as Data Principals, to give, manage, review and withdraw their consent through an accessible and interoperable platform. The availability of the portal is therefore a significant development for organisations planning to participate in India's emerging consent management ecosystem.</p>
-
-      <h2>What Does This Mean for Businesses?</h2>
-      <p>The establishment and digital operationalisation of the Data Protection Board signal the government's continued progress towards implementing India's data protection regime.</p>
-      <p>Businesses, startups, financial institutions, technology companies, e-commerce platforms, healthcare organisations and other entities processing digital personal data should use this development as an opportunity to strengthen their privacy and data governance practices. Organisations should focus on:</p>
-      <ul>
-        <li><strong>Data Mapping:</strong> Identifying the personal data they collect, process, store and share.</li>
-        <li><strong>Privacy Notices:</strong> Ensuring that privacy notices clearly communicate the purposes of data processing.</li>
-        <li><strong>Consent Management:</strong> Establishing appropriate mechanisms for obtaining and managing consent.</li>
-        <li><strong>Data Security:</strong> Implementing reasonable security safeguards to protect personal data.</li>
-        <li><strong>Breach Management:</strong> Developing procedures for identifying, reporting and responding to personal data breaches.</li>
-        <li><strong>Individual Rights:</strong> Establishing processes to respond to requests from Data Principals.</li>
-        <li><strong>Governance and Accountability:</strong> Assigning clear responsibilities for data protection and regulatory compliance.</li>
-      </ul>
-
-      <h2>Is the Data Protection Board Fully Operational?</h2>
-      <p>While the Board has been legally established and its online portal has gone live, its full adjudicatory functioning should be distinguished from the portal's launch.</p>
-      <p>As of 17 November 2026, publicly available information indicates that the appointment process for the Chairperson and four Members was initiated by MeitY in 2026. The recruitment process and constitution of the Board's leadership remain important steps towards its full operational readiness.</p>
-      <p>Businesses should therefore distinguish between the portal's current Consent Manager registration functionality and the Board's wider complaint-handling and enforcement responsibilities under the phased implementation of the DPDP Act.</p>
-
-      <h2>The Road Ahead for India's Data Protection Framework</h2>
-      <p>The DPDP Act, 2023, together with the Digital Personal Data Protection Rules, 2025, provides the foundation for a framework that balances individual privacy rights with the legitimate needs of businesses and organisations to process digital personal data.</p>
-      <p>For businesses, the message is clear: data protection should no longer be viewed merely as a legal formality. It should become an integral part of corporate governance, risk management, information security and business excellence. As India's digital economy continues to expand, the Data Protection Board of India is expected to play a significant role in strengthening accountability, promoting responsible data processing and building public trust in the digital ecosystem.</p>
-
-      <h2>Related Reading</h2>
-      <ul>
-        <li><a href="/provisions" class="text-blue-400 hover:text-blue-300 underline">Key Provisions of the DPDP Act</a> — chapter-wise overview, including the Board (Chapter V)</li>
-        <li><a href="/obligations" class="text-blue-400 hover:text-blue-300 underline">Obligations of Data Fiduciaries</a></li>
-        <li><a href="/penalties" class="text-blue-400 hover:text-blue-300 underline">Penalties under the DPDP Act</a> — up to ₹250 crore</li>
-        <li><a href="/lawful-processing" class="text-blue-400 hover:text-blue-300 underline">Lawful Processing and Consent Managers</a></li>
-      </ul>
-
-      <p><strong>Official references:</strong> Ministry of Electronics and Information Technology (MeitY); Digital Personal Data Protection Act, 2023; DPDP Rules, 2025; Data Protection Board of India portal: <a href="https://dpbi.gov.in/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 underline">dpbi.gov.in</a>.</p>
-      <p><em>This update is for general informational purposes and should not be construed as legal advice.</em></p>
-    `,
+    content: '', // full text: data/insight-content/data-protection-board-portal-launch-2026.ts
     author: 'Shilpi Kulshrestha',
     date: '17 Nov 2026',
-    readTime: '5 min read',
+    readTime: '',
     slug: 'data-protection-board-portal-launch-2026'
   },
   {

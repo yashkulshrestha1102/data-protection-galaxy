@@ -26,6 +26,8 @@ import { saasRoles } from "./saas-data-fiduciary-or-processor";
 import { itActTransition } from "./it-act-spdi-rules-to-dpdp-act";
 import { startupsSmes } from "./dpdp-compliance-startups-smes";
 import { directorLiability } from "./dpdp-act-director-liability";
+import { rodOrder2026 } from "./dpdp-removal-of-difficulties-order-2026";
+import { dpbPortal2026 } from "./data-protection-board-portal-launch-2026";
 
 export const INSIGHT_UPDATES: Record<string, InsightUpdate> = {
   "dpdp-compliance-guide": dpdpComplianceGuide,
@@ -52,4 +54,6 @@ export const INSIGHT_UPDATES: Record<string, InsightUpdate> = {
   "it-act-spdi-rules-to-dpdp-act": itActTransition,
   "dpdp-compliance-startups-smes": startupsSmes,
   "dpdp-act-director-liability": directorLiability,
+  "dpdp-removal-of-difficulties-order-2026": rodOrder2026,
+  "data-protection-board-portal-launch-2026": dpbPortal2026,
 };
