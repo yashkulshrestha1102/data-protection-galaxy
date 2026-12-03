@@ -3,6 +3,41 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  cppaHondaSnyder: {
+    title: "CPPA enforcement actions: key lessons from Honda, Todd Snyder and Healthline",
+    publisher: "Coblentz Patch Duffy & Bass",
+    url: "https://www.coblentzlaw.com/news/cppa-enforcement-actions-key-lessons-from-honda-todd-snyder-and-healthline/",
+  },
+  cppaTractorSupply: {
+    title: "CPPA expands enforcement with record $1.35 million fine against Tractor Supply (September 2025)",
+    publisher: "Buchalter",
+    url: "https://www.buchalter.com/insights/cppa-expands-enforcement-with-record-1-35-million-fine-against-tractor-supply/",
+  },
+  oagHealthline: {
+    title: "Attorney General Bonta announces largest CCPA settlement to date, secures $1.55 million from Healthline.com (1 July 2025)",
+    publisher: "California Department of Justice, Office of the Attorney General",
+    url: "https://oag.ca.gov/node/604800",
+  },
+  iappGmCcpa: {
+    title: "California authorities announce largest CCPA fine to date (General Motors, May 2026)",
+    publisher: "IAPP",
+    url: "https://iapp.org/news/a/california-authorities-announce-largest-ccpa-fine-to-date",
+  },
+  dropProcess: {
+    title: "Processing DROP requests — obligations of data brokers",
+    publisher: "California Privacy Protection Agency (CalPrivacy)",
+    url: "https://privacy.ca.gov/drop-for-data-brokers/process-drop-requests/",
+  },
+  iappDrop: {
+    title: "CalPrivacy unpacks DROP updates on consumer participation, upcoming enforcement (March 2026)",
+    publisher: "IAPP",
+    url: "https://iapp.org/news/a/calprivacy-unpacks-drop-updates-on-consumer-participation-upcoming-enforcement",
+  },
+  ab566: {
+    title: "Governor signs California Opt Me Out Act (AB 566) requiring browser opt-out preference signals (8 October 2025)",
+    publisher: "California Privacy Protection Agency",
+    url: "https://cppa.ca.gov/announcements/2025/20251008_2.html",
+  },
   scconlineRod: {
     title: "DPDP (Removal of Difficulties) Order 2026 (15 October 2026)",
     publisher: "SCC Online Blog",
