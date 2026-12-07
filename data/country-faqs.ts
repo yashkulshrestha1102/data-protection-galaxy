@@ -122,18 +122,18 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
       a: "Transfers outside Serbia are allowed only to countries on the 'adequate protection' list or under specific safeguards like Standard Contractual Clauses (SCCs) approved by the Commissioner."
     }
   ],
-  armenia: [
+  'armenia': [
     {
-      q: "What are the data localisation rules in Armenia?",
-      a: "Armenia does not have a general data localisation mandate. However, the law requires that cross-border transfers only happen to countries with 'adequate' protection. The Ministry of Justice maintains a list of such countries."
+      q: "What is Armenia's data protection law?",
+      a: "Armenia's Law on Protection of Personal Data (HO-49-N) was adopted on 18 May 2015 and has applied since 1 July 2015. It is supervised by the Personal Data Protection Agency of the Ministry of Justice."
     },
     {
-      q: "Does Armenia require a Data Protection Officer (DPO)?",
-      a: "Partially. The Law on Protection of Personal Data (2015) may require a DPO only for specific high-risk organizations or sectors. It is not universally mandatory for all businesses."
+      q: "Does Armenia require data localisation?",
+      a: "No general localisation rule applies. Cross-border transfers are allowed to countries that ensure an adequate level of protection, such as parties to Convention 108 or countries listed by the Agency; otherwise transfers generally need the Agency's permission or another legal basis."
     },
     {
-      q: "What are the breach notification requirements in Armenia?",
-      a: "Armenia's law has limited breach notification requirements. It may only require notifying the regulator (Ministry of Justice) without explicitly mandating notification to affected individuals."
+      q: "Does Armenia require a Data Protection Officer?",
+      a: "The 2015 law does not impose a general DPO requirement. Processors must take technical and organisational measures to protect data and may have notification obligations to the Agency."
     }
   ],
   rwanda: [
@@ -150,32 +150,32 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
       a: "Transfers are permitted to countries with adequate data protection laws. If transferred to a country without adequate protection, the data controller must ensure appropriate safeguards are in place or obtain explicit consent."
     }
   ],
-  uzbekistan: [
+  'uzbekistan': [
     {
-      q: "What are the data localisation rules in Uzbekistan?",
-      a: "Uzbekistan's Law on Personal Data (2019) has strict localisation requirements. Personal data of Uzbek citizens must be stored on servers physically located within Uzbekistan. This is a critical requirement for Indian tech companies operating there."
+      q: "Does Uzbekistan require data localisation?",
+      a: "Yes. Since 2021, Article 27-1 of the Law on Personal Data (No. ZRU-547 of 2 July 2019) requires owners and operators to collect, systematise and store personal data of Uzbek citizens using technical means physically located in Uzbekistan and registered in the State Register of Personal Databases."
     },
     {
-      q: "Does Uzbekistan require a Data Protection Officer (DPO)?",
-      a: "Partially. The law may require a DPO only for specific high-risk organizations or sectors. It is not universally mandatory for all businesses."
+      q: "What registration duties apply in Uzbekistan?",
+      a: "Personal databases must be registered in the State Register of Personal Databases maintained by the authorised state body."
     },
     {
-      q: "What are the breach notification requirements in Uzbekistan?",
-      a: "Uzbekistan's law has limited breach notification requirements. It may only require notifying the regulator (Personalization Agency) without mandating notification to affected individuals."
+      q: "Does Uzbekistan require a Data Protection Officer?",
+      a: "The law requires owners and operators to designate a structural unit or responsible person for organising personal data processing and protection. Check current implementing acts for details."
     }
   ],
-  kyrgyzstan: [
+  'kyrgyzstan': [
     {
-      q: "What are the penalties for non-compliance in Kyrgyzstan?",
-      a: "Kyrgyzstan's data protection framework (2008) is outdated and enforcement is weak. There are no significant penalties for non-compliance compared to modern laws like GDPR or DPDPA. However, organizations should still follow best practices."
+      q: "What is Kyrgyzstan's data protection law?",
+      a: "Kyrgyzstan's Law No. 58 on Personal Information of 14 April 2008 regulates personal data, with a State Agency for Personal Data Protection established in 2021. Enforcement practice has been limited, and a broader digital legislation reform is in progress."
     },
     {
-      q: "Does Kyrgyzstan require a Data Protection Officer (DPO)?",
-      a: "Partially. The law may require a DPO only for specific high-risk organizations or sectors. It is not universally mandatory for all businesses."
+      q: "Does Kyrgyzstan require a Data Protection Officer?",
+      a: "The 2008 law does not impose a general DPO requirement; holders of personal data arrays must register and protect the data they hold."
     },
     {
-      q: "How does Kyrgyzstan handle cross-border data transfers?",
-      a: "Cross-border transfers are generally permitted, but the law allows the state to restrict transfers to countries that do not provide adequate protection for personal data."
+      q: "How does Kyrgyzstan handle cross-border transfers?",
+      a: "Transfers are permitted where the receiving country ensures an adequate level of protection, and otherwise only under the conditions set out in the law, such as the data subject's consent."
     }
   ],
   'north-macedonia': [
@@ -213,110 +213,110 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   'china': [
   {
     q: "What are the maximum penalties under China's PIPL?",
-    a: "Under Article 66 of the Personal Information Protection Law (PIPL, effective 1 November 2021), the Cyberspace Administration of China (CAC) can impose fines of up to RMB 50 million (approx. USD 7 million) or 5% of the preceding year's turnover for serious violations, plus confiscation of illegal gains and possible business licence revocation. Individuals directly responsible can be fined between RMB 100,000 and RMB 1 million and banned from holding senior data-protection roles for up to 10 years."
+    a: "Under Article 66 of the Personal Information Protection Law (in force 1 November 2021), serious violations can attract fines of up to RMB 50 million or 5% of the previous year's turnover, confiscation of illegal gains, suspension of business and revocation of licences. Directly responsible individuals can be fined RMB 100,000 to RMB 1 million and barred for a period from serving as directors, senior managers or personal information protection officers. Separately, the amended Cybersecurity Law, in force from 1 January 2026, raised fines under that law, up to RMB 10 million for severe violations."
   },
   {
-    q: "Does China's PIPL mandate data localisation?",
-    a: "Yes. Article 40 of the PIPL requires Critical Information Infrastructure Operators (CIIOs) and handlers of personal information exceeding the CAC's volume thresholds (currently 1 million individuals, or 100,000 in sensitive data) to store that data within mainland China. Cross-border transfer of such data requires a CAC security assessment, certification by a CAC-approved body, or execution of the standard contract (SCC) filed with the provincial CAC."
+    q: "When must personal information be kept in China and how can it be exported?",
+    a: "Article 40 requires critical information infrastructure operators and handlers processing personal information above CAC-set volumes to store it in China and pass a CAC security assessment before export. Other exporters use the CAC security assessment, the standard contract filing or certification depending on volume and sensitivity; the Provisions on Promoting and Regulating Cross-Border Data Flows, in force since 22 March 2024, exempt several common scenarios and raised the thresholds."
   },
   {
-    q: "When must a Data Protection Officer be appointed under PIPL?",
-    a: "Article 52 of the PIPL requires a designated DPO for handlers that (a) process personal information at large scale, (b) are CIIOs, or (c) process sensitive information at scale. The DPO must have relevant expertise, and their contact details must be publicly disclosed. Article 54 additionally requires regular compliance audits, and large-scale handlers must complete a Personal Information Protection Impact Assessment (PIPIA) for high-risk processing activities."
+    q: "Does China require a personal information protection officer and audits?",
+    a: "Handlers processing personal information above the volume set by the CAC must appoint a personal information protection officer (Article 52), and overseas handlers covered by the PIPL must appoint a representative in China (Article 53). Handlers must conduct regular compliance audits (Article 54); the CAC's Measures for Personal Information Protection Compliance Audits took effect on 1 May 2025. Impact assessments are required before high-risk processing (Article 55)."
   },
   {
-    q: "How does PIPL regulate sensitive personal information?",
-    a: "Article 28 defines sensitive information to include biometrics, religious belief, specific identity, medical health, financial accounts and location data of individuals under 14. Processing requires separate, specific written consent (Article 29) and a necessity-based purpose test. A PIPIA must be conducted and documented before processing, and handling data of minors under 14 triggers the stricter rules of the Minor Protection Law and CAC's 2023 Measures on Children's Personal Network Information."
-  },
+    q: "How does PIPL treat sensitive personal information?",
+    a: "Sensitive personal information includes biometrics, religious beliefs, specific identities, medical health, financial accounts, location tracking and all personal information of minors under 14 (Article 28). It may be processed only for a specific purpose with sufficient necessity and strict protective measures, generally with separate consent (Article 29), and processing of under-14s' data requires parental consent (Article 31)."
+  }
 ],
   'japan': [
   {
-    q: "What are the breach notification timelines under Japan's APPI?",
-    a: "Since the April 2022 APPI amendment, Personal Information Business Operators must notify the Personal Information Protection Commission (PPC) 'promptly' (in practice within 3–5 days) when a breach involves sensitive or 'special care-required' personal information, or when there is a high risk of financial damage from leaked data such as credit card numbers. Affected data subjects must also be notified promptly, and the PPC publishes non-anonymised summaries of notified incidents on its website."
+    q: "When must a data breach be reported under Japan's APPI?",
+    a: "Since 1 April 2022, businesses must report to the Personal Information Protection Commission and notify affected individuals where a leak involves special care-required personal information, may cause financial damage, may have been caused for a wrongful purpose (such as unauthorised access), or affects more than 1,000 individuals. A preliminary report is due promptly and a final report within 30 days (60 days where a wrongful purpose is involved)."
   },
   {
-    q: "What penalties apply under Japan's APPI?",
-    a: "The 2022 amendment raised administrative fines significantly: an order to suspend business can be backed by fines of up to JPY 100 million (approx. USD 670,000) for corporations that violate PPC orders (Article 84). Criminal penalties for individuals who leak personal information databases for profit include up to one year's imprisonment and fines of JPY 500,000, rising to one year and JPY 1 million if PPC orders are defied."
+    q: "What penalties apply under the APPI?",
+    a: "Violating a PPC order can lead to up to one year's imprisonment or a fine of up to JPY 1 million for individuals, and a fine of up to JPY 100 million for corporations. Providing or stealthily using a personal information database for illegal gain is also a criminal offence, with corporate fines of up to JPY 100 million. The PPC can also issue guidance, recommendations and orders."
   },
   {
-    q: "Does Japan require appointment of a Data Protection Officer?",
-    a: "The APPI does not use the term 'DPO' but Article 12(5) requires a Personal Information Protection Supervisor — functionally equivalent — to be designated to oversee compliance. The role is mandatory for all Personal Information Business Operators; unlike the GDPR there is no exemption based on size or risk, though the PPC's guidance is proportionate to processing volume. The supervisor's contact details must be made available to data subjects for handling inquiries."
+    q: "Does Japan require a Data Protection Officer?",
+    a: "No. The APPI does not require a DPO. Businesses must take necessary and appropriate security control measures — organisational, personnel, physical and technical — supervise employees and contractors, and make certain information, including how to make requests and complaints, available to individuals."
   },
   {
-    q: "How does Japan treat cross-border transfers of personal data?",
-    a: "Article 28 of the APPI permits transfers to foreign third parties only with the data subject's consent, plus either (a) the recipient country being recognised by the PPC as having an equivalent protection level (currently none yet designated), (b) the recipient adhering to an approved PPP (Personal Information Protection Programme) certified by an authorised body in Japan, or (c) alternative safeguards equivalent to those under Japanese law. The data subject must be informed in advance of the recipient's country and the available recourse."
-  },
+    q: "How are cross-border transfers regulated in Japan?",
+    a: "Providing personal data to a third party in a foreign country requires the individual's prior consent, given after being informed about the destination country's data protection system, unless the country is recognised by the PPC as having an equivalent system (the EU/EEA and the UK) or the recipient has a system meeting PPC standards, for example through contractual arrangements or APEC CBPR certification."
+  }
 ],
   'south-korea': [
   {
-    q: "What fines can the PIPC impose under PIPA?",
-    a: "Following the September 2023 amendments, the Personal Information Protection Commission (PIPC) can levy administrative fines up to 3% of total revenue (sales) related to the violation — capped at KRW 3% of consolidated global turnover for overseas-transfer breaches. For criminal penalties, intentional leakage of personal information can result in up to 5 years' imprisonment or KRW 50 million (approx. USD 38,000) in fines; the 2020 amendment also introduced collective redress (class-action) rights."
+    q: "What fines can the PIPC impose under Korea's PIPA?",
+    a: "Since the 2023 amendments, the Personal Information Protection Commission can impose penalty surcharges of up to 3% of total revenue, excluding revenue unrelated to the violation. Amendments passed on 12 February 2026 and promulgated on 10 March 2026, taking effect mainly on 11 September 2026, allow surcharges of up to 10% of total revenue for repeated or serious violations, including major breaches."
   },
   {
-    q: "When is a Personal Information Protection Officer (PIPO) mandatory in Korea?",
-    a: "Article 31 of PIPA requires designating a PIPO for: all public institutions; private processors handling personal information of 1,000 or more data subjects per day on average; and any processor handling sensitive or unique-identification information of 1,000 or more individuals. The PIPO must be an executive or employee with relevant expertise, the appointment must be notified to the PIPC, and the contact details must be published on the processor's website."
+    q: "Must every organisation appoint a Chief Privacy Officer in Korea?",
+    a: "Yes. Every personal information controller must designate a chief privacy officer responsible for personal information processing (Article 31). Larger controllers must meet qualification and independence requirements set by the Enforcement Decree, and the 2026 amendments strengthen accountability at the level of senior management."
   },
   {
-    q: "What are the breach notification deadlines under PIPA?",
-    a: "Under Article 33, processors must notify the PIPC within 72 hours of becoming aware of a personal information breach, regardless of the number of affected individuals — the 1,000-individual threshold for PIPC notification was removed by the 2020 amendment. Where sensitive or unique-identification information is involved, or where theft, loss or leakage affects 1,000 or more individuals, the data subjects themselves must also be notified without delay, with details of the breach and mitigation measures."
+    q: "What are Korea's breach notification rules?",
+    a: "Controllers must notify affected data subjects and report to the PIPC or the Korea Internet & Security Agency within 72 hours of becoming aware of a breach where it involves 1,000 or more data subjects, sensitive or unique identification information, or unauthorised external access such as hacking. Notification to data subjects is required regardless of the number affected."
   },
   {
-    q: "How does PIPA handle pseudonymised data after the 2023 amendment?",
-    a: "The September 2023 amendment (effective 15 March 2024) created a parallel regime for pseudonymised information, allowing processors to combine, process or provide pseudonymised data to third parties for research, statistics, or public-interest purposes without separate consent. To qualify, pseudonymisation must meet PIPC-prescribed technical standards (replacement, deletion, scrambling of identifiers), and recipients must obtain PIPC approval or notify the PIPC depending on the use case."
-  },
+    q: "How does PIPA treat pseudonymised data and AI?",
+    a: "Since August 2020, pseudonymised information may be processed without consent for statistics, scientific research and public-interest archiving, subject to safeguards, and datasets can be combined through designated specialist agencies. A further amendment with special provisions on using personal information for AI development was passed on 20 August 2026 and is expected to take effect six months after promulgation."
+  }
 ],
   'singapore': [
   {
     q: "What is the maximum financial penalty under Singapore's PDPA?",
-    a: "Following the 2020 amendments to the Personal Data Protection Act (PDPA), the Personal Data Protection Commission (PDPC) can impose financial penalties of up to SGD 1 million (approx. USD 740,000) or 10% of the organisation's annual turnover in Singapore — whichever is higher — for violations committed on or after 1 February 2021. For organisations with turnover below SGD 10 million, the cap remains SGD 1 million."
+    a: "Since 1 October 2022, the PDPC can impose financial penalties of up to 10% of an organisation's annual turnover in Singapore where that turnover exceeds SGD 10 million, or SGD 1 million in any other case."
   },
   {
-    q: "What are the mandatory breach notification rules under the PDPA?",
-    a: "Under Sections 26A–26E (effective 1 February 2021), organisations must notify the PDPC within 3 calendar days of assessing a notifiable breach as significant — defined as affecting 500 or more individuals or causing significant harm (e.g., involving sensitive data like financial or health information). Affected individuals must be notified 'as soon as practicable', and the notification regime excludes certain categories such as employee data handled under HR arrangements."
+    q: "When must a data breach be notified in Singapore?",
+    a: "Since 1 February 2021, an organisation must notify the PDPC within 3 calendar days of assessing that a breach is notifiable — that is, it results or is likely to result in significant harm to affected individuals, or affects 500 or more individuals. Affected individuals must be notified on or after notifying the PDPC where significant harm is likely, unless an exception applies."
   },
   {
-    q: "Is appointment of a Data Protection Officer mandatory in Singapore?",
-    a: "Yes — Section 11(3) of the PDPA requires every organisation to designate one or more Data Protection Officers (DPOs), with no size or risk-based exemptions. The DPO can be an internal employee or an external service provider, must be identifiable by name or designation, and the organisation must publicise the DPO's contact information (business contact number, email and postal address) on its website or other reasonable channels. The DPO is accountable to the PDPC for compliance matters."
+    q: "Is a Data Protection Officer mandatory in Singapore?",
+    a: "Yes. Every organisation must designate at least one individual responsible for ensuring compliance with the PDPA (section 11(3)) and make that person's business contact information available to the public."
   },
   {
-    q: "How does Singapore's PDPA regulate cross-border data transfers?",
-    a: "Under the Transfer Limitation Obligation (Section 26), organisations may transfer personal data outside Singapore only if the recipient is bound by legally enforceable obligations that are 'comparable' to the PDPA's protection standards. Compliance can be achieved via (a) the recipient being subject to a law binding it to comparable standards, (b) a contract imposing comparable obligations, or (c) binding corporate rules (BCRs). The PDPC's Advisory Guidelines on Key Concepts provide model contractual clauses for cross-border transfers."
-  },
+    q: "How does Singapore regulate cross-border transfers?",
+    a: "Under the Transfer Limitation Obligation, an organisation may transfer personal data outside Singapore only if it ensures the recipient is bound by legally enforceable obligations providing a standard of protection comparable to the PDPA — for example through law, contract, binding corporate rules or recognised certifications such as APEC CBPR. The PDPC has issued guidance on using the ASEAN Model Contractual Clauses."
+  }
 ],
   'malaysia': [
   {
-    q: "What penalties apply under Malaysia's PDPA 2010?",
-    a: "Under the Personal Data Protection Act 2010, the majority of offences are criminal — for example, unlawful collection or processing carries fines up to MYR 500,000 (approx. USD 106,000) and/or up to 3 years' imprisonment (Section 130). Failure to comply with an enforcement notice from the Personal Data Protection Department (JPDP) under the Ministry of Communications can result in fines up to MYR 200,000 and/or 3 years' imprisonment, with higher penalties for repeat offences involving sensitive data."
+    q: "What changed with Malaysia's PDPA amendments?",
+    a: "The Personal Data Protection (Amendment) Act 2024 received royal assent on 9 October 2024 and came into force in three phases in 2025. From 1 April 2025 the term 'data user' became 'data controller', processors became directly subject to the security principle, biometric data became sensitive data, the whitelist regime for transfers was removed and maximum penalties rose. From 1 June 2025 DPO appointment, mandatory breach notification and data portability took effect."
   },
   {
-    q: "Does Malaysia require registration of data users and appointment of DPOs?",
-    a: "Unlike the GDPR, Malaysia's PDPA requires 'data users' (controllers) in specified sectors — including communications, banking, insurance, health, transportation, education, and retail — to register with the JPDP, with failure to do so punishable by fines up to MYR 500,000 and/or 3 years' imprisonment (Section 16). There is no explicit DPO mandate, but the JPDP's 2024 guidance recommends appointing a Data Protection Officer for high-risk processing, particularly for transfers of personal data outside Malaysia."
+    q: "What penalties apply under Malaysia's PDPA?",
+    a: "Breach of the Personal Data Protection Principles is an offence punishable by a fine of up to RM 1 million and/or imprisonment of up to 3 years (previously RM 300,000 and 2 years). Other offences under the Act also carry criminal penalties."
   },
   {
-    q: "How does Malaysia handle cross-border data transfers?",
-    a: "Section 129 of the PDPA prohibits transfer of personal data outside Malaysia unless an exception applies — including the Minister's written approval of the destination country, the data subject's consent, transfer necessary for contract performance, or transfer to specified 'white-listed' countries. As of 2024 the Minister of Communications has not formally gazetted any approved country list, so most cross-border transfers rely on consent or contractual safeguards, though the long-awaited PDPA Amendment Bill proposes an adequacy-based regime."
+    q: "What are Malaysia's breach notification and DPO rules?",
+    a: "Since 1 June 2025, data controllers must notify the Personal Data Protection Commissioner of a notifiable personal data breach as soon as practicable and within 72 hours, and notify affected individuals within 7 days where the breach is likely to cause significant harm. Data controllers and data processors must appoint at least one DPO, following the Commissioner's guidelines issued in 2025."
   },
   {
-    q: "What are the breach notification requirements in Malaysia?",
-    a: "The PDPA 2010 does not currently impose a mandatory breach notification obligation on data users — notification is voluntary, and the JPDP encourages reporting via the NFP (National Fraud Portal) or directly to the department. However, sector-specific regimes (e.g., Bank Negara Malaysia's RM 22/2019 Risk Management in Technology policy) require licensed financial institutions to notify BNM within 1 hour of a critical incident, and the 2024 PDPA Amendment Bill proposes a 72-hour notification to the JPDP."
-  },
+    q: "How can personal data be transferred out of Malaysia?",
+    a: "Since 1 April 2025, data controllers may transfer personal data abroad where the destination has a law substantially similar to the PDPA or ensuring an equivalent level of protection, or where other conditions apply, such as consent or contractual necessity. The previous ministerial whitelist regime no longer applies."
+  }
 ],
   'philippines': [
   {
-    q: "What penalties can the National Privacy Commission impose under the Data Privacy Act 2012?",
-    a: "Under Sections 25–36 of the Data Privacy Act of 2012 (RA 10173), the National Privacy Commission (NPC) can recommend prosecution for criminal penalties including imprisonment of 1 to 6 years and fines from PHP 500,000 to PHP 5 million (approx. USD 9,000–89,000), with higher penalties (up to PHP 5 million and 6 years) for unauthorised processing of sensitive personal information. Convicted offenders may also face temporary or permanent disqualification from public office and forfeiture of assets."
+    q: "What penalties apply under the Philippine Data Privacy Act?",
+    a: "The Data Privacy Act of 2012 (Republic Act No. 10173) provides criminal penalties for offences such as unauthorised processing, access due to negligence and improper disposal, with imprisonment of up to six years and fines of up to PHP 5 million depending on the offence and whether sensitive personal information is involved. The National Privacy Commission can also issue compliance orders and impose administrative fines under its rules."
   },
   {
-    q: "Is appointment of a Data Protection Officer mandatory in the Philippines?",
-    a: "Yes. NPC Circular 16-03 and Section 11(e) of the IRR (Implementing Rules and Regulations) require all Personal Information Controllers (PICs) and Personal Information Processors (PIPs) processing personal data of 1,000 or more individuals, or processing sensitive personal information of any number of individuals, to designate a Data Protection Officer (DPO). The DPO must be registered with the NPC via the Philippine Data Privacy Registration System, and contact details must be published; for heads of agencies, the role is statutory."
+    q: "Is a Data Protection Officer mandatory in the Philippines?",
+    a: "Yes. The Implementing Rules and Regulations require personal information controllers and processors to designate a data protection officer accountable for compliance. Organisations meeting thresholds set by the NPC (such as 250 or more employees, or processing sensitive personal information of 1,000 or more individuals) must also register their data processing systems and DPO with the NPC."
   },
   {
-    q: "What are the breach notification timelines under the Philippine Data Privacy Act?",
-    a: "Under NPC Circular 16-03, personal information breaches involving sensitive personal information or those affecting 100 or more data subjects must be notified to the NPC within 72 hours of knowledge of the breach. Affected data subjects must be notified 'in the most expedient time' after determining the scope and severity of the breach, with notification exempted only where lawful exemption applies or when the data was encrypted with a key not compromised in the breach."
+    q: "What are the breach notification rules in the Philippines?",
+    a: "Under NPC rules, a controller must notify the NPC and affected data subjects within 72 hours of knowledge of a breach where sensitive personal information or information that may enable identity fraud is involved, the data is reasonably believed to have been acquired by an unauthorised person, and the breach is likely to give rise to a real risk of serious harm."
   },
   {
-    q: "How does the Philippines regulate cross-border data transfers?",
-    a: "Section 21 of the IRR requires the National Privacy Commission to publish a list of countries with adequate data protection laws; until that list is finalised (none yet published), the NPC permits cross-border transfers based on the data subject's consent, contractual safeguards, or BCRs. The data exporter remains accountable for the recipient's compliance, and the NPC has issued Advisory Opinion 2017-01 indicating transfers to GDPR-compliant entities are presumed adequate."
-  },
+    q: "How does the Philippines regulate cross-border transfers?",
+    a: "The Act follows an accountability approach rather than adequacy. Under section 21, the personal information controller remains responsible for personal information transferred to third parties, including abroad, and must use contractual or other reasonable means to ensure a comparable level of protection."
+  }
 ],
   'indonesia': [
   {
@@ -339,20 +339,20 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   'thailand': [
   {
     q: "What penalties apply under Thailand's PDPA?",
-    a: "Thailand's Personal Data Protection Act B.E. 2562 (2019), fully effective 1 June 2022, imposes administrative fines up to THB 5 million (approx. USD 140,000) for failures such as lacking a lawful processing basis, while criminal penalties for unlawful collection, use, or disclosure of personal data include up to 1 year's imprisonment and fines up to THB 1 million (Section 90). For unlawful disclosure of sensitive data (Section 91) the maximum criminal penalty rises to 1 year imprisonment and THB 1.5 million, with double penalties for repeat offences."
+    a: "The Personal Data Protection Act B.E. 2562 (2019), fully in force since 1 June 2022, provides administrative fines of up to THB 5 million, depending on the violation. Criminal penalties apply to unlawful use or disclosure of sensitive personal data that is likely to cause damage: up to six months' imprisonment and/or THB 500,000, rising to one year and/or THB 1 million where done for unlawful gain. Courts may also award punitive damages of up to twice actual damages."
   },
   {
     q: "Is a Data Protection Officer required under Thailand's PDPA?",
-    a: "Section 41 of the PDPA requires a Data Protection Officer (DPO) for: public authorities; entities engaged in regular monitoring of personal data or systems on a large scale; and entities whose core activities involve large-scale processing of sensitive personal data. The DPO's contact details must be published and notified to the Personal Data Protection Committee (PDPC) Office, and the DPO must be involved in all data protection matters including DPIAs and breach handling."
+    a: "Section 41 requires a DPO for public authorities designated by the PDPC, organisations whose core activities require regular and systematic monitoring of personal data on a large scale, and organisations whose core activities involve sensitive personal data. DPO contact details must be given to data subjects and the PDPC Office."
   },
   {
-    q: "What are the data breach notification requirements under the Thai PDPA?",
-    a: "Section 37 requires the Data Controller to notify the PDPC Office of any personal data breach that may cause significant harm to data subjects without delay and within 72 hours of becoming aware, unless the breach is unlikely to result in risk to data subject rights and freedoms. Affected data subjects must be notified without delay when the breach is likely to result in high risk, with details of the incident, mitigation, and available recourse."
+    q: "What are the breach notification rules in Thailand?",
+    a: "Under section 37(4) and PDPC notifications, the controller must notify the PDPC Office without delay and within 72 hours of becoming aware of a breach, unless it is unlikely to risk individuals' rights and freedoms. Where there is a high risk, affected individuals must also be notified without delay, with remedial measures."
   },
   {
-    q: "How does Thailand's PDPA regulate cross-border data transfers?",
-    a: "Section 28 of the PDPA permits cross-border transfers to a recipient in a foreign country only if that country has adequate data protection standards (to be designated by the PDPC, with an initial list expected in 2024), or if appropriate safeguards are in place — binding corporate rules, standard contractual clauses approved by the PDPC, or the recipient adhering to an approved certification mechanism. Specific consent, contract performance, or public-interest derogations also apply."
-  },
+    q: "How does Thailand regulate cross-border transfers?",
+    a: "Sections 28 and 29 allow transfers to countries with adequate protection standards as set by the PDPC, or with appropriate safeguards such as binding corporate rules or other safeguards prescribed by the PDPC, and in specified cases such as consent or contract performance. The PDPC has issued notifications setting out the transfer criteria and safeguards."
+  }
 ],
   'vietnam': [
   {
@@ -374,57 +374,57 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'taiwan': [
   {
-    q: "What penalties apply under Taiwan's Personal Data Protection Act?",
-    a: "Under the Personal Data Protection Act (PDPA, last major amendment 2016), administrative fines range from NT$20,000 to NT$2,000,000 (approx. USD 630–63,000) per violation for non-public sector entities, with up to NT$200,000 per affected individual for failure to take corrective action after notification. Criminal liability (Article 41) applies for unlawful collection or sale of personal data for profit, punishable by up to 5 years' imprisonment and fines up to NT$1,000,000; sensitive-data offences under Article 42 carry up to 2 years' imprisonment."
+    q: "Who enforces Taiwan's Personal Data Protection Act?",
+    a: "Today, sector competent authorities — such as the Financial Supervisory Commission for financial institutions — enforce the PDPA. A May 2023 amendment provided for an independent Personal Data Protection Commission; its Preparatory Office was set up on 5 December 2023. Further amendments, passed on 17 October 2025 and promulgated on 11 November 2025, give the Commission full supervisory powers; their effective date is to be set by the Executive Yuan."
   },
   {
-    q: "Does Taiwan require appointment of a Data Protection Officer?",
-    a: "Taiwan's PDPA does not impose a universal DPO mandate like the GDPR, but sectoral regulations do. For instance, the Financial Supervisory Commission's Regulations Governing Implementation of Personal Data Protection by Financial Institutions require a designated data protection responsible person. The National Development Council's 2023 'Personal Data Protection Act Amendment Draft' proposes mandatory DPOs for entities processing over 100,000 data subjects, but as of 2024 the amendment has not yet been enacted."
+    q: "What changes do the 2025 amendments make?",
+    a: "Once effective, the 2025 amendments require non-government entities to report data breaches to the Personal Data Protection Commission and notify affected individuals, keep incident records for inspection, and expand the Commission's inspection powers. Government agencies must appoint data protection officers. Until the amendments take effect, the current PDPA rules apply."
   },
   {
-    q: "How does Taiwan regulate cross-border transfers of personal data?",
-    a: "Article 21 of the PDPA restricts international transfers of personal data to: (a) recipients in countries with adequate protection standards (none yet designated by the government); (b) transfers under contractual safeguards; (c) transfers to affiliated entities with appropriate protection; or (d) transfers with the data subject's consent. Transfers may also be permitted for reasons of public interest, contractual necessity, or to protect the data subject's vital interests, subject to verification by the relevant competent authority."
+    q: "What penalties apply under Taiwan's PDPA?",
+    a: "Since the May 2023 amendment, a non-government entity that fails to take proper security measures can be fined NT$20,000 to NT$2 million, and NT$150,000 to NT$15 million if it fails to correct the problem within the time limit, or where the violation is serious. Criminal penalties apply to unlawful collection, processing or use of personal data for unlawful gain."
   },
   {
-    q: "What are the breach notification rules under Taiwan's PDPA?",
-    a: "Article 12 requires data controllers to notify the data subject 'in a timely manner' after a personal data breach has been discovered and remediation has been performed, by media, internet, or other appropriate means. Unlike the GDPR there is no explicit notification to a supervisory authority within a fixed deadline, and Taiwan has no single central data protection regulator — instead, sectoral regulators (e.g., FSC, NCC, MOHW) oversee compliance within their respective industries."
-  },
+    q: "How are cross-border transfers regulated in Taiwan?",
+    a: "Transfers are generally permitted, but under Article 21 the central competent authority may restrict a non-government entity's international transfer where, for example, it involves major national interests, is prohibited by treaty, the recipient country lacks sound personal data protection laws, or the transfer is intended to evade the PDPA. The National Communications Commission has used this power to restrict transfers by telecom operators to mainland China."
+  }
 ],
   'hong-kong': [
   {
-    q: "What penalties apply under Hong Kong's Personal Data (Privacy) Ordinance?",
-    a: "Hong Kong's PDPO (Cap. 486, originally enacted 1995) does not yet empower the Privacy Commissioner for Personal Data (PCPD) to impose direct administrative fines for general data protection breaches. However, the direct marketing provisions (Part VI, added in 2013) carry criminal penalties of up to HKD 1 million (approx. USD 128,000) and 5 years' imprisonment for repeat or aggravated direct marketing offences, and the 2021 'doxxing' amendments under Part 3A add up to 5 years' imprisonment and HKD 1 million fines for malicious disclosure of personal data."
+    q: "What penalties apply under Hong Kong's PDPO?",
+    a: "The Privacy Commissioner for Personal Data (PCPD) cannot currently impose administrative fines; monetary penalties require a criminal conviction, for example for breaching an enforcement notice or direct marketing rules. The 2021 anti-doxxing amendments created offences punishable by up to five years' imprisonment and fines of up to HK$1 million and gave the PCPD investigation and prosecution powers."
   },
   {
-    q: "Does Hong Kong require appointment of a Data Protection Officer?",
-    a: "Hong Kong's PDPO does not explicitly mandate appointment of a DPO, but the PCPD's 2024 Guidance on Data Protection Officer strongly recommends every data user to designate a DPO, particularly those handling large volumes of sensitive data. For some sectors — e.g., licensed banks under the Hong Kong Monetary Authority's Sound Practices — designation of a Data Protection Officer is enforced through supervisory circulars."
+    q: "Is breach notification mandatory in Hong Kong?",
+    a: "Not yet. Notification to the PCPD and affected individuals is voluntary. On 30 November 2026 the Government announced 18 cybersecurity and privacy measures, including PDPO amendments for mandatory breach notification within a set time, administrative fines, direct regulation of data processors and retention policies. The Legislative Council Panel on Constitutional Affairs is to be consulted on 21 December 2026."
   },
   {
-    q: "Are there mandatory data breach notification requirements in Hong Kong?",
-    a: "Hong Kong's PDPO currently has no statutory mandatory breach notification regime, though the PCPD's 2024 Data Breach Handling Guidance strongly encourages voluntary notification to the PCPD and affected individuals 'as soon as possible' (typically within 24–48 hours). The 2025 amendment bill (consultation concluded) proposes a mandatory notification regime with administrative fines up to HKD 1 million for failing to notify the PCPD of a 'notifiable data breach' within 3 days of becoming aware."
+    q: "Is a Data Protection Officer required in Hong Kong?",
+    a: "The PDPO does not require a DPO. The PCPD recommends a privacy management programme, including appointing a person responsible for compliance."
   },
   {
-    q: "How does Hong Kong regulate cross-border data transfers?",
-    a: "Section 33 of the PDPO — which would restrict transfers to countries without 'adequate' protection — has never been brought into force since the ordinance was enacted in 1995. As a practical substitute, the PCPD issued Recommended Model Contractual Clauses in May 2014 and updated guidance in 2023, encouraging data users to incorporate these clauses into cross-border transfer contracts; the PCPD's 2024 reform proposals suggest finally commencing Section 33 with an adequacy-determination mechanism."
-  },
+    q: "How are cross-border transfers regulated in Hong Kong?",
+    a: "Section 33 of the PDPO, which would restrict transfers outside Hong Kong, has never been brought into force. Data users remain responsible for data they transfer and the PCPD has issued Recommended Model Contractual Clauses for cross-border transfers. Transfers to mainland China may also engage China's PIPL rules."
+  }
 ],
   'pakistan': [
   {
-    q: "What is the status of Pakistan's Personal Data Protection Bill?",
-    a: "Pakistan's primary data protection statute — the Personal Data Protection Bill 2023 — was approved by the Federal Cabinet in May 2023 for tabling before the National Assembly and a revised draft was circulated in July 2024 by the Ministry of Information Technology and Telecommunication (MoITT). As of 2024 the Bill remains pending in Parliament; until enacted, data protection relies on the Prevention of Electronic Crimes Act 2016 (PECA) and sectoral regulation by the Pakistan Telecommunication Authority (PTA)."
+    q: "Does Pakistan have a data protection law?",
+    a: "Not a comprehensive one. As of 2026, the Personal Data Protection Bill prepared by the Ministry of Information Technology and Telecommunication (most recently the 2023 draft) has completed consultation but has not been passed by Parliament. Article 14 of the Constitution protects privacy, and the Prevention of Electronic Crimes Act 2016, amended in 2025, and sector rules apply in the meantime."
   },
   {
-    q: "What penalties are proposed under Pakistan's Personal Data Protection Bill?",
-    a: "Under the 2024 draft, the proposed National Commission for Personal Data Protection of Pakistan can impose administrative fines of up to PKR 15 million (approx. USD 54,000) plus 4% of the total worldwide annual turnover of the preceding financial year, modelled on GDPR-style sanctions. Criminal liability for unauthorised disclosure of sensitive data is also proposed, with imprisonment up to 3 years and fines up to PKR 5 million for repeat or wilful violations."
+    q: "What would the draft Bill do?",
+    a: "The 2023 draft would create a National Commission for Personal Data Protection, broadly follow the GDPR, regulate sensitive and critical personal data, and require DPOs for data controllers or processors classified as significant by the Commission. Provisions may change before enactment."
   },
   {
-    q: "Will Pakistan's Bill require appointment of a Data Protection Officer?",
-    a: "Yes — Section 18 of the 2024 draft Bill requires every Data Controller and Data Processor processing sensitive personal data, or processing personal data of more than 10,000 data subjects, to appoint a Data Protection Officer. Foreign entities processing Pakistani data subjects' data without a local presence must appoint a local representative registered with the National Commission; failure to do so carries administrative fines up to PKR 5 million."
+    q: "Would the draft Bill restrict transfers abroad?",
+    a: "Under the 2023 draft, personal data other than critical or sensitive data could be transferred only to countries with an adequate legal framework, and critical personal data would face stricter localisation-style controls. These rules are not yet law."
   },
   {
-    q: "How does the Pakistan Bill handle data localisation and cross-border transfers?",
-    a: "Sections 28–30 of the 2024 Bill require Critical Data Sets (including biometric, financial, and health data of Pakistani nationals) to be processed and stored within Pakistan; any cross-border transfer requires prior written approval from the National Commission and an adequate-level determination of the recipient country. For non-critical data, transfer is permitted to 'approved countries' (to be gazetted) or with explicit data subject consent and contractual safeguards via standard contractual clauses issued by the Commission."
-  },
+    q: "Which rules apply to personal data in Pakistan today?",
+    a: "Organisations should look to PECA 2016 (as amended), sector regulators such as the State Bank of Pakistan and the Pakistan Telecommunication Authority, and contractual obligations, until a data protection law is enacted."
+  }
 ],
   'bangladesh': [
   {
@@ -446,75 +446,75 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'sri-lanka': [
   {
-    q: "What penalties apply under Sri Lanka's Personal Data Protection Act No. 9 of 2022?",
-    a: "Under Section 56 of Sri Lanka's Personal Data Protection Act No. 9 of 2022 (gazetted 19 March 2022, generally effective from 19 March 2023, with full controller obligations effective 19 March 2024), the Data Protection Authority (DPA) of Sri Lanka can impose administrative fines up to LKR 10 million (approx. USD 31,000) or 1% of annual turnover — whichever is higher — for general violations. Higher penalties, including criminal fines of up to LKR 5 million and 2 years' imprisonment, apply to unauthorised disclosure of sensitive data."
+    q: "When does Sri Lanka's Personal Data Protection Act apply?",
+    a: "The Personal Data Protection Act, No. 9 of 2022 was amended by Act No. 22 of 2025 (certified 30 October 2025), which replaced fixed commencement dates with ministerial orders. The Data Protection Authority has operated under Part V since July 2023. Extraordinary Gazette No. 2498/16 of 22 July 2026 appointed 1 January 2027 as the date on which sections 2 and 3, Part I (processing of personal data) and Part III (controllers and processors) come into operation."
   },
   {
-    q: "Is a Data Protection Officer mandatory under Sri Lanka's PDPA?",
-    a: "Section 14 of the Act requires every 'Controller or Processor of Personal Data' — i.e., all controllers and processors — to appoint a Data Protection Officer (DPO), with no size-based exemption. The DPO must be a person with relevant qualifications and experience, must be reachable as a single contact point for the DPA and data subjects, and the contact details must be communicated to the DPA. For controllers processing sensitive data at scale, the DPA may require additional appointment of a Data Protection Auditor."
+    q: "Who enforces the Act?",
+    a: "The Data Protection Authority of Sri Lanka supervises the Act, issues rules, directives and guidelines, and will exercise its supervisory and enforcement functions as the operative provisions come into force. In August 2026 it issued Circular 01/2026 on applying the Act in the public sector."
   },
   {
-    q: "What are the breach notification requirements under Sri Lanka's PDPA?",
-    a: "Section 18 of the Act requires controllers to notify the DPA of any personal data breach that is likely to cause harm to data subjects 'as soon as reasonably practicable' and no later than 72 hours after becoming aware of the breach. Where the breach is likely to result in high risk to data subjects, the controller must also notify affected individuals without undue delay, with details of the breach, likely consequences, and mitigation measures — failure to comply carries administrative fines up to LKR 5 million."
+    q: "What obligations apply from 1 January 2027?",
+    a: "The core requirements for lawful, fair and transparent processing in Part I and the obligations of controllers and processors in Part III — including those on breaches and contractual arrangements — apply from that date. Check the Authority's rules for detailed procedures."
   },
   {
-    q: "How does Sri Lanka's PDPA regulate cross-border transfers?",
-    a: "Section 23 of the Act permits cross-border transfer of personal data only if (a) the recipient country has been designated as providing 'an adequate level of protection' by the DPA (with the DPA expected to publish an initial list of adequate countries in 2024–2025), (b) the transfer is subject to appropriate safeguards such as legally binding contracts or BCRs, or (c) the data subject has given explicit consent to the proposed transfer, after being informed of the risks."
-  },
+    q: "What penalties can the Authority impose?",
+    a: "The Act allows the Authority to impose penalties for non-compliance with its directions, with higher amounts for repeat contraventions. Organisations should check the consolidated Act, as amended in 2025, for current amounts."
+  }
 ],
   'nepal': [
   {
-    q: "What penalties apply under Nepal's Privacy Act 2018?",
-    a: "Under Section 30 of the Privacy Act 2075 BS (2018), violations such as unauthorised collection, use, or disclosure of personal information are punishable by fines of up to NPR 30,000 (approx. USD 225) or imprisonment of up to 3 months, or both — among the lowest data protection penalties in Asia. The Privacy Regulation 2077 BS (2020) introduced additional administrative fines of up to NPR 50,000 for breach of data protection obligations by 'data controllers' as defined in the Act."
+    q: "What is Nepal's privacy law?",
+    a: "Article 28 of the Constitution of Nepal protects privacy. The Individual Privacy Act, 2075 (2018) and the Individual Privacy Regulations, 2077 (2020) regulate the collection, use and protection of personal information held by public bodies and private organisations."
   },
   {
-    q: "Does Nepal require appointment of a Data Protection Officer?",
-    a: "Nepal's Privacy Act 2018 does not explicitly mandate a Data Protection Officer, but Section 15 requires every 'body corporate' (organisation) processing personal information to designate a responsible official to oversee privacy compliance and act as the contact point with the Department of Information (under the National Information Technology Center). Following the Privacy Regulation 2020, entities processing sensitive personal information — including banks, hospitals, and telecommunications operators — must appoint a designated privacy focal person."
+    q: "Does Nepal have a data protection authority?",
+    a: "No. Nepal has no independent data protection authority; obligations are enforced through government bodies and the courts under the Privacy Act and related laws."
   },
   {
-    q: "What are the consent requirements under Nepal's Privacy Act?",
-    a: "Section 4 of the Privacy Act 2018 requires 'informed and explicit consent' before collecting, using, or disclosing personal information, with consent to be obtained separately for each purpose. Sensitive personal information — defined in Section 2(j) to include health, sexual orientation, biometric data, religion, caste, political affiliation, and criminal record — requires explicit written consent and can only be processed where strictly necessary, with the data subject having the right to withdraw consent at any time."
+    q: "What does the Privacy Act require?",
+    a: "It generally requires consent for collecting, processing and disclosing personal information, limits use to the purpose for which it was collected, and makes unauthorised disclosure an offence punishable by fines and imprisonment."
   },
   {
-    q: "How does Nepal regulate cross-border transfers of personal data?",
-    a: "Nepal's Privacy Act 2018 does not contain a dedicated cross-border transfer regime; Section 14 broadly prohibits disclosure of personal information to 'unauthorised persons', which the Department of Information interprets to include recipients in foreign countries without safeguards. The Nepal Rastra Bank's 2020 IT Guidelines require licensed banks and financial institutions to obtain prior NRB approval before transferring customer data outside Nepal, with mandatory use of standard contractual clauses."
-  },
+    q: "Are there sector rules?",
+    a: "Yes. Sectoral laws and directives, such as Nepal Rastra Bank's IT guidelines for banks and financial institutions and the Electronic Transactions Act, 2063 (2008), also apply. Check the current texts before relying on specific requirements."
+  }
 ],
   'kazakhstan': [
   {
-    q: "What penalties apply under Kazakhstan's Law on Personal Data and Its Protection?",
-    a: "Kazakhstan's Law on Personal Data and Its Protection No. 94-V (dated 21 May 2013, last amended 2024) does not impose GDPR-style percentage-of-turnover fines; violations are governed by the Administrative Offences Code. Article 79 of the Code sets fines of KZT 30 to 100 monthly calculation indices (MCI) — approximately KZT 100,000 to 350,000 (USD 230–800) — for unlawful collection, processing, or transfer of personal data by officials, with fines for legal entities up to KZT 1 million (approx. USD 2,300) per violation."
+    q: "What is Kazakhstan's personal data law?",
+    a: "Kazakhstan's Law No. 94-V 'On Personal Data and Their Protection' of 21 May 2013, as amended, governs the collection, processing and protection of personal data. The Ministry of Digital Development, Innovations and Aerospace Industry is the authorised body; enforcement is mainly through the Code of Administrative Offences."
   },
   {
-    q: "Does Kazakhstan mandate data localisation?",
-    a: "Yes — under Article 16-1 of the Law on Personal Data (introduced in 2017), databases containing personal data of citizens of Kazakhstan must be physically located on servers within the territory of Kazakhstan. Cross-border transfer of personal data to a foreign state is permitted only after the data subject's written consent or contractual safeguards, and the data must remain mirrored on Kazakh servers; failure to comply is treated as an administrative offence under Article 79 of the Code."
+    q: "Does Kazakhstan require data localisation?",
+    a: "Yes. Personal data must be stored in databases located in Kazakhstan. Cross-border transfers are possible only where the destination ensures protection of personal data or under the exceptions in the law, such as consent."
   },
   {
-    q: "Is a Data Protection Officer required under Kazakhstan's Law on Personal Data?",
-    a: "Kazakhstan does not impose a universal DPO mandate, but Article 19-1 of the Law requires public authorities and operators that process large volumes of personal data (defined as processing data of more than 5,000 data subjects) to designate a responsible officer for personal data protection. The 2024 amendments strengthen this by requiring the officer to be registered with the Ministry of Digital Development, Innovation and Aerospace Industry (MDDIAI), with contact details published."
+    q: "What are the key obligations for operators in Kazakhstan?",
+    a: "Operators must obtain consent (with exceptions), take legal, organisational and technical measures to protect personal data, respond to data subject requests, and report data security incidents and comply with the authorised body's requirements. Check current amendments for detailed timelines."
   },
   {
-    q: "How does Kazakhstan regulate cross-border transfers of personal data?",
-    a: "Article 17 of the Law permits cross-border transfers only where the data subject has given written consent, the transfer is necessary for performance of a contract with the data subject, or where Kazakhstan is a party to a relevant international treaty. Foreign recipients must provide written guarantees of data security, and transfers to countries that do not provide 'adequate' protection (as determined by MDDIAI) require additional safeguards, including standard contractual clauses approved by the Ministry."
-  },
+    q: "What penalties apply in Kazakhstan?",
+    a: "Violations attract administrative fines under the Code of Administrative Offences, calculated in monthly calculation indices, and serious violations can attract criminal liability. Amounts depend on the offence and on whether the offender is an individual, official or legal entity."
+  }
 ],
   'tajikistan': [
   {
-    q: "What penalties apply under Tajikistan's Law on Protection of Personal Data 2018?",
-    a: "Tajikistan's Law on Protection of Personal Data No. 1467 (dated 30 July 2018) relies on the Administrative Offences Code of Tajikistan for enforcement. Article 446 of the Code provides fines of TJS 5,000 to 10,000 (approx. USD 460–920) for officials and TJS 10,000 to 20,000 for legal entities for unlawful collection, processing, or transfer of personal data. The 2022 amendments added criminal liability under Article 159 of the Criminal Code — up to 2 years' imprisonment — for unauthorised sale or disclosure of sensitive personal data."
+    q: "What is Tajikistan's data protection law?",
+    a: "Tajikistan adopted a dedicated Law 'On Protection of Personal Data' in 2018, which regulates the collection, processing and protection of personal data by state bodies and private entities."
   },
   {
-    q: "Is a Data Protection Officer required under Tajikistan's Law on Protection of Personal Data?",
-    a: "Article 22 of the Law requires operators (state bodies and legal entities) that process personal data of more than 1,000 data subjects, or that process sensitive data of any volume, to designate a responsible officer for personal data protection. The officer must be registered with the authorised state body — currently the State Committee on National Security's Service for Communications — and serves as the contact point for data subjects and the regulator."
+    q: "What does the law require?",
+    a: "It requires a lawful basis — usually the data subject's consent — for processing, restricts processing of special categories of data, gives individuals rights of access and correction, and requires operators to protect personal data."
   },
   {
-    q: "What are the consent requirements under Tajikistan's Law on Protection of Personal Data?",
-    a: "Article 9 of the Law requires the data subject's 'free, specific, informed, and unambiguous' consent in writing or in electronic form using an electronic signature, with the operator required to be able to demonstrate consent. Sensitive personal data — including race, nationality, political views, religion, health, and intimate life — requires 'specific written consent', and minors' data requires the consent of parents or legal guardians until the data subject reaches 18 years of age."
+    q: "Is there an independent regulator?",
+    a: "Public information on an independent supervisory authority and its enforcement practice is limited; responsibilities rest with designated state bodies. Organisations should confirm the current institutional arrangements with local counsel."
   },
   {
-    q: "How does Tajikistan regulate cross-border transfers of personal data?",
-    a: "Article 17 of the Law restricts cross-border transfers to countries that provide 'adequate' personal data protection (the list is to be determined by the Government of Tajikistan; as of 2024 no list has been published). Transfers without an adequacy determination require explicit consent of the data subject and a written contractual guarantee from the recipient; transfers to offshore jurisdictions or jurisdictions on the Eurasian Economic Union (EAEU) sanctions list are prohibited."
-  },
+    q: "Can personal data be transferred abroad?",
+    a: "The law permits cross-border transfers subject to conditions designed to ensure protection of the data. Check the current text and any implementing acts before relying on a specific mechanism."
+  }
 ],
 
   // =========================================================
@@ -810,39 +810,39 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'georgia': [
   {
-    q: "What is Georgia's Law on Personal Data Protection 2023?",
-    a: "Georgia's Law of Georgia on Personal Data Protection was adopted on 26 July 2023, entering into force 1 March 2024. It replaces the 2011 law and aligns Georgia with GDPR standards. The law establishes the Personal Data Protection Service (PDPS) as an independent authority and introduces GDPR-equivalent fines up to GEL 50,000 (≈€17,000 / $19,000) for first-time violations, doubled for repeat offences."
+    q: "What is Georgia's current data protection law?",
+    a: "The Law of Georgia on Personal Data Protection, adopted in 2023, came into force on 1 March 2024 (with some provisions later) and replaced the 2011 law. It brings Georgian law much closer to the GDPR and is supervised by the Personal Data Protection Service of Georgia."
   },
   {
-    q: "Does Georgia's new law require a Data Protection Officer?",
-    a: "Yes. The 2023 Law Article 38 requires DPO appointment for public authorities, controllers conducting large-scale regular monitoring, and large-scale sensitive data processing. The DPO must be designated in writing and reported to the PDPS, which maintains a public register. The previous 2011 law required only an 'authorised person' for processing notification — the 2023 law substantially raises compliance expectations."
+    q: "Does Georgia require a Data Protection Officer?",
+    a: "Yes, in specified cases: public institutions, certain regulated sectors (such as banks, insurers and electronic communications companies) and organisations that process special categories of data or monitor individuals on a large scale must appoint a DPO. Check the law for the full list."
   },
   {
-    q: "What is Georgia's data breach notification regime?",
-    a: "Article 41 of the 2023 Law requires controllers to notify the PDPS of personal data breaches within 72 hours where the breach is likely to result in risk to data subjects' rights. Affected individuals must be notified without undue delay where high risk exists. The previous 2011 law had no breach notification requirement, making this one of the most significant compliance changes for Georgian businesses."
+    q: "What are Georgia's breach notification rules?",
+    a: "Controllers must notify the Personal Data Protection Service of an incident within 72 hours of becoming aware of it, unless it is unlikely to cause damage, and notify affected individuals without undue delay where the incident is likely to cause significant damage."
   },
   {
-    q: "How does Georgia handle cross-border data transfers?",
-    a: "The 2023 Law Article 35 permits transfers to countries with adequate protection recognised by the PDPS — currently including EU/EEA states, Council of Europe Convention 108+ signatories, and certain others. Georgia joined Convention 108+ in 2018. For non-adequate countries, controllers must use PDPS-approved standard contractual clauses (issued 2024) or BCRs, with mandatory transfer impact assessments for high-risk transfers."
-  },
+    q: "How does Georgia regulate cross-border transfers?",
+    a: "Transfers are allowed to countries with an adequate level of protection, under appropriate safeguards such as standard contractual clauses, or with the Service's permission or other legal grounds set out in the law."
+  }
 ],
   'azerbaijan': [
   {
-    q: "What is Azerbaijan's Law on Personal Data of 2010?",
-    a: "Azerbaijan's Law No. 1038-IIIQ 'On Personal Data' was adopted on 10 December 2010 and entered into force in July 2011, making Azerbaijan one of the first South Caucasian countries with dedicated data protection legislation. The Ministry of Digital Development and Transport is the supervisory authority, with the law remaining less aligned with GDPR compared to neighbouring Georgia and Armenia."
+    q: "What is Azerbaijan's data protection law?",
+    a: "Azerbaijan's Law 'On Personal Data' of 2010 regulates the collection, processing and protection of personal data, alongside the Law on Information, Informatisation and Protection of Information. Azerbaijan is a party to Council of Europe Convention 108."
   },
   {
     q: "Does Azerbaijan require data localisation?",
-    a: "Yes — Article 13.1 of the Law on Personal Data requires that databases containing Azerbaijani citizens' personal data be located on the territory of Azerbaijan. Foreign companies collecting Azerbaijani users' data must use local servers or contract with Azerbaijani hosting providers. The Ministry of Digital Development and Transport enforces this requirement, with administrative fines under the Code of Administrative Offences Article 521.1 reaching AZN 2,000-3,000 (≈€1,100-1,700 / $1,200-1,800) for legal entities."
+    a: "Yes. Information resources containing personal data of Azerbaijani citizens are generally required to be kept on the territory of Azerbaijan, subject to the law's conditions."
   },
   {
-    q: "What are the data subject rights under Azerbaijan's Personal Data Law?",
-    a: "Articles 8-11 grant data subjects access, rectification, erasure, and objection rights, but the framework is narrower than the GDPR — there is no explicit right to portability or restriction. The law defines 'sensitive data' to include race, ethnicity, religion, health, and biometric data (Article 6), requiring written consent for processing. Azerbaijan does not have a separate automated decision-making prohibition in the original 2010 text."
+    q: "What rights do individuals have?",
+    a: "Individuals can access their personal data, request its correction or deletion, and object to unlawful processing. Processing of special categories of data, such as health or religious data, is subject to stricter conditions."
   },
   {
-    q: "What is the role of Azerbaijan's Personal Data Office and enforcement record?",
-    a: "Azerbaijan's Personal Data Office, established under the Ministry of Digital Development and Transport in 2022, maintains the State Register of Personal Data Processors and conducts inspections. The Office has issued fines against several local banks and mobile operators for unlawful data sharing, but enforcement transparency is limited compared to GDPR-style regulators. Azerbaijan acceded to Council of Europe Convention 108 in 2010 but has not yet ratified the 2018 modernising Protocol (Convention 108+)."
-  },
+    q: "Who supervises compliance?",
+    a: "Supervisory functions sit with state bodies designated by the Government. Organisations should confirm the current authority and registration requirements from official sources, as institutional arrangements have changed in recent years."
+  }
 ],
 
   // =========================================================
@@ -1160,21 +1160,21 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'oman': [
   {
-    q: "How do Oman's PDPL, 2024 Executive Regulations and 2026 amendments fit together?",
-    a: "Oman's data protection framework is layered: Royal Decree No. 6/2022 issued the Personal Data Protection Law on 9 February 2022 (in force 9 February 2023); the Executive Regulations issued by the Ministry of Transport, Communications and Information Technology (MTCIT) in 2024 filled in operational detail on registration, breach notification forms, cross-border transfer mechanisms, DPO qualifications and data subject request procedures. The 2026 amendments (by Royal Decree) further refined the supervisory framework — expanding MTCIT's enforcement powers, clarifying the application of the PDPL to artificial intelligence and automated decision-making systems, and strengthening the data-localisation regime for primary copies of personal data."
+    q: "What is Oman's data protection framework?",
+    a: "Oman's Personal Data Protection Law was issued by Royal Decree No. 6/2022 on 9 February 2022 and came into force a year later. Its Executive Regulations were issued by Ministerial Decision No. 34/2024, with a transition period, and the law became fully enforceable on 5 February 2026. The Ministry of Transport, Communications and Information Technology supervises it."
   },
   {
-    q: "What is the range of administrative fines under Oman's PDPL?",
-    a: "MTCIT may impose administrative fines ranging from OMR 100 to OMR 1,000,000 (approximately USD 260 to USD 2.6 million) per violation, calibrated by reference to the gravity of the breach, the number of data subjects affected, the controller's turnover and the degree of cooperation. Criminal sanctions run in parallel: up to 2 years' imprisonment and/or an OMR 50,000 (approximately USD 130,000) fine, doubled where the data is sensitive, the offender is a public official, or material harm results, and up to 3 years' imprisonment and/or OMR 100,000 where the offence concerns children or transfers of sensitive data abroad in breach of an order. MTCIT may also publish enforcement notices and order suspension of database operations."
+    q: "What did the 2026 amendments change?",
+    a: "Royal Decree No. 68/2026, published on 6 September 2026 and in force from 7 September 2026, amended the PDPL's territorial scope, processing grounds, automated decision-making rules and retention requirements, and confirmed that explicit consent is required before sending commercial advertising or marketing material."
   },
   {
-    q: "Does Oman require data localisation, and how was it changed in 2026?",
-    a: "Yes — under Article 31 of the PDPL as amended in 2026, controllers must store the 'primary copy' of personal data on a server physically located inside Oman, with backups permitted abroad provided the cross-border transfer rules are observed. The 2026 amendments strengthened the localisation regime by tightening the primary-copy requirement and limiting transitional exceptions previously approved by MTCIT. Sector-specific layers add further duties: the Central Bank of Oman requires critical banking data on local servers, the Telecommunications Regulatory Authority requires telecoms operators to retain call data records locally, and cloud providers to government entities must meet OCERT cloud-security standards including local data residency."
+    q: "Does Oman require permits or a data protection officer?",
+    a: "Processing sensitive personal data requires a permit from the Ministry, and the application must describe breach precautions. The law and regulations require a personal data protection officer to be designated."
   },
   {
-    q: "What is notable about Oman's treatment of AI and automated decision-making?",
-    a: "The 2026 amendments to the PDPL specifically clarified the application of the Law to artificial intelligence and automated decision-making systems, complementing the existing right (under the 2022 PDPL) not to be subject to automated decisions producing legal or similarly significant effects, subject to limited exceptions. Controllers deploying AI systems must conduct Data Protection Impact Assessments for high-risk processing, implement data protection by design and by default, and respect the right of data subjects to object. MTCIT is mandated to issue further guidance on AI governance as part of its 2024–2025 work programme, making Oman one of the first GCC jurisdictions to address AI explicitly within its data protection framework."
-  },
+    q: "Can personal data be transferred out of Oman?",
+    a: "The Executive Regulations require the recipient abroad to provide an adequate level of personal data protection not less than that under the PDPL, subject to the conditions in the regulations as amended."
+  }
 ],
 
   // =========================================================

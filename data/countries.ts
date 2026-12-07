@@ -33,7 +33,7 @@ export const countries: Country[] = [
     authority: 'Cyberspace Administration of China (CAC)',
     region: 'Asia',
     level: 'Comprehensive',
-    overview: "China's PIPL, effective November 2021, alongside the Data Security Law and Cybersecurity Law, creates one of the world's most comprehensive data governance frameworks. Notable for strong data localisation requirements, strict cross-border transfer rules, and significant penalties.",
+    overview: "China’s Personal Information Protection Law (PIPL), in force since 1 November 2021, works alongside the Data Security Law and the Cybersecurity Law (amended with effect from 1 January 2026). The CAC leads enforcement. Key features include separate consent for sensitive processing, localisation for critical operators and large handlers, three routes for exporting personal information (eased by 2024 provisions), mandatory compliance audits from May 2025, and fines of up to RMB 50 million or 5% of turnover.",
     detailedContent: `
 <h2>What is the PIPL?</h2>
 <p>The <strong>Personal Information Protection Law of the People's Republic of China</strong> (Chinese: 中华人民共和国个人信息保护法; pinyin: Zhōnghuá rénmín gònghéguó gèrén xìnxī bǎohù fǎ), referred to as the Personal Information Protection Law or ("PIPL"), aims to protect personal information rights and interests, standardize personal information handling activities, and promote the rational use of personal information. It also specifically addresses the transfer of personal data outside China.</p>
@@ -476,8 +476,11 @@ export const countries: Country[] = [
     authority: 'Personal Information Protection Commission (PIPC)',
     region: 'Asia',
     level: 'Comprehensive',
-    overview: "South Korea's PIPA, comprehensive and GDPR-like, establishes a dedicated commission and provides extensive rights to data subjects. The law has been instrumental in shaping data protection in Asia.",
+    overview: "South Korea’s Personal Information Protection Act (PIPA), supervised by the Personal Information Protection Commission, is one of Asia’s strictest laws. After major amendments in 2023, further amendments passed on 12 February 2026 and largely effective from 11 September 2026 allow penalty surcharges of up to 10% of total revenue for repeated or serious violations. A separate amendment on using personal information for AI development was passed on 20 August 2026.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>PIPA amendments passed on 12 February 2026 and promulgated on 10 March 2026 (mainly effective 11 September 2026) raise maximum penalty surcharges to 10% of total revenue for repeated or serious violations.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the PIPA?</h2>
 <p>The <strong>Personal Information Protection Act of the Republic of Korea</strong> (Korean: 개인정보 보호법; RR: <em>Gaeinjeongbo Bohobeop</em>), commonly known as <strong>PIPA</strong>, is the central statute governing the collection, use, processing, and transfer of personal information in South Korea. Enacted on <strong>March 29, 2011</strong> as Act No. 10480 and effective from <strong>September 30, 2011</strong>, PIPA was for a decade the most comprehensive data protection regime in Asia outside Japan, and remains one of the most strictly enforced.</p>
@@ -840,11 +843,14 @@ export const countries: Country[] = [
     name: 'Malaysia',
     flag: '🇲🇾',
     lawName: 'Personal Data Protection Act 2010 (PDPA)',
-    authority: 'Personal Data Protection Department (PDPD)',
+    authority: "Personal Data Protection Commissioner (Personal Data Protection Department, JPDP)",
     region: 'Asia',
     level: 'Substantial',
-    overview: "Malaysia's PDPA, effective 2013, provides a framework for processing personal data in commercial transactions. The law established the PDPD, which has issued directives and guidance on key compliance areas.",
+    overview: "Malaysia’s Personal Data Protection Act 2010 regulates personal data in commercial transactions. The Personal Data Protection (Amendment) Act 2024 came into force in phases in 2025, introducing mandatory DPOs and breach notification (72 hours to the Commissioner), data portability, direct security duties for processors, a new transfer test replacing the whitelist, and penalties of up to RM 1 million and/or 3 years’ imprisonment.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>The PDPA was substantially amended by the Personal Data Protection (Amendment) Act 2024, in force in phases on 1 January, 1 April and 1 June 2025: mandatory DPOs, 72-hour breach notification, portability, processor security duties, a new transfer regime and higher penalties.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the PDPA 2010?</h2>
 <p>The <strong>Personal Data Protection Act 2010</strong> of Malaysia (Malay: <em>Akta Perlindungan Data Peribadi 2010</em>), commonly known as the <strong>PDPA</strong>, is Malaysia's principal data protection statute. Enacted on <strong>2 June 2010</strong> as Act 709, the PDPA came into force in stages, with the principal provisions effective from <strong>15 November 2013</strong> alongside the Personal Data Protection (Class of Data Users) Order 2013, which brought eight commercial sectors under the Act's remit.</p>
@@ -1919,11 +1925,14 @@ export const countries: Country[] = [
     name: 'Taiwan',
     flag: '🇹🇼',
     lawName: 'Personal Data Protection Act (PDPA)',
-    authority: 'National Development Council (NDC)',
+    authority: "Sector competent authorities; Personal Data Protection Commission (Preparatory Office since December 2023)",
     region: 'Asia',
     level: 'Comprehensive',
-    overview: "Taiwan's PDPA, effective since 2012 and amended multiple times, provides a comprehensive framework for personal data protection. The law covers both public and private sectors and includes provisions for cross-border data transfers.",
+    overview: "Taiwan’s Personal Data Protection Act covers public and private sectors and is currently enforced by sector competent authorities. Amendments in 2023 raised security-failure fines and provided for an independent Personal Data Protection Commission. Further amendments promulgated on 11 November 2025 — effective on a date to be set by the Executive Yuan — give the Commission supervisory powers and introduce mandatory breach reporting.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>PDPA amendments promulgated on 11 November 2025 (effective date to be set by the Executive Yuan) make the Personal Data Protection Commission the supervisory authority and add mandatory breach reporting to the Commission and affected individuals.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the PDPA?</h2>
 <p>The <strong>Personal Data Protection Act of Taiwan</strong> (Chinese: 個人資料保護法; pinyin: <em>Gèrén Zīliào Bǎohù Fǎ</em>), commonly known as the <strong>PDPA</strong>, is Taiwan's principal data protection statute. Originally enacted as the <em>Computer-Processed Personal Data Protection Law</em> in <strong>1995</strong>, the statute was comprehensively revised and renamed the Personal Data Protection Act in <strong>May 2010</strong>. The amended PDPA's general provisions took effect on <strong>1 October 2012</strong>, while the provisions restricting the processing of personal data by non-public agencies became effective earlier on 27 September 2012.</p>
@@ -2135,8 +2144,11 @@ export const countries: Country[] = [
     authority: 'Office of the Privacy Commissioner for Personal Data (PCPD)',
     region: 'Asia',
     level: 'Substantial',
-    overview: "Hong Kong's PDPO, in effect since 1996, is Asia's oldest data protection law. The PCPD is an active regulator that enforces compliance through investigations, enforcement notices, and guidance.",
+    overview: "Hong Kong’s Personal Data (Privacy) Ordinance (Cap. 486), in force since 1996, is supervised by the Privacy Commissioner for Personal Data. The PCPD cannot impose administrative fines and breach notification is voluntary. On 30 November 2026 the Government announced measures including PDPO amendments for mandatory breach notification, administrative fines and direct regulation of processors, with LegCo consultation set for 21 December 2026.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>On 30 November 2026 the Government announced 18 cybersecurity and privacy measures, including proposed PDPO amendments for mandatory breach notification, administrative fines, direct regulation of data processors and retention policies. These are proposals, not yet law.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 <h2>What is the PDPO?</h2>
 <p>The <strong>Personal Data (Privacy) Ordinance</strong> (Cap. 486) (the "PDPO") is Hong Kong's principal data protection law. It was enacted in 1995 and came into force on <strong>20 December 1996</strong>, making it one of the earliest comprehensive data protection statutes in Asia.</p>
 <p>The PDPO regulates the collection, holding, processing, and use of personal data by data users, and gives data subjects enforceable rights. It is administered by the <strong>Privacy Commissioner for Personal Data (PCPD)</strong>, an independent statutory body.</p>
@@ -2305,8 +2317,11 @@ export const countries: Country[] = [
     authority: 'Ministry of IT and Telecommunication',
     region: 'Asia',
     level: 'Moderate',
-    overview: "Pakistan's PDPB is currently under consideration and is expected to establish a comprehensive framework for data protection. The law will create a Data Protection Authority and define obligations for data controllers.",
+    overview: "Pakistan has no comprehensive data protection law as of 2026. The Personal Data Protection Bill prepared by the Ministry of IT and Telecommunication (latest published draft 2023) would create a National Commission for Personal Data Protection but has not been passed by Parliament. Meanwhile, Article 14 of the Constitution, the Prevention of Electronic Crimes Act 2016 (amended 2025) and sector rules apply.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>As of 2026 the Personal Data Protection Bill had still not been passed by Parliament; Pakistan has no comprehensive data protection law in force.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Personal Data Protection Bill?</h2>
 <p>The <strong>Personal Data Protection Bill</strong> (Urdu: مسودہ تحفظِ ذاتی ڈیٹا) is Pakistan's proposed comprehensive data protection statute, intended to replace the previously fragmented regime centred on the <em>Prevention of Electronic Crimes Act 2016 (PECA)</em>, the <em>Electronic Transactions Ordinance 2002</em>, and a series of sectoral instruments issued by the Pakistan Telecommunication Authority (PTA) and the State Bank of Pakistan (SBP). The Bill has been in development since 2018 and has been the subject of multiple successive drafts — including versions circulated in 2018, 2020, 2021, 2022, and most recently the <strong>Personal Data Protection Bill 2023</strong> (introduced by the Ministry of Information Technology and Telecommunication, "MoITT") and a further revised <strong>Personal Data Protection Bill 2024</strong>.</p>
@@ -2767,8 +2782,11 @@ export const countries: Country[] = [
     authority: 'Data Protection Authority (DPA)',
     region: 'Asia',
     level: 'Moderate',
-    overview: "Sri Lanka enacted the Personal Data Protection Act, No. 9 of 2022, which provides for a Data Protection Authority, rights for data subjects and obligations for controllers and processors. The Act has since been amended and its operative provisions are being brought into force in stages; check the current commencement orders before relying on specific obligations.",
+    overview: "Sri Lanka’s Personal Data Protection Act, No. 9 of 2022, amended by Act No. 22 of 2025, is supervised by the Data Protection Authority, which has operated since July 2023. A gazette of 22 July 2026 brings the core processing rules (Part I) and controller and processor obligations (Part III) into operation on 1 January 2027.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Following the Personal Data Protection (Amendment) Act, No. 22 of 2025, Extraordinary Gazette No. 2498/16 (22 July 2026) brings sections 2 and 3, Part I and Part III of the Act into operation on 1 January 2027.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the PDPA 2022?</h2>
 <p>The <strong>Protection of Personal Data Act, No. 9 of 2022</strong> (Sinhala: පුද්ගල දත්ත ආරක්ෂණ පනත, අංක 9 දී 2022; Tamil: தனிப்பட்ட தரவு பாதுகாப்புச் சட்டம், எண் 9, 2022), commonly known as the <strong>PDPA 2022</strong>, is Sri Lanka's first comprehensive data protection statute. Certified by the Speaker of Parliament on <strong>17 March 2022</strong> and published in the Gazette (Extraordinary) on <strong>18 March 2022</strong>, the Act entered into force in stages — with the bulk of its provisions effective from <strong>19 March 2023</strong> following a one-year transitional period. The remaining provisions, particularly those relating to the establishment and operation of the Data Protection Authority of Sri Lanka (DPA), came into force progressively, with full implementation anticipated by <strong>2025</strong>.</p>
@@ -10978,8 +10996,11 @@ export const countries: Country[] = [
     authority: 'Personal Data Protection Department, Ministry of Transport, Communications and Information Technology (MTCIT)',
     region: 'Middle East',
     level: 'Substantial',
-    overview: "Oman's Personal Data Protection Law is supplemented by Executive Regulations issued in 2024, with amendments made in 2026. The MTCIT's Personal Data Protection Department administers the framework; check the latest consolidated law before relying on individual obligations.",
+    overview: "Oman’s Personal Data Protection Law (Royal Decree No. 6/2022), in force since February 2023, is supplemented by Executive Regulations issued under Ministerial Decision No. 34/2024 and has been fully enforceable since 5 February 2026. Royal Decree No. 68/2026, in force from 7 September 2026, amended the law’s territorial scope, processing grounds, automated decision-making and retention rules. The Ministry of Transport, Communications and Information Technology supervises it.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Oman’s PDPL became fully enforceable on 5 February 2026, and Royal Decree No. 68/2026 (in force 7 September 2026) amended its scope, processing grounds, automated decision-making and retention rules.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Oman PDPL?</h2>
 <p>The <strong>Personal Data Protection Law (PDPL)</strong> — Royal Decree No. 6/2022 (Arabic: المرسوم السلطاني رقم 6/2022 بإصدار قانون حماية البيانات الشخصية) — is the Sultanate of Oman's primary data protection statute. Issued on 9 February 2022 (corresponding to 8 Rajab 1443H) and published in Official Gazette Issue No. 1410, the Law came into force on <strong>9 February 2023</strong>, one year after its publication. The Law was materially supplemented by the <strong>Executive Regulations</strong> issued by the Ministry of Transport, Communications and Information Technology (MTCIT) in 2024, and further amended in <strong>2026</strong> by Royal Decree to refine the supervisory framework and align certain provisions with emerging international best practices.</p>
