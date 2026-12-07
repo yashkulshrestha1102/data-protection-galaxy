@@ -51,6 +51,8 @@ const staticPaths = [
   '/compare/dpdpa-vs-pipl', // page exist na kare to ye line hata do
   '/authors',
   '/authors/shilpi-kulshrestha',
+  '/authors/rojalin-panda',
+  '/authors/vaibhav-pasrija',
   '/glossary',
   '/data-principal-rights',
   '/consent-notice',

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getInsightBySlug, getRelatedInsights ,insightsData  } from '@/data/insights';
-import { defaultAuthor } from '@/data/authors';
+import { defaultAuthor, getAuthorByName } from '@/data/authors';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { InsightDetailClient } from './InsightDetailClient';
 
@@ -82,8 +82,9 @@ export default async function InsightDetailPage({ params }: PageProps) {
   const url = `${SITE_URL}/insight/${insight.slug}`;
   const iso = toISO(insight.date);
 
-  // Author Shilpi ho to Person, warna Organization
+  // Author with a profile page -> Person linked to that page; editorial team -> Organization
   const isShilpi = /shilpi/i.test(insight.author);
+  const profile = getAuthorByName(insight.author);
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -94,7 +95,9 @@ export default async function InsightDetailPage({ params }: PageProps) {
       ? { '@type': 'Person', "@id": authorId("shilpi-kulshrestha"), name: defaultAuthor.name, url: `${SITE_URL}/authors/${defaultAuthor.id}` }
       : /editorial team/i.test(insight.author)
         ? { '@type': 'Organization', '@id': ORG_ID, name: 'Legal Galaxy' }
-        : { '@type': 'Person', name: insight.author.trim(), worksFor: { '@id': ORG_ID } },
+        : profile
+          ? { '@type': 'Person', '@id': authorId(profile.id), name: profile.name, url: `${SITE_URL}/authors/${profile.id}`, worksFor: { '@id': ORG_ID } }
+          : { '@type': 'Person', name: insight.author.trim(), worksFor: { '@id': ORG_ID } },
     publisher: {
       '@type': 'Organization',
       "@id": ORG_ID,

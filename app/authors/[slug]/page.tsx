@@ -12,7 +12,7 @@ import {
   Shield,
   ArrowRight,Award,
 } from "lucide-react";
-import { authors, getAuthorById } from "@/data/authors";
+import { authors, getAuthorById, authorInitials } from "@/data/authors";
 import { insightsData } from "@/data/insights";
 import { guidesData } from "@/data/guides";
 import { caseStudiesData } from "@/data/case-studies";
@@ -32,21 +32,19 @@ export default async function AuthorPage({
   if (!author) notFound();
 
   // ===== Filter content by author =====
-  // Insights: author field is "Team Businezexcellence StartX LLP" or "Dr. ..." etc.
-  // We'll show all insights for now (since most are team-authored)
-  const authorInsights = insightsData;
-
-  // Guides: all team-authored
-  const authorGuides = guidesData;
-
-  // Case studies: all team-authored
-  const authorCaseStudies = caseStudiesData;
+  // Insights carry an author name; guides and case studies are published under the founder.
+  const isFounder = slug === "shilpi-kulshrestha";
+  const authorInsights = insightsData.filter(
+    (i) => i.author.trim().toLowerCase() === author.name.toLowerCase()
+  );
+  const authorGuides = isFounder ? guidesData : [];
+  const authorCaseStudies = isFounder ? caseStudiesData : [];
 
   const stats = [
     { label: "Insights Published", value: authorInsights.length, icon: FileText },
     { label: "Guides Written", value: authorGuides.length, icon: BookOpen },
     { label: "Case Studies", value: authorCaseStudies.length, icon: Briefcase },
-  ];
+  ].filter((s) => s.value > 0);
 
   return (
     <main className="min-h-screen text-white px-4 pt-28 md:pt-32 pb-16 relative overflow-hidden">
@@ -78,14 +76,23 @@ export default async function AuthorPage({
             {/* Photo */}
             <div className="flex-shrink-0">
               <div className="relative w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-4 border-cyan-500/40 shadow-2xl shadow-cyan-500/20">
-                <Image
-                  src={author.image}
-                  alt={author.name}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 96px, 128px"
-                  priority
-                />
+                {author.image ? (
+                  <Image
+                    src={author.image}
+                    alt={author.name}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 96px, 128px"
+                    priority
+                  />
+                ) : (
+                  <div
+                    aria-hidden="true"
+                    className="w-full h-full flex items-center justify-center bg-gradient-to-br from-cyan-500/40 to-teal-600/40 text-3xl md:text-4xl font-bold text-white"
+                  >
+                    {authorInitials(author.name)}
+                  </div>
+                )}
               </div>
             </div>
 
@@ -100,9 +107,9 @@ export default async function AuthorPage({
               </h1>
               <p className="text-lg text-gray-300 mb-3">{author.role}</p>
 
-              {/* Credentials */}
+              {/* Credentials / topics */}
               <div className="flex flex-wrap gap-2 mb-4">
-                {author.credentials.map((cred, i) => (
+                {(author.credentials.length ? author.credentials : author.knowsAbout ?? []).map((cred, i) => (
                   <span
                     key={i}
                     className="text-xs px-2 py-1 rounded-full bg-white/5 border border-white/10 text-gray-300"
@@ -112,7 +119,17 @@ export default async function AuthorPage({
                 ))}
               </div>
 
-              
+              {author.linkedin && !isFounder && (
+                <a
+                  href={author.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                  LinkedIn profile
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -182,6 +199,7 @@ export default async function AuthorPage({
         </section>
 
         {/* ===== INSIGHTS ===== */}
+        {authorInsights.length > 0 && (
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
             <FileText className="w-6 h-6 text-cyan-400" />
@@ -225,7 +243,10 @@ export default async function AuthorPage({
           )}
         </section>
 
+        )}
+
         {/* ===== GUIDES ===== */}
+        {authorGuides.length > 0 && (
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
             <BookOpen className="w-6 h-6 text-cyan-400" />
@@ -261,7 +282,10 @@ export default async function AuthorPage({
           </div>
         </section>
 
+        )}
+
         {/* ===== CASE STUDIES ===== */}
+        {authorCaseStudies.length > 0 && (
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
             <Briefcase className="w-6 h-6 text-cyan-400" />
@@ -293,6 +317,8 @@ export default async function AuthorPage({
             ))}
           </div>
         </section>
+
+        )}
 
         {/* ===== CTA ===== */}
         <section className="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 border border-cyan-500/30 rounded-2xl p-8 text-center">

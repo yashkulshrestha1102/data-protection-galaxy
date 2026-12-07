@@ -2,7 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft, Users, ArrowRight } from "lucide-react";
-import { authors } from "@/data/authors";
+import { authors, authorInitials } from "@/data/authors";
 
 export const metadata = {
   title: "Authors",
@@ -50,13 +50,22 @@ export default function AuthorsPage() {
             >
               <div className="flex items-center gap-4">
                 <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-cyan-500/40 flex-shrink-0">
-                  <Image
-                    src={author.image}
-                    alt={author.name}
-                    fill
-                    className="object-cover"
-                    sizes="80px"
-                  />
+                  {author.image ? (
+                    <Image
+                      src={author.image}
+                      alt={author.name}
+                      fill
+                      className="object-cover"
+                      sizes="80px"
+                    />
+                  ) : (
+                    <div
+                      aria-hidden="true"
+                      className="w-full h-full flex items-center justify-center bg-gradient-to-br from-cyan-500/40 to-teal-600/40 text-2xl font-bold text-white"
+                    >
+                      {authorInitials(author.name)}
+                    </div>
+                  )}
                 </div>
                 <div className="flex-1 min-w-0">
                   <h2 className="text-xl font-semibold text-white group-hover:text-cyan-400 transition-colors">

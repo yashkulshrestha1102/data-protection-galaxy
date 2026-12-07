@@ -8,6 +8,7 @@ import {
   Scale, Users, Building,
 } from 'lucide-react';
 import '@/app/resources/guides/guide-article.css';
+import { getAuthorByName } from '@/data/authors';
 
 // ===== ICON MAP =====
 const iconMap: Record<string, any> = {
@@ -81,7 +82,16 @@ export function InsightDetailClient({ insight, relatedInsights }: ClientProps) {
         >
           <span className="flex items-center gap-2">
             <User className="w-4 h-4" />
-            {insight.author}
+            {(() => {
+              const profile = getAuthorByName(insight.author);
+              return profile ? (
+                <Link href={`/authors/${profile.id}`} className="hover:text-cyan-300 underline-offset-4 hover:underline">
+                  {insight.author}
+                </Link>
+              ) : (
+                insight.author
+              );
+            })()}
           </span>
           <span className="flex items-center gap-2">
             <Calendar className="w-4 h-4" />
