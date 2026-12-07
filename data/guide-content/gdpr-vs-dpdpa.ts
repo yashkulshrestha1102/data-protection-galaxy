@@ -2,8 +2,16 @@
 import type { GuideContent } from "./types";
 import { SRC } from "./sources";
 import { cite, callout, table, checklist, readTimeOf } from "./html";
+import { GVD_PART_2 } from "./gdpr-vs-dpdpa-part2";
+import { GVD_PART_3 } from "./gdpr-vs-dpdpa-part3";
+import { GVD_PART_4 } from "./gdpr-vs-dpdpa-part4";
+import { GVD_PART_5 } from "./gdpr-vs-dpdpa-part5";
+import { GVD_PART_6 } from "./gdpr-vs-dpdpa-part6";
+import { GVD_PART_7 } from "./gdpr-vs-dpdpa-part7";
+import { GVD_PART_8 } from "./gdpr-vs-dpdpa-part8";
+import { GVD_PART_9 } from "./gdpr-vs-dpdpa-part9";
 
-// Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 GDPR · 4 EU adequacy list · 5 PIB explainer
+// Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 GDPR · 4 EU adequacy list · 5 PIB explainer · 6 EU Digital Omnibus · 7 EDPB territorial scope · 8 EU SCCs · 9 Planet49 · 10 Meta transfers fine
 
 const content = `
 <p class="lg-lead">India's Digital Personal Data Protection Act, 2023 (DPDPA) borrows ideas from the EU's General Data Protection Regulation (GDPR) but is shorter, more prescriptive in places and deliberately simpler in others. For companies that must comply with both, the differences decide where one programme is enough and where you need India-specific or EU-specific controls. This guide sets out those differences, explains why they matter, and ends with a practical plan for running a single, dual-compliant programme.</p>
@@ -32,7 +40,7 @@ ${table(
     ["Impact assessment", "DPIA for high-risk processing (Art. 35)", "Annual DPIA and audit for Significant Data Fiduciaries (s.10, Rule 13)"],
     ["International transfers", "Restricted unless adequacy, safeguards or derogation (Ch. V)", "Permitted except to countries the Government restricts by notification (s.16, Rule 15)"],
     ["Regulator", "Independent supervisory authority in each Member State, EDPB", "Data Protection Board of India; appeals to TDSAT (ss.18, 29)"],
-    ["Maximum penalty", "€20 million or 4% of worldwide turnover", "Up to ₹250 crore per instance under the Schedule (s.33)"],
+    ["Maximum penalty", "€20 million or 4% of worldwide turnover", "Fixed maximum amounts in the Schedule, up to ₹250 crore (s.33)"],
     ["Compensation to individuals", "Yes (Art. 82)", "No statutory compensation; penalties go to the Consolidated Fund of India (s.34)"],
   ],
   "GDPR vs DPDPA — key differences"
@@ -98,7 +106,7 @@ ${callout(
 <p>The GDPR follows a <strong>"white-list"</strong> model: transfers outside the EU are restricted unless the destination has an adequacy decision or the exporter uses safeguards such as Standard Contractual Clauses. India has no adequacy decision.${cite(3, 4)} The DPDPA follows a <strong>"negative-list"</strong> model: transfers are allowed except to countries the Central Government restricts by notification (section 16), and Rule 15 allows the Government to set requirements for making data available to foreign States. Stricter sectoral rules — such as RBI's payment-data localisation — continue to apply.${cite(1, 2)} Our <a href="/resources/guides/cross-border-data-transfer">cross-border transfer guide</a> covers both directions, and the <a href="/cross-border">cross-border page</a> explains section 16.</p>
 
 <h2 id="enforcement">Enforcement and penalties</h2>
-<p>GDPR fines are linked to worldwide turnover. DPDPA penalties are fixed maximum amounts per instance set out in the Schedule, decided by the Board after an inquiry, taking into account factors such as the nature, gravity and duration of the breach and any mitigation.${cite(1, 3)}</p>
+<p>GDPR fines are linked to worldwide turnover. DPDPA penalties are fixed maximum amounts by type of breach, set out in the Schedule and decided by the Board after an inquiry, taking into account factors such as the nature, gravity and duration of the breach and any mitigation.${cite(1, 3)}</p>
 ${table(
   ["DPDPA breach (Schedule)", "Maximum penalty"],
   [
@@ -114,6 +122,15 @@ ${table(
 
 <h2 id="timeline">Commencement timeline</h2>
 <p>The GDPR has applied since 25 May 2018. The DPDP Rules, 2025 were notified in November 2025 with a phased start: provisions establishing the Data Protection Board took effect immediately, Consent Manager registration one year later, and most operational obligations — notice, security, breach intimation, retention, children's data, SDF duties and rights — 18 months after notification.${cite(2, 5)} Plan your Indian controls against those dates, and see the <a href="/board">Data Protection Board page</a> for the regulator's status.</p>
+
+${GVD_PART_2}
+${GVD_PART_3}
+${GVD_PART_4}
+${GVD_PART_5}
+${GVD_PART_6}
+${GVD_PART_7}
+${GVD_PART_8}
+${GVD_PART_9}
 
 <h2 id="dual-compliance">Running one programme for both laws</h2>
 ${checklist([
@@ -136,7 +153,7 @@ export const gdprVsDpdpa: GuideContent = {
     "A clear, side-by-side comparison of the EU GDPR and India's DPDPA 2023 with the DPDP Rules 2025 — scope, lawful grounds, children, rights, breach notification, transfers and penalties — plus a plan for dual compliance.",
   content,
   readTime: readTimeOf(content),
-  lastUpdated: "27 Nov 2026",
+  lastUpdated: "7 Dec 2026",
   tableOfContents: [
     { id: "at-a-glance", title: "At-a-glance comparison" },
     { id: "scope", title: "Scope and applicability" },
@@ -148,6 +165,40 @@ export const gdprVsDpdpa: GuideContent = {
     { id: "transfers", title: "International transfers" },
     { id: "enforcement", title: "Enforcement & penalties" },
     { id: "timeline", title: "Commencement timeline" },
+    { id: "definitions", title: "Definitions compared" },
+    { id: "principles", title: "Principles compared" },
+    { id: "consent-depth", title: "Consent in depth" },
+    { id: "notices", title: "Notices compared" },
+    { id: "grounds-mapping", title: "Grounds by activity" },
+    { id: "employment", title: "Employment data" },
+    { id: "research", title: "Research and statistics" },
+    { id: "public-bodies", title: "Public bodies" },
+    { id: "scope-practice", title: "Scope in practice" },
+    { id: "documentation", title: "Documentation" },
+    { id: "processors", title: "Processors in depth" },
+    { id: "representatives", title: "Representatives" },
+    { id: "automated", title: "Automated decisions" },
+    { id: "enforcement-compared", title: "Enforcement compared" },
+    { id: "eu-developments", title: "EU developments" },
+    { id: "transfers-both", title: "Transfers both ways" },
+    { id: "scenarios", title: "Scenarios" },
+    { id: "plan-90", title: "90-day plan" },
+    { id: "myths", title: "Myths" },
+    { id: "rights-practice", title: "Rights handling in practice" },
+    { id: "security-compared", title: "Security compared" },
+    { id: "retention-compared", title: "Retention compared" },
+    { id: "cookies-compared", title: "Cookies and marketing" },
+    { id: "sensitive-sectors", title: "Sensitive sectors" },
+    { id: "penalties-perspective", title: "Penalties in perspective" },
+    { id: "equivalents", title: "Equivalent terms" },
+    { id: "eu-to-india", title: "GDPR programme to India" },
+    { id: "india-to-eu", title: "DPDPA programme to Europe" },
+    { id: "children-detail", title: "Children in detail" },
+    { id: "one-breach", title: "One breach, two laws" },
+    { id: "dpo-compared", title: "DPO roles compared" },
+    { id: "scorecard", title: "Which law is stricter?" },
+    { id: "india-only", title: "India-only features" },
+    { id: "one-or-two", title: "One programme or two?" },
     { id: "dual-compliance", title: "One programme for both" },
   ],
   keyTakeaways: [
@@ -156,10 +207,10 @@ export const gdprVsDpdpa: GuideContent = {
     "The DPDPA has no special categories of data, but treats everyone under 18 as a child.",
     "Every personal data breach must be reported to the Data Protection Board and affected individuals under the DPDPA — there is no risk threshold.",
     "The GDPR restricts transfers unless safeguards exist; the DPDPA allows transfers except to countries the Government restricts.",
-    "GDPR fines are turnover-based (up to 4%); DPDPA penalties are fixed maximums per instance (up to ₹250 crore).",
+    "GDPR fines are turnover-based (up to 4%); DPDPA penalties are fixed maximums by type of breach (up to ₹250 crore).",
     "DPO, DPIA and audit duties apply under the DPDPA mainly to Significant Data Fiduciaries.",
   ],
-  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.gdpr, SRC.euAdequacy, SRC.dpdpRulesPib],
+  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.gdpr, SRC.euAdequacy, SRC.dpdpRulesPib, SRC.euDigitalOmnibus, SRC.edpbScope, SRC.euScc, SRC.planet49, SRC.metaTransfers2023],
   faqs: [
     {
       q: "Is the DPDPA the same as the GDPR?",
@@ -175,13 +226,97 @@ export const gdprVsDpdpa: GuideContent = {
     },
     {
       q: "Which law has higher penalties, GDPR or DPDPA?",
-      a: "They are calculated differently. GDPR fines can reach €20 million or 4% of worldwide annual turnover. DPDPA penalties are fixed maximums per instance in the Schedule, up to ₹250 crore for failing to take reasonable security safeguards.",
+      a: "They are calculated differently. GDPR fines can reach €20 million or 4% of worldwide annual turnover. DPDPA penalties are fixed maximums by type of breach in the Schedule, up to ₹250 crore for failing to take reasonable security safeguards.",
     },
     {
       q: "Does India have an EU adequacy decision?",
       a: "No. Transfers of personal data from the EU to India therefore normally rely on Standard Contractual Clauses or Binding Corporate Rules.",
     },
-  ],
+    {
+    q: "Does the DPDPA have a contract or legitimate interests ground?",
+    a: "No. Processing must rely on consent or one of the legitimate uses in section 7. Activities that rely on contract or legitimate interests under the GDPR usually fit section 7(a) — data voluntarily provided for a specified purpose — or need consent in India.",
+  },
+  {
+    q: "How long do companies have to answer rights requests?",
+    a: "Under the GDPR, one month, extendable by two months for complex requests. Under the DPDPA, within the period the Data Fiduciary publishes, with grievances answered within a period not exceeding 90 days under Rule 14.",
+  },
+  {
+    q: "Do Indian companies need an EU representative?",
+    a: "A company outside the EU that offers goods or services to people in the EU, or monitors their behaviour, must generally appoint an EU representative under Article 27 of the GDPR, subject to limited exceptions. The DPDPA has no equivalent requirement for foreign companies.",
+  },
+  {
+    q: "Is health data treated differently under the two laws?",
+    a: "Yes. The GDPR treats health data as a special category requiring an Article 9 condition. The DPDPA has no special categories, so health data follows the ordinary consent and legitimate use rules, alongside medical confidentiality and sector rules.",
+  },
+  {
+    q: "Do both laws require records of processing?",
+    a: "The GDPR requires records of processing under Article 30, with a limited exemption for small organisations. The DPDPA has no express requirement, but a record is needed in practice to prove consent, meet erasure duties and support audits.",
+  },
+  {
+    q: "Does the GDPR's right not to be subject to automated decisions exist in India?",
+    a: "No. The DPDPA has no equivalent of Article 22. Protection comes from the accuracy duty in section 8(3), the rights to information and correction, and the children's provisions.",
+  },
+  {
+    q: "Can individuals claim compensation in India as they can under the GDPR?",
+    a: "No. The GDPR gives a right to compensation for material or non-material damage under Article 82. The DPDPA provides for penalties paid to the Government, not compensation to individuals.",
+  },
+  {
+    q: "How long must logs be kept?",
+    a: "The GDPR does not prescribe log retention. The DPDP Rules require logs and associated personal data to be kept for one year for detecting and investigating unauthorised access, and CERT-In requires ICT logs for 180 days within India.",
+  },
+  {
+    q: "Has the EU Digital Omnibus changed the GDPR?",
+    a: "Not yet. The Commission proposed it in November 2025 and the Council adopted its position in October 2026, but the European Parliament had yet to adopt its position, so the GDPR applies as it stands.",
+  },
+  {
+    q: "Which law is stricter overall?",
+    a: "Neither across the board. The DPDPA is stricter on lawful grounds, children and breach notification; the GDPR is stricter on sensitive data, individual rights, international transfers, documentation and, for large companies, penalty ceilings.",
+  },
+  {
+    q: "At what age does a person stop being a child under each law?",
+    a: "Under the DPDPA, at 18 for all processing. Under the GDPR, the parental consent rule applies to information society services offered directly to children below 16, which member states may lower to as little as 13.",
+  },
+  {
+    q: "Does every company need a DPO under the DPDPA?",
+    a: "No. Only Significant Data Fiduciaries must appoint a DPO, who must be based in India and responsible to the board. Every Data Fiduciary must publish contact details of a DPO or a person who can answer questions about processing.",
+  },
+  {
+    q: "If a breach affects both EU and Indian users, which rules apply?",
+    a: "Both. For EU data, the controller applies the GDPR's risk-based notification within 72 hours; for Indian data, the Data Fiduciary notifies the Board and every affected person without delay with a detailed report within 72 hours, and CERT-In within 6 hours where the incident is reportable.",
+  },
+  {
+    q: "Does the GDPR ban targeted advertising to children?",
+    a: "Not outright in the Regulation, though its recitals call for specific protection of children and other EU laws add restrictions. The DPDPA expressly prohibits tracking, behavioural monitoring and targeted advertising directed at children under 18.",
+  },
+  {
+    q: "Is there a GDPR equivalent of a Consent Manager?",
+    a: "No. Consent Managers are a DPDPA concept: companies registered with the Data Protection Board that let individuals manage consents across Data Fiduciaries. Consent management platforms used for GDPR compliance are tools a controller chooses, not registered intermediaries.",
+  },
+  {
+    q: "What is nomination under the DPDPA?",
+    a: "Section 14 lets a Data Principal nominate another individual to exercise their rights in the event of death or incapacity. The GDPR has no equivalent, and generally does not apply to deceased persons' data.",
+  },
+  {
+    q: "Should a group run one privacy programme for the EU and India?",
+    a: "Usually yes, with jurisdiction-specific layers, where the same systems, vendors and teams handle both regions' data. Separate programmes make sense only where businesses and systems are genuinely separate.",
+  },
+  {
+    q: "Do both laws cover employees' data?",
+    a: "Yes. The GDPR covers employees' personal data, with member states allowed to add specific employment rules under Article 88. The DPDPA covers it too and provides a legitimate use for purposes of employment and safeguarding the employer from loss or liability under section 7(i).",
+  },
+  {
+    q: "Is publicly available data covered?",
+    a: "Under the GDPR, yes — publicly available data is still personal data. The DPDPA excludes personal data that the Data Principal has made publicly available, or that another person has published under a legal obligation, under section 3(c)(ii).",
+  },
+  {
+    q: "Do both laws require notices in local languages?",
+    a: "The GDPR requires clear and plain language but does not list languages. The DPDPA requires the option to access the notice and consent request in English or any language in the Eighth Schedule to the Constitution.",
+  },
+  {
+    q: "Where is the detailed clause-by-clause comparison?",
+    a: "This guide covers the differences in depth. The site's comparison page at /compare/dpdpa-vs-gdpr gives a compact side-by-side table, and the GDPR compliance guide explains how Indian businesses meet EU requirements.",
+  },
+],
   relatedLinks: [
     { title: "DPDPA vs GDPR comparison table", href: "/compare/dpdpa-vs-gdpr", description: "Clause-by-clause comparison of both laws." },
     { title: "DPDPA 2023 — Complete Guide", href: "/resources/guides/dpdpa-2023-complete-guide", description: "Everything about India's DPDP Act and Rules." },

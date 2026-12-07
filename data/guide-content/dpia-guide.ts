@@ -2,8 +2,16 @@
 import type { GuideContent } from "./types";
 import { SRC } from "./sources";
 import { cite, callout, table, checklist, steps, readTimeOf } from "./html";
+import { DPIA_PART_2 } from "./dpia-guide-part2";
+import { DPIA_PART_3 } from "./dpia-guide-part3";
+import { DPIA_PART_4 } from "./dpia-guide-part4";
+import { DPIA_PART_5 } from "./dpia-guide-part5";
+import { DPIA_PART_6 } from "./dpia-guide-part6";
+import { DPIA_PART_7 } from "./dpia-guide-part7";
+import { DPIA_PART_8 } from "./dpia-guide-part8";
+import { DPIA_PART_9 } from "./dpia-guide-part9";
 
-// Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 GDPR · 4 WP248 DPIA guidelines · 5 ICO DPIA guidance
+// Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 GDPR · 4 WP248 DPIA guidelines · 5 ICO DPIA guidance · 6 EU AI Act · 7 SDF proposal 2026 · 8 RoD Order 2026
 
 const content = `
 <p class="lg-lead">A Data Protection Impact Assessment (DPIA) is a structured way to find and reduce privacy risks <em>before</em> they cause harm. Under India's Digital Personal Data Protection Act, 2023 (DPDPA) it is a legal duty for Significant Data Fiduciaries; under the EU GDPR it is mandatory for high-risk processing. For everyone else, it is simply the best tool for showing that a new product, system or vendor was designed responsibly. This guide explains when a DPIA is required, what it must contain, and how to run one step by step.</p>
@@ -109,6 +117,15 @@ ${table(
   ]
 )}
 
+${DPIA_PART_2}
+${DPIA_PART_3}
+${DPIA_PART_4}
+${DPIA_PART_5}
+${DPIA_PART_6}
+${DPIA_PART_7}
+${DPIA_PART_8}
+${DPIA_PART_9}
+
 <h2 id="pitfalls">Common pitfalls</h2>
 <ul>
   <li><strong>Starting too late.</strong> A DPIA done after launch cannot shape design; start at the requirements stage.</li>
@@ -127,7 +144,7 @@ export const dpiaGuide: GuideContent = {
     "How to run a Data Protection Impact Assessment under India's DPDPA (section 10 and Rule 13) and the GDPR (Article 35): when it is required, the nine high-risk criteria, an eight-step method, risk scoring, AI due diligence and a ready template.",
   content,
   readTime: readTimeOf(content),
-  lastUpdated: "27 Nov 2026",
+  lastUpdated: "3 Dec 2026",
   tableOfContents: [
     { id: "what-is-dpia", title: "What is a DPIA?" },
     { id: "when-required", title: "When is a DPIA required?" },
@@ -136,6 +153,39 @@ export const dpiaGuide: GuideContent = {
     { id: "algorithmic", title: "Algorithmic & AI due diligence" },
     { id: "board-report", title: "Reporting to the Board" },
     { id: "template", title: "DPIA template" },
+    { id: "dpdpa-elements", title: "The DPDPA definition in practice" },
+    { id: "rule13-cycle", title: "The Rule 13 cycle for SDFs" },
+    { id: "voluntary-india", title: "Voluntary DPIAs in India" },
+    { id: "screening", title: "Screening questionnaire" },
+    { id: "related-assessments", title: "Related assessments" },
+    { id: "describe", title: "Describing the processing" },
+    { id: "risk-library", title: "Risk library" },
+    { id: "scales", title: "Likelihood and severity scales" },
+    { id: "controls", title: "Controls mapped to Rule 6" },
+    { id: "residual", title: "Residual risk and acceptance" },
+    { id: "examples", title: "Worked DPIA examples" },
+    { id: "gdpr-specifics", title: "GDPR specifics" },
+    { id: "agile", title: "DPIAs in agile delivery" },
+    { id: "raci", title: "Governance and RACI" },
+    { id: "review-triggers", title: "When to review" },
+    { id: "metrics", title: "Programme metrics" },
+    { id: "tools", title: "Tools and records" },
+    { id: "question-bank", title: "Template question bank" },
+    { id: "risk-entry", title: "A fully written risk entry" },
+    { id: "consulting", title: "Consulting Data Principals" },
+    { id: "children-module", title: "Children's module" },
+    { id: "vendor-module", title: "Vendor module" },
+    { id: "sector-notes", title: "Sector notes" },
+    { id: "dpia-breach", title: "DPIAs and breach response" },
+    { id: "dpia-transfers", title: "Transfers and retention" },
+    { id: "board-questions", title: "Questions boards ask" },
+    { id: "first-90", title: "First 90 days" },
+    { id: "quick-reference", title: "Quick reference by processing type" },
+    { id: "writing-tips", title: "Writing tips" },
+    { id: "glossary", title: "Glossary" },
+    { id: "mini-dpia", title: "End-to-end mini DPIA" },
+    { id: "privacy-by-design", title: "DPIAs and privacy by design" },
+    { id: "training-assessors", title: "Training assessors" },
     { id: "pitfalls", title: "Common pitfalls" },
   ],
   keyTakeaways: [
@@ -145,8 +195,10 @@ export const dpiaGuide: GuideContent = {
     "Processing that meets two or more of the nine WP248 criteria usually needs a DPIA.",
     "Assess risk to the rights of individuals, not just to the business.",
     "SDFs must also verify that algorithmic software is not likely to pose a risk to Data Principals' rights (Rule 13(3)).",
+    "Organisations that are not SDFs should still run DPIAs for children's data, AI, monitoring, sensitive data and new vendors.",
+    "Map DPIA controls to Rule 6 so the assessment doubles as evidence of reasonable security safeguards.",
   ],
-  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.gdpr, SRC.edpbDpia, SRC.icoDpia],
+  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.gdpr, SRC.edpbDpia, SRC.icoDpia, SRC.euAiAct, SRC.sdfProposal2026, SRC.rodOrder2026],
   faqs: [
     {
       q: "Is a DPIA mandatory under the DPDPA?",
@@ -163,6 +215,106 @@ export const dpiaGuide: GuideContent = {
     {
       q: "Who should carry out a DPIA?",
       a: "The business owner of the processing leads it, with input from the DPO, information security, legal and product teams. Under the GDPR the controller must seek the DPO's advice. For SDFs under the DPDPA, the person carrying out the DPIA must report significant observations to the Board.",
+    },
+    {
+      q: "How often must a Significant Data Fiduciary carry out a DPIA?",
+      a: "Once in every period of twelve months from the date it is notified as an SDF, under Rule 13(1), together with an audit. The person carrying them out must furnish a report containing significant observations to the Data Protection Board.",
+    },
+    {
+      q: "Has any company been notified as a Significant Data Fiduciary?",
+      a: "Not at the time of writing. MeitY's February 2026 proposals on SDFs remained proposals, so mandatory DPDPA DPIAs have not yet started for anyone.",
+    },
+    {
+      q: "Should companies that are not SDFs run DPIAs?",
+      a: "It is good practice for high-risk processing such as children's data, AI and automated decisions, employee monitoring, health, financial, biometric or location data, and new vendors. A DPIA helps show reasonable security safeguards and accuracy, and makes later audits easier.",
+    },
+    {
+      q: "What is the difference between a DPIA and a data audit?",
+      a: "A DPIA looks forward at the risks of a processing activity and how to manage them. A data audit checks whether existing processing complies with the DPDPA. SDFs need both, and the Removal of Difficulties Order, 2026 confirmed that the periodic audit is a data audit.",
+    },
+    {
+      q: "Is a legitimate interests assessment needed under the DPDPA?",
+      a: "No. The DPDPA has no legitimate interests ground; processing relies on consent or a section 7 legitimate use. A legitimate interests assessment is relevant only for processing under the GDPR's Article 6(1)(f).",
+    },
+    {
+      q: "What happens if a GDPR DPIA shows high residual risk?",
+      a: "Under Article 36, the controller must consult the supervisory authority before starting the processing if the DPIA indicates high risk that the controller has not mitigated.",
+    },
+    {
+      q: "Do processors have to do DPIAs?",
+      a: "The controller or Data Fiduciary owns the DPIA. Under GDPR Article 28, processors must assist controllers with DPIAs, so vendors should keep information on their processing, security, sub-processors and locations ready to share.",
+    },
+    {
+      q: "What scoring method should we use?",
+      a: "A simple likelihood times severity matrix with written definitions for each score works well. Severity should be judged by the impact on individuals — financial, physical, psychological or reputational harm — not by the impact on the business.",
+    },
+    {
+      q: "Can a DPIA conclude that a project should not go ahead?",
+      a: "Yes. If high residual risk cannot be reduced — for example with intrusive facial recognition — not proceeding or choosing a less intrusive alternative is a legitimate outcome, and documenting it is good evidence of accountability.",
+    },
+    {
+      q: "How does an AI Act fundamental rights impact assessment relate to a DPIA?",
+      a: "Under Article 27 of the EU AI Act, certain deployers of high-risk AI systems must assess impacts on fundamental rights before use. Where a GDPR DPIA covers the same system, the fundamental rights assessment can complement it rather than duplicate it.",
+    },
+    {
+      q: "Do we need a DPIA for biometric attendance systems?",
+      a: "It is strongly advisable. Biometric templates cannot be changed if breached, and collection from all staff is systematic. A DPIA should consider alternatives such as cards, store templates rather than images, encrypt them and delete them after employees leave.",
+    },
+    {
+      q: "Should a DPIA cover third-party SDKs in our app?",
+      a: "Yes. SDKs often collect device identifiers and behavioural data by default. List each SDK, its purpose, the data it collects and its configuration, especially in services likely to be used by children.",
+    },
+    {
+      q: "How long should a DPIA be?",
+      a: "Long enough to describe the processing, risks and decisions clearly. A one-page summary plus a structured template with linked evidence is usually better than a long narrative document.",
+    },
+    {
+      q: "Who signs off a DPIA?",
+      a: "The project or risk owner signs off low and medium residual risk with the DPO's advice; high residual risk should be accepted, or rejected, by senior management. Record the approver and date.",
+    },
+    {
+      q: "Can one DPIA cover several similar projects?",
+      a: "Yes, where the processing is genuinely similar in nature, scope, context, purposes and risks. Record which projects it covers and update it if any of them differs materially.",
+    },
+    {
+      q: "What should we do with a DPIA after a data breach?",
+      a: "Review it. If the incident matches a risk that was scored low or not identified, revise the scoring and controls, and record the change and the reasons.",
+    },
+    {
+      q: "Does a small business need a DPIA for a loyalty app?",
+      a: "It is not legally required unless the business is an SDF, but a short DPIA is worthwhile where the app profiles purchases at scale or combines data sources. It helps separate service data under section 7(a) from optional personalisation that needs consent.",
+    },
+    {
+      q: "What is the difference between inherent and residual risk?",
+      a: "Inherent risk is the level before new mitigations; residual risk is what remains after them. Decisions on whether to proceed, and who must approve, depend on the residual risk.",
+    },
+    {
+      q: "Should a DPIA include a data flow diagram?",
+      a: "Yes. A simple diagram of collection, storage, use, sharing and deletion is the most useful single artefact for spotting risks and should be kept current with the DPIA. Include vendors, hosting locations and the points where data is deleted, so reviewers can see the whole lifecycle at a glance.",
+    },
+    {
+      q: "Is privacy by design required under the DPDPA?",
+      a: "The Act does not use the phrase, but its duties — processing only necessary data for specified purposes, accuracy, reasonable security safeguards and erasure when the purpose ends — are far easier to meet when designed in from the start, which is what a DPIA at the design stage achieves.",
+    },
+    {
+      q: "Who should be trained to run DPIAs?",
+      a: "Product managers and engineers for screening and data flows, privacy teams for scoring and legal analysis, procurement for vendor risks, and senior managers for decisions on high residual risk.",
+    },
+    {
+      q: "Can a DPIA help in a Data Protection Board inquiry?",
+      a: "Yes. A DPIA completed before launch, with risks scored, mitigations implemented and residual risk accepted by the right person, is strong evidence that the organisation took reasonable care. A DPIA whose actions were never implemented can count against it.",
+    },
+    {
+      q: "Should we share DPIAs with clients or the public?",
+      a: "There is no general duty to publish a DPIA. Many organisations share a summary with clients who ask, especially processors supporting a client's assessment, while keeping security details confidential.",
+    },
+    {
+      q: "Does a DPIA need to be in a particular format?",
+      a: "No format is prescribed in India. Use a consistent template that covers the section 10(2)(c)(i) elements — rights, purposes, and assessment and management of risk — and, for GDPR processing, the Article 35(7) minimum content.",
+    },
+    {
+      q: "How do we start a DPIA programme from scratch?",
+      a: "Adopt a short policy, screening questionnaire, template and scoring definitions; list current high-risk processing; complete DPIAs for the three to five highest-risk activities first; then build screening into product, procurement and vendor onboarding and report results to senior management. Review the programme after the first year, refine the scoring definitions with real examples, and keep the template short enough that teams actually use it.",
     },
   ],
   relatedLinks: [

@@ -2,9 +2,18 @@
 import type { GuideContent } from "./types";
 import { SRC } from "./sources";
 import { cite, callout, table, checklist, readTimeOf } from "./html";
+import { CCPA_PART_2 } from "./ccpa-cpra-overview-part2";
+import { CCPA_PART_3 } from "./ccpa-cpra-overview-part3";
+import { CCPA_PART_4 } from "./ccpa-cpra-overview-part4";
+import { CCPA_PART_5 } from "./ccpa-cpra-overview-part5";
+import { CCPA_PART_6 } from "./ccpa-cpra-overview-part6";
+import { CCPA_PART_7 } from "./ccpa-cpra-overview-part7";
+import { CCPA_PART_8 } from "./ccpa-cpra-overview-part8";
+import { CCPA_PART_9 } from "./ccpa-cpra-overview-part9";
 
 // Source numbers: 1 CCPA statute · 2 CPPA CPI thresholds · 3 CPPA 2025 regulations
-// announcement · 4 CPPA regulations page · 5 California AG CCPA page · 6 DPDP Act
+// announcement · 4 CPPA regulations page · 5 California AG CCPA page · 6 DPDP Act · 7 US states 2026 · 8 Honda and Todd Snyder
+// 9 Tractor Supply · 10 Healthline · 11 General Motors · 12 DROP processing · 13 DROP update · 14 AB 566
 
 const content = `
 <p class="lg-lead">The California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act (CPRA), is the most important privacy law in the United States. It applies to businesses anywhere in the world — including in India — that do business in California and cross its size or data thresholds. This guide covers who is caught, what consumers can demand, the operational duties, the new 2026 regulations on risk assessments, cybersecurity audits and automated decision-making, and what Indian companies should do.</p>
@@ -121,10 +130,19 @@ ${table(
     ["Threshold for coverage", "Revenue, volume or data-sale tests", "No size threshold — applies to all Data Fiduciaries in scope"],
     ["Sensitive data", "Separate category with a right to limit", "No separate category; children's data has special rules"],
     ["Children", "Opt-in for sale/sharing under 16", "Verifiable parental consent for all under 18; no tracking or targeted ads at children"],
-    ["Penalties", "Per violation (US$2,663 / US$7,988)", "Per instance, up to ₹250 crore"],
+    ["Penalties", "Per violation (US$2,663 / US$7,988)", "Fixed maximum amounts in the Schedule, up to ₹250 crore"],
   ]
 )}
 <p class="lg-source-note">Summarised from the CCPA and the DPDP Act, 2023.${cite(1, 6)}</p>
+
+${CCPA_PART_2}
+${CCPA_PART_3}
+${CCPA_PART_4}
+${CCPA_PART_5}
+${CCPA_PART_6}
+${CCPA_PART_7}
+${CCPA_PART_8}
+${CCPA_PART_9}
 
 <h2 id="checklist">CCPA compliance checklist</h2>
 ${checklist([
@@ -148,7 +166,7 @@ export const ccpaCpraOverview: GuideContent = {
     "California's CCPA as amended by the CPRA: who must comply, current thresholds, consumer rights and deadlines, opt-out and GPC duties, the 2026 risk-assessment, audit and ADMT rules, fines, and what it means for Indian companies.",
   content,
   readTime: readTimeOf(content),
-  lastUpdated: "27 Nov 2026",
+  lastUpdated: "3 Dec 2026",
   tableOfContents: [
     { id: "overview", title: "CCPA and CPRA at a glance" },
     { id: "applicability", title: "Who must comply" },
@@ -159,6 +177,37 @@ export const ccpaCpraOverview: GuideContent = {
     { id: "enforcement", title: "Enforcement & penalties" },
     { id: "indian-companies", title: "What it means for Indian companies" },
     { id: "dpdpa-comparison", title: "CCPA vs DPDPA" },
+    { id: "enforcement-record", title: "Enforcement record" },
+    { id: "enforcement-lessons", title: "Lessons from the cases" },
+    { id: "sale-sharing-map", title: "Mapping sale and sharing" },
+    { id: "gpc-depth", title: "GPC and the Opt Me Out Act" },
+    { id: "symmetry", title: "Symmetrical choices" },
+    { id: "verification", title: "Verification and agents" },
+    { id: "minors", title: "Consumers under 16" },
+    { id: "spi-limit", title: "Right to limit sensitive PI" },
+    { id: "incentives", title: "Financial incentives" },
+    { id: "employees", title: "Employees and applicants" },
+    { id: "b2b", title: "Business contacts" },
+    { id: "contracts-depth", title: "Vendor contracts in depth" },
+    { id: "vendor-pack", title: "Vendor CCPA pack" },
+    { id: "data-brokers", title: "Data brokers and DROP" },
+    { id: "regs-in-practice", title: "2026 rules in practice" },
+    { id: "other-states", title: "Other US states" },
+    { id: "plan-90", title: "90-day plan" },
+    { id: "operating-model", title: "DPDPA and CCPA together" },
+    { id: "policy-contents", title: "Privacy policy contents" },
+    { id: "purpose-limitation", title: "Purpose limitation" },
+    { id: "breaches", title: "Data breaches" },
+    { id: "breach-india", title: "Breach response for Indian companies" },
+    { id: "ccpa-examples", title: "Worked examples" },
+    { id: "ccpa-myths", title: "Myths and corrections" },
+    { id: "requests-matrix", title: "Request handling in detail" },
+    { id: "deletion-exceptions", title: "Deletion exceptions" },
+    { id: "records", title: "Record-keeping" },
+    { id: "calendar", title: "Annual calendar" },
+    { id: "training", title: "Training by team" },
+    { id: "management-questions", title: "Questions for management" },
+    { id: "ccpa-glossary", title: "Glossary" },
     { id: "checklist", title: "Compliance checklist" },
   ],
   keyTakeaways: [
@@ -170,7 +219,7 @@ export const ccpaCpraOverview: GuideContent = {
     "Fines are up to US$2,663 per violation or US$7,988 per intentional violation or violation involving minors.",
     "Indian vendors usually act as service providers or contractors and must accept mandatory contract terms.",
   ],
-  sources: [SRC.ccpaStatute, SRC.cppaCpi, SRC.cppaRegs2025, SRC.cppaRegs, SRC.caAgCcpa, SRC.dpdpAct],
+  sources: [SRC.ccpaStatute, SRC.cppaCpi, SRC.cppaRegs2025, SRC.cppaRegs, SRC.caAgCcpa, SRC.dpdpAct, SRC.usStates2026, SRC.cppaHondaSnyder, SRC.cppaTractorSupply, SRC.oagHealthline, SRC.iappGmCcpa, SRC.dropProcess, SRC.iappDrop, SRC.ab566],
   faqs: [
     {
       q: "Does the CCPA apply to Indian companies?",
@@ -191,6 +240,126 @@ export const ccpaCpraOverview: GuideContent = {
     {
       q: "What are the CCPA penalties?",
       a: "Up to US$2,663 per violation, or US$7,988 per intentional violation or violation involving consumers under 16, as adjusted from 1 January 2025. Consumers can also sue for certain data breaches caused by inadequate security.",
+    },
+    {
+      q: "What is the largest CCPA penalty so far?",
+      a: "The US$12.75 million settlement with General Motors announced in May 2026 by the California Attorney General with the CPPA and district attorneys, over the sale of drivers' geolocation and driving data to data brokers without consent.",
+    },
+    {
+      q: "What did the Honda decision teach?",
+      a: "The CPPA's March 2025 decision fined Honda US$632,500 for demanding excessive information for opt-outs, requiring direct confirmation of authorised agents, using an asymmetric cookie banner, not applying GPC to known users and sharing data with ad-tech partners without required contracts.",
+    },
+    {
+      q: "Do CCPA rules cover job applicants and employees?",
+      a: "Yes. The CCPA covers California-resident employees, job applicants and independent contractors. Tractor Supply's September 2025 decision was the CPPA's first enforcement action addressing job applicants' privacy rights.",
+    },
+    {
+      q: "Can a business ask for ID before processing an opt-out?",
+      a: "No. Requests to opt out of sale or sharing and to limit sensitive personal information do not require verification. Requiring photo ID for all requests was among the problems in the Todd Snyder decision.",
+    },
+    {
+      q: "What is the Opt Me Out Act?",
+      a: "AB 566, signed on 8 October 2025, requires browsers operating in California to offer an easy-to-use opt-out preference signal, taking effect in January 2027. It will make GPC-style signals far more common.",
+    },
+    {
+      q: "What is DROP?",
+      a: "The Delete Request and Opt-out Platform created by California's Delete Act. Consumers have been able to use it since 1 January 2026, and from 1 August 2026 registered data brokers must download request lists at least every 45 days and delete matching personal information.",
+    },
+    {
+      q: "Are Indian data or lead-list companies data brokers in California?",
+      a: "Possibly. A business that sells or licenses information about Californians with whom it has no direct relationship may be a data broker and need to register annually and process DROP requests.",
+    },
+    {
+      q: "What terms must a CCPA service provider contract contain?",
+      a: "Specified business purposes, no selling or sharing, no use outside the direct relationship, no combining with other data except as permitted, CCPA-level protection, notice if the vendor can no longer comply, the business's right to stop unauthorised use and to check compliance, and flow-down to sub-contractors.",
+    },
+    {
+      q: "Is a cookie banner with only 'Accept all' and 'More options' compliant?",
+      a: "Probably not. The regulations require symmetry in choice, and the Honda decision treated one-click acceptance with a multi-step opt-out as a dark pattern. Offer accept and reject options with equal prominence.",
+    },
+    {
+      q: "How many US states have comprehensive privacy laws?",
+      a: "19 at the start of 2026, according to the IAPP, with Indiana, Kentucky and Rhode Island taking effect on 1 January 2026. Most differ from California on thresholds, employee data and sensitive data consent.",
+    },
+    {
+      q: "Can a loyalty programme offer discounts for personal data?",
+      a: "Yes, if the business gives a notice of financial incentive with the material terms and a good-faith estimate of the value of the data, obtains revocable opt-in consent and avoids unjust or coercive practices.",
+    },
+    {
+      q: "Can one programme cover both the DPDPA and the CCPA?",
+      a: "Largely, yes. A shared data inventory, layered notices, a preference centre with regional logic, one request workflow, a combined vendor addendum and one assessment method can serve both, with jurisdiction-specific rules kept in configuration.",
+    },
+    {
+      q: "When can a business refuse a deletion request?",
+      a: "Where keeping the information is reasonably necessary for listed purposes — completing a transaction, security and integrity, debugging, free speech, certain research, internal uses aligned with the consumer's expectations or a legal obligation. The business should explain the reason and delete anything not covered.",
+    },
+    {
+      q: "How long must CCPA request records be kept?",
+      a: "At least 24 months under the regulations, and they must not be used for other purposes. Records should show the request date, type, verification steps, response date and outcome.",
+    },
+    {
+      q: "What must a CCPA privacy policy include?",
+      a: "Categories of personal and sensitive personal information collected and their sources, purposes, disclosures and any sale or sharing, whether minors' data is sold or shared, retention, consumer rights and how to exercise them, how opt-out signals are handled, financial incentives, contact details and the last updated date.",
+    },
+    {
+      q: "Can consumers sue under the CCPA?",
+      a: "Only for certain data breaches caused by a failure to maintain reasonable security, with statutory damages of US$107 to US$799 per consumer per incident as adjusted from 2025, or actual damages. Other violations are enforced by the CPPA and the Attorney General.",
+    },
+    {
+      q: "Do we need to notify the Attorney General of a breach?",
+      a: "Under California's separate breach notification law, a business that notifies more than 500 California residents must also submit a sample notice to the Attorney General.",
+    },
+    {
+      q: "Does the CCPA require data minimisation?",
+      a: "Yes. Collection, use, retention and sharing must be reasonably necessary and proportionate to the disclosed purposes, judged against what an average consumer would expect. Incompatible uses need consent.",
+    },
+    {
+      q: "Is the CPPA now called CalPrivacy?",
+      a: "The California Privacy Protection Agency now also uses the name CalPrivacy in its materials, including for the DROP platform. Its legal powers under the CCPA are unchanged.",
+    },
+    {
+      q: "Who in a company needs CCPA training?",
+      a: "Marketing (pixels, sharing, banners), engineering (opt-out suppression and deletion), customer support (recognising requests and timelines), HR (employee and applicant notices), procurement and legal (vendor terms) and management (enforcement trends and the 2026 rules).",
+    },
+    {
+      q: "Does an Indian company with no Californian customers need to worry about the CCPA?",
+      a: "Not as a business, but it may still be bound contractually as a service provider to US clients, and it should check whether advertising pixels on its sites reach Californian visitors in volumes that could cross the 100,000-consumer threshold.",
+    },
+    {
+      q: "Do we need a 'Do Not Sell or Share' link if we only use analytics?",
+      a: "Only if the analytics involve a sale or sharing. Analytics used solely for your own measurement by a vendor under compliant service provider terms is usually not a sale or sharing; tools that use data for cross-context behavioural advertising usually are.",
+    },
+    {
+      q: "Must the opt-out apply across devices?",
+      a: "Where the consumer is known — for example logged in — the opt-out should be applied to the consumer's account, not just the browser that sent the request or signal. Failures to do so featured in enforcement against Honda.",
+    },
+    {
+      q: "Can a business use dark patterns to obtain consent for financial incentives?",
+      a: "No. Consent obtained through dark patterns is not valid consent under the regulations, and choices must offer symmetry so the privacy-protective option is no harder than the alternative.",
+    },
+    {
+      q: "What happens if we discover we have been 'sharing' without offering an opt-out?",
+      a: "Stop or suppress the sharing for Californian users, add the opt-out link and GPC handling, put contracts in place with the recipients, document the remediation and consider legal advice on exposure. Regulators look at remediation, but the CPRA removed the mandatory cure period.",
+    },
+    {
+      q: "Are monetary thresholds and fines updated?",
+      a: "Yes. The agency adjusts monetary amounts for inflation every two years. The figures in this guide are those effective from 1 January 2025; check the agency's site for any later adjustment.",
+    },
+    {
+      q: "Does the CCPA apply to non-profits?",
+      a: "Generally no. The CCPA's definition of a business covers for-profit entities. A non-profit can be affected if it controls, or is controlled by, a covered business sharing common branding, or by contract as a recipient of a business's data.",
+    },
+    {
+      q: "Is de-identified data covered?",
+      a: "De-identified information is excluded from personal information if the business takes reasonable measures to ensure it cannot be associated with a consumer, publicly commits not to re-identify it, and contractually requires recipients to do the same.",
+    },
+    {
+      q: "Does publicly available information count as personal information?",
+      a: "Publicly available information, such as information lawfully made available from government records or made public by the consumer, is excluded. Data scraped and combined into profiles may still raise data broker and other issues.",
+    },
+    {
+      q: "What is the first thing an Indian company should check for CCPA compliance?",
+      a: "Whether any of the three thresholds is met, using total group revenue and the number of Californian consumers whose data is bought, sold or shared — including through advertising pixels. If one is met, start with the data map, the privacy policy, the Your Privacy Choices link and GPC handling, then move on to request handling, vendor contracts and the 2026 rules. Record each decision so it can be shown to clients or regulators later.",
     },
   ],
   relatedLinks: [

@@ -1,5 +1,10 @@
 import type { GuideSource, GuideFaq, GuideRelatedLink } from './guide-content/types';
 import { dpdpaCompleteGuideExtras } from './guide-content/dpdpa-2023-complete-guide';
+import { FLAGSHIP_PART_2 } from './guide-content/dpdpa-2023-complete-guide-part2';
+import { FLAGSHIP_PART_3 } from './guide-content/dpdpa-2023-complete-guide-part3';
+import { FLAGSHIP_PART_4 } from './guide-content/dpdpa-2023-complete-guide-part4';
+import { FLAGSHIP_PART_5 } from './guide-content/dpdpa-2023-complete-guide-part5';
+import { FLAGSHIP_PART_6 } from './guide-content/dpdpa-2023-complete-guide-part6';
 import { gdprEssentials } from './guide-content/gdpr-essentials-indian-companies';
 import { ccpaCpraOverview } from './guide-content/ccpa-cpra-overview';
 import { gdprVsDpdpa } from './guide-content/gdpr-vs-dpdpa';
@@ -340,8 +345,7 @@ export const guidesData: Guide[] = [
       data. Organisations should build operational processes so that these rights can be
       received, verified, routed, tracked and resolved.
     </p>
-    // Ye paragraph add karo:
-<p>For a deeper dive into director liabilities regarding these rights, read our <a href="/insight/dpdp-act-director-liability" class="text-blue-400 hover:text-blue-300 underline">DPDP Act Director Liability Insight</a>.</p>
+<p>For how boards oversee DPDP compliance, including rights handling, read our <a href="/insight/dpdp-act-director-liability" class="text-blue-400 hover:text-blue-300 underline">DPDP Act Director Liability Insight</a>.</p>
 
     <h3>Right to information about personal data and processing</h3>
 
@@ -460,7 +464,6 @@ export const guidesData: Guide[] = [
       A personal data breach should be treated as a governance and incident-response
       event, not merely as an IT ticket.
     </p>
-    // Ye paragraph add karo:
 <p>To see how real organisations handle these incidents, read our <a href="/resources/case-studies/data-breach-healthcare" class="text-blue-400 hover:text-blue-300 underline">Healthcare Data Breach Case Study</a>.</p>
 
     <p>
@@ -702,8 +705,7 @@ export const guidesData: Guide[] = [
             13 Nov 2026
           </div>
           <p class="mt-2 text-sm leading-6 text-gray-400">
-            Specified provisions, including identified parts of consent and State-related
-            processing, are scheduled for commencement.
+            Consent Manager registration under section 6(9), section 27(1)(d) and Rule 4 took effect.
           </p>
         </div>
 
@@ -727,6 +729,12 @@ export const guidesData: Guide[] = [
       verify the latest Government notifications before treating a particular obligation
       as currently enforceable.
     </p>
+
+    ${FLAGSHIP_PART_6}
+${FLAGSHIP_PART_2}
+${FLAGSHIP_PART_3}
+${FLAGSHIP_PART_4}
+${FLAGSHIP_PART_5}
 
     <h2 id="compliance-checklist">DPDPA Compliance Checklist</h2>
 
@@ -959,6 +967,78 @@ export const guidesData: Guide[] = [
       legal interpretation, governance or accountability.
     </p>
 
+        <h3>When do most DPDPA obligations apply?</h3>
+
+    <p>
+      From 13 May 2027, eighteen months after the DPDP Rules were notified on 13 November 2025. Consent Manager registration began on 13 November 2026, and the Board provisions have been in force since 13 November 2025.
+    </p>
+
+    <h3>Is there a legitimate interests ground under the DPDPA?</h3>
+
+    <p>
+      No. Processing must rely on consent or one of the legitimate uses listed in section 7, such as data voluntarily provided for a specified purpose, employment purposes, legal obligations to disclose to the State, medical emergencies and disasters.
+    </p>
+
+    <h3>Who is a child under the DPDPA?</h3>
+
+    <p>
+      An individual who has not completed eighteen years of age. Processing a child's data needs verifiable consent of a parent or lawful guardian, and tracking, behavioural monitoring and targeted advertising directed at children are prohibited, subject to limited exemptions.
+    </p>
+
+    <h3>What is the maximum penalty under the DPDPA?</h3>
+
+    <p>
+      Up to ₹250 crore for failing to take reasonable security safeguards to prevent a personal data breach. Other maximums include ₹200 crore for breach notification failures and children's obligations, ₹150 crore for SDF obligations and ₹50 crore for other breaches.
+    </p>
+
+    <h3>Must every data breach be reported?</h3>
+
+    <p>
+      Yes. Every personal data breach must be intimated to the Data Protection Board and to each affected Data Principal without delay, with a detailed report to the Board within 72 hours, under section 8(6) and Rule 7.
+    </p>
+
+    <h3>Does the DPDPA apply to paper records?</h3>
+
+    <p>
+      Only once they are digitised. The Act covers personal data collected in digital form and data collected offline that is subsequently digitised.
+    </p>
+
+    <h3>What happened to the IT Act's SPDI Rules?</h3>
+
+    <p>
+      Section 44(2) of the DPDPA omits section 43A of the IT Act and the related rule-making power, so the SPDI Rules fall away when that provision takes effect with the main provisions.
+    </p>
+
+    <h3>Has the Data Protection Board started working?</h3>
+
+    <p>
+      It was established on 13 November 2025 and its portal went live on 13 November 2026 for Consent Manager registration. Its Chairperson and Members had not been appointed as of late November 2026, and its main functions concerning Data Fiduciaries start on 13 May 2027.
+    </p>
+
+        <h3>Does the DPDPA treat health or financial data as sensitive?</h3>
+
+    <p>
+      No. Unlike the old SPDI Rules and laws such as the GDPR, the DPDPA has no separate category of sensitive personal data. All personal data is protected alike, with additional rules for children and persons with disabilities who have a lawful guardian. The higher harm from breaches of such data still shapes what counts as reasonable security.
+    </p>
+
+    <h3>Can personal data be transferred outside India?</h3>
+
+    <p>
+      Yes. Section 16 allows transfers except to countries or territories that the Central Government restricts by notification. Sector rules, such as those on payment data, may still require data to stay in India, and Significant Data Fiduciaries may face additional localisation measures for specified data.
+    </p>
+
+    <h3>What is a Consent Manager?</h3>
+
+    <p>
+      A company registered with the Data Protection Board that offers a platform through which individuals can give, manage, review and withdraw consent across Data Fiduciaries. Registration opened on 13 November 2026; using a Consent Manager is optional for individuals.
+    </p>
+
+    <h3>Where can I read the official text of the Act and Rules?</h3>
+
+    <p>
+      MeitY publishes the DPDP Act, 2023, the DPDP Rules, 2025 and the explanatory note on its website; links are in the Official References section of this guide. The Removal of Difficulties Order, 2026 is published in the Gazette as S.O. 5458(E).
+    </p>
+
     <h2 id="conclusion">Conclusion</h2>
 
     <p>
@@ -1020,15 +1100,15 @@ export const guidesData: Guide[] = [
     <div class="not-prose mt-10 rounded-xl border border-yellow-500/20 bg-yellow-500/5 p-5">
       <p class="text-xs leading-6 text-gray-400">
         <strong class="text-gray-300">Currency of this guide:</strong>
-        This guide is marked as updated on 23 February 2026. The DPDP framework has a
+        This guide is marked as updated on 7 December 2026. The DPDP framework has a
         phased commencement structure, so organisations should verify the latest official
         notifications, Rules, amendments and commencement dates before relying on any
         provision for a live compliance decision.
       </p>
     </div>
   `,
-  readTime: '25 min read',
-  lastUpdated: '23 Feb 2026',
+  readTime: '40 min read',
+  lastUpdated: '7 Dec 2026',
   slug: 'dpdpa-2023-complete-guide',
   tableOfContents: [
     { id: 'introduction', title: 'Introduction' },
@@ -1053,6 +1133,26 @@ export const guidesData: Guide[] = [
     { id: 'board', title: 'Data Protection Board' },
     { id: 'penalties', title: 'Penalties & Enforcement' },
     { id: 'commencement', title: 'Commencement Timeline' },
+    { id: 'history', title: 'How India Got Here' },
+    { id: 'principles', title: 'Principles Behind the Act' },
+    { id: 'design-features', title: 'What Makes the DPDPA Distinctive' },
+    { id: 'act-structure', title: 'The Act Chapter by Chapter' },
+    { id: 'definitions-table', title: 'Definitions You Need' },
+    { id: 'what-is-excluded', title: 'What the Act Does Not Cover' },
+    { id: 'legitimate-uses-full', title: 'Legitimate Uses in Full' },
+    { id: 'exemptions', title: 'Exemptions' },
+    { id: 'rules-map', title: 'The Rules Rule by Rule' },
+    { id: 'rules-schedules', title: 'Schedules to the Rules' },
+    { id: 'penalty-schedule', title: 'The Penalty Schedule' },
+    { id: 'commencement-detail', title: 'Commencement in Detail' },
+    { id: 'other-laws', title: 'Fit With Other Laws' },
+    { id: 'dpdpa-myths', title: 'Myths About the DPDPA' },
+    { id: 'obligations-glance', title: 'Obligations at a Glance' },
+    { id: 'rights-glance', title: 'Rights and Duties in Full' },
+    { id: 'board-powers', title: "The Board's Powers" },
+    { id: 'who-does-what', title: 'Who Does What' },
+    { id: 'reading-map', title: 'Where to Go Next' },
+    { id: 'worked-example', title: 'Applying the Act to One Business' },
     { id: 'compliance-checklist', title: 'Compliance Checklist' },
     { id: 'implementation-roadmap', title: 'Implementation Roadmap' },
     { id: 'gdpr-comparison', title: 'DPDPA vs GDPR' },
