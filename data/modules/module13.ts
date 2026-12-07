@@ -134,7 +134,7 @@ export const module13: Module = {
                     ['Volume', 'Approximate count', '~5 million records'],
                     ['Sensitivity', 'Classification tier', 'Public, Internal, Confidential, Restricted'],
                     ['Owner', 'Business owner', 'Customer Service Lead'],
-                    ['Lawful Basis', 'DPDPA Section 7 basis', 'Consent (7(2)(a))'],
+                    ['Lawful Basis', 'DPDPA ground (section 4)', 'Consent (section 6)'],
                     ['Purpose', 'Why it is collected', 'Order notifications'],
                     ['Retention', 'How long kept', '7 years after last transaction'],
                     ['Recipients', 'Who it is shared with', 'Marketing team, Zendesk processor'],
@@ -555,7 +555,7 @@ export const module13: Module = {
                     ['Activity ID', 'Unique identifier', 'PA-2024-001'],
                     ['Activity Name', 'Descriptive name', 'Customer order processing'],
                     ['Purpose', 'Why the activity is performed', 'Process customer orders and deliver products'],
-                    ['Lawful Basis', 'DPDPA Section 7 basis', 'Contractual necessity (7(2)(c))'],
+                    ['Lawful Basis', 'DPDPA ground (section 4)', 'Voluntarily provided for a specified purpose (section 7(a))'],
                     ['Data Principal Categories', 'Whose data is processed', 'Customers'],
                     ['Data Categories', 'What data is processed', 'Name, address, phone, order details, payment token'],
                     ['Special Categories', 'Children\'s data, biometric, etc.', 'None'],
@@ -908,7 +908,7 @@ export const module13: Module = {
           duration: '20 min',
           type: 'video',
           description:
-            'The principles governing data collection under DPDPA Section 7 and Section 8 — data minimisation, purpose specification, purpose limitation, and the collection notice requirements.',
+            'The principles governing data collection under DPDPA sections 5 to 8 — data minimisation, purpose specification, purpose limitation, and the collection notice requirements.',
           content:
             'Data collection is the start of the data lifecycle. How data is collected determines whether the entire downstream processing will be compliant. This lesson covers the DPDPA principles governing collection: data minimisation, purpose specification, purpose limitation, and the notice requirements. Violations at the collection stage cannot be remediated later — the data is already collected.',
           learningObjectives: [
@@ -918,7 +918,7 @@ export const module13: Module = {
             'Provide compliant collection notices',
           ],
           keyTakeaways: [
-            'Data minimisation (Section 8(2)) requires collecting only what is necessary for the stated purpose.',
+            'Data minimisation (section 6(1)) — consent is limited to personal data necessary for the specified purpose.',
             'Purpose must be specified clearly at collection — vague purposes like "improving services" are not compliant.',
             'Purpose limitation prohibits using collected data for new purposes without fresh consent.',
             'Collection notice must be clear, plain language, available in multiple Indian languages.',
@@ -927,12 +927,12 @@ export const module13: Module = {
           sections: [
             {
               id: 'sec-1',
-              title: 'Data Minimisation under Section 8(2)',
+              title: 'Data Minimisation under Section 6(1)',
               content: [
                 {
                   type: 'paragraph',
                   content:
-                    'DPDPA Section 8(2) requires the Data Fiduciary to collect only such personal data as is necessary for the specified purpose and to not retain it beyond that purpose. This is the data minimisation principle — collect the minimum necessary, retain the minimum necessary. The principle applies at both collection (do not collect what is not needed) and retention (delete when no longer needed).',
+                    'Section 6(1) of the DPDP Act limits consent to such personal data as is necessary for the specified purpose, and section 8(7) requires erasure once the purpose is no longer served. This is the data minimisation principle — collect the minimum necessary, retain the minimum necessary. The principle applies at both collection (do not collect what is not needed) and retention (delete when no longer needed).',
                 },
                 {
                   type: 'heading',
@@ -962,7 +962,7 @@ export const module13: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'DPDPA Section 8(2) requires the purpose to be specified at collection. The purpose must be specific, explicit, and lawful — vague purposes like "improving user experience" or "business operations" are not compliant. Once specified, the data cannot be used for any new purpose without fresh consent under Section 7.',
+                    'Under sections 5 and 6 of the DPDP Act the purpose must be specified in the notice and the consent. The purpose must be specific, explicit, and lawful — vague purposes like "improving user experience" or "business operations" are not compliant. Once specified, the data cannot be used for any new purpose without fresh notice and consent under sections 5 and 6, or another applicable ground.',
                 },
                 {
                   type: 'heading',
@@ -993,7 +993,7 @@ export const module13: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'DPDPA Section 8(4) requires the Data Fiduciary to provide a clear, plain-language notice to the Data Principal at the time of collection. The notice must describe: (1) the personal data to be collected; (2) the purpose of processing; (3) the manner of processing; (4) the rights of the Data Principal; (5) the grievance redressal mechanism. The notice should be available in multiple Indian languages.',
+                    'Section 5 of the DPDP Act and Rule 3 require the Data Fiduciary to give a clear, understandable notice with or before every request for consent. The notice must describe: (1) the personal data to be collected; (2) the purpose of processing; (3) the manner of processing; (4) the rights of the Data Principal; (5) the grievance redressal mechanism. The notice should be available in multiple Indian languages.',
                 },
                 {
                   type: 'heading',
@@ -1061,13 +1061,13 @@ export const module13: Module = {
             },
           ],
           glossary: [
-            { term: 'Data Minimisation', definition: 'The principle (DPDPA Section 8(2)) requiring collection of only personal data necessary for the specified purpose, and retention only as long as needed.' },
+            { term: 'Data Minimisation', definition: 'The principle (DPDPA section 6(1)) requiring collection of only personal data necessary for the specified purpose, and retention only as long as needed.' },
             { term: 'Purpose Specification', definition: 'The requirement to specify a clear, explicit, lawful purpose at the time of data collection.' },
-            { term: 'Purpose Limitation', definition: 'The principle prohibiting use of collected data for new purposes without fresh consent under Section 7.' },
-            { term: 'Collection Notice', definition: 'A clear, plain-language notice (DPDPA Section 8(4)) provided to the Data Principal at the time of collection, describing data, purpose, rights, and grievance mechanism.' },
+            { term: 'Purpose Limitation', definition: 'The principle prohibiting use of collected data for new purposes without fresh notice and consent under sections 5 and 6, or another applicable ground.' },
+            { term: 'Collection Notice', definition: 'A clear, plain-language notice (DPDPA section 5 and Rule 3) provided to the Data Principal at the time of collection, describing data, purpose, rights, and grievance mechanism.' },
           ],
           references: [
-            { title: 'DPDPA 2023 Sections 7, 8(2), 8(4)', source: 'Government of India', year: '2023' },
+            { title: 'DPDPA 2023 Sections 5, 6 and 8(7); DPDP Rules 2025 Rule 3', source: 'Government of India', year: '2023' },
             { title: 'GDPR Article 5 — Principles Relating to Processing', source: 'European Union', year: '2016' },
             { title: 'IAPP Notice and Transparency Toolkit', source: 'International Association of Privacy Professionals', year: '2024' },
           ],
@@ -1131,7 +1131,7 @@ export const module13: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Encryption is mandatory at all tiers — DPDPA Section 8(5) "reasonable security safeguards" requires encryption of personal data at rest. The encryption mechanism varies by tier: hot tier uses database-level encryption (transparent data encryption, TDE); cold and archive tiers use object-level encryption (S3 server-side encryption with KMS-managed keys). All tiers use TLS 1.3 for data in transit.',
+                    'Encrypt at all tiers. Rule 6 of the DPDP Rules lists encryption, obfuscation, masking or virtual tokens among the minimum reasonable security safeguards under section 8(5). The encryption mechanism varies by tier: hot tier uses database-level encryption (transparent data encryption, TDE); cold and archive tiers use object-level encryption (S3 server-side encryption with KMS-managed keys). All tiers use TLS 1.3 for data in transit.',
                 },
                 {
                   type: 'heading',
@@ -1289,7 +1289,7 @@ export const module13: Module = {
                 {
                   type: 'callout',
                   content:
-                    'Retention schedules should be conservative — when in doubt, retain longer (with appropriate safeguards) rather than delete prematurely. Premature deletion can lead to regulatory penalties; over-retention can lead to DPDPA Section 8(7) violation. The balance is documented rationale.',
+                    'Retention schedules should be precise: keep data only for the specified purpose and for any period another law requires, and erase it afterwards (section 8(7)). Keeping data ‘just in case’ is not a valid reason. Document the legal basis for every retention period.',
                   calloutType: 'tip',
                 },
               ],
@@ -1301,7 +1301,7 @@ export const module13: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'DPDPA Section 8(7) says delete when purpose is served. Sectoral rules say retain for X years. These can conflict — a 7-year-old customer order may have served its purpose (DPDPA says delete) but still be needed for tax audit (Companies Act says retain). The resolution: sectoral rules override DPDPA minimisation for legal retention — but only for the specific data covered by the rule.',
+                    'DPDPA Section 8(7) says delete when purpose is served. Sectoral rules say retain for X years. These can conflict — a 7-year-old customer order may have served its purpose (DPDPA says delete) but still be needed for tax audit (Companies Act says retain). The resolution: retention required by law is a recognised exception in section 8(7) and section 12(3), so minimisation for legal retention — but only for the specific data covered by the rule.',
                 },
                 {
                   type: 'heading',
@@ -1321,7 +1321,7 @@ export const module13: Module = {
                 {
                   type: 'example',
                   content:
-                    'An Indian fintech retains customer transaction data. DPDPA Section 8(7) suggests deletion when purpose (transaction processing) is served. But RBI requires 10-year retention for payment records. The resolution: the fintech retains transaction data for 10 years per RBI; after 10 years, data is deleted. For non-payment personal data (e.g., marketing preferences), DPDPA minimisation applies — deleted when consent is withdrawn.',
+                    'An Indian fintech retains customer transaction data. DPDPA Section 8(7) suggests deletion when purpose (transaction processing) is served. But laws such as the Prevention of Money-Laundering Act and RBI directions require certain records to be retained for set periods. The resolution: the fintech retains the records those laws require for the required period, segregated and access-restricted, and then deletes them. For non-payment personal data (e.g., marketing preferences), DPDPA minimisation applies — deleted when consent is withdrawn.',
                 },
               ],
             },
@@ -1661,14 +1661,14 @@ export const module13: Module = {
                   type: 'table',
                   headers: ['DPDPA Obligation', 'Section', 'DMBOK Knowledge Area'],
                   rows: [
-                    ['Accountability for compliance', '8(1)', 'Data Governance'],
-                    ['Data minimisation and purpose', '8(2)', 'Data Governance, Data Architecture'],
-                    ['Processor accountability', '8(3)', 'Data Governance, Data Security'],
-                    ['Notice and transparency', '8(4)', 'Data Governance, Metadata'],
+                    ['Accountability for compliance', '8(1), 8(4)', 'Data Governance'],
+                    ['Data minimisation and purpose', '6(1)', 'Data Governance, Data Architecture'],
+                    ['Processor accountability', '8(1)–(2)', 'Data Governance, Data Security'],
+                    ['Notice and transparency', '5', 'Data Governance, Metadata'],
                     ['Reasonable security safeguards', '8(5)', 'Data Security'],
                     ['Breach notification', '8(6)', 'Data Security'],
                     ['Data retention and deletion', '8(7)', 'Data Storage, Document Management'],
-                    ['Data Principal rights', '11', 'Data Governance, Data Quality'],
+                    ['Data Principal rights', '11–14', 'Data Governance, Data Quality'],
                     ['Grievance redressal', '13', 'Data Governance'],
                   ],
                 },
@@ -2168,7 +2168,7 @@ export const module13: Module = {
         question: 'Under DPDPA Section 8(7), when must personal data be deleted?',
         options: ['After 7 years', 'After 10 years', 'When the purpose is no longer served', 'When the Data Principal requests'],
         correct: 2,
-        explanation: 'Section 8(7) requires personal data to be deleted "as soon as" the purpose for which it was collected is no longer served. Sectoral rules may impose longer retention for specific data types.',
+        explanation: 'Section 8(7) requires personal data to be erased when consent is withdrawn or it is reasonable to assume the specified purpose is no longer served, whichever is earlier, unless retention is necessary for compliance with law. Sectoral rules may impose longer retention for specific data types.',
       },
       {
         question: 'What are the three NIST SP 800-88 sanitisation operations?',
@@ -2201,10 +2201,10 @@ export const module13: Module = {
         explanation: 'RBI requires payment records to be retained for 10 years under the Payment and Settlement Systems Act 2007.',
       },
       {
-        question: 'Under DPDPA Section 8(2), what is the data minimisation principle?',
+        question: 'Under DPDPA section 6(1), what is the data minimisation principle?',
         options: ['Collect as much data as possible', 'Collect only data necessary for the stated purpose', 'Collect data only with explicit consent', 'Collect data only after DPIA'],
         correct: 1,
-        explanation: 'Section 8(2) requires collecting only such personal data as is necessary for the specified purpose — the data minimisation principle.',
+        explanation: 'Section 6(1) limits consent to personal data necessary for the specified purpose — the data minimisation principle. (Section 8(2) concerns engaging Data Processors.)',
       },
       {
         question: 'What is a legal hold?',

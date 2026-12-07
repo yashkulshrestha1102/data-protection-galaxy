@@ -14,7 +14,7 @@ export const module12: Module = {
     'Apply bcrypt, scrypt and Argon2 password hashing with salting and peppering',
     'Design data masking, tokenisation and anonymisation systems that withstand re-identification attacks',
     'Implement the 7 Privacy by Design principles in code architecture',
-    'Build consent and DSAR APIs that satisfy DPDPA Sections 7 and 11',
+    'Build consent and rights-request APIs that satisfy DPDPA sections 6 and 11 to 14',
     'Evaluate emerging privacy-preserving technologies (homomorphic encryption, SMPC, federated learning, ZKPs, confidential computing) for production use',
     'Integrate privacy engineering with DPDPA Section 8(5) reasonable security safeguards',
   ],
@@ -476,7 +476,7 @@ export const module12: Module = {
                 {
                   type: 'callout',
                   content:
-                    'Aadhaar Masking Rule: Aadhaar Act 2018 mandates that only the last 4 digits of the Aadhaar number be visible. Storing or displaying the full Aadhaar number is punishable under Section 29 of the Aadhaar Act with up to 3 years imprisonment.',
+                    'Aadhaar masking: section 29 of the Aadhaar Act, 2016 restricts publishing or displaying Aadhaar numbers, and UIDAI requirements call for Aadhaar numbers to be masked (showing at most the last four digits) and, where storage is permitted, kept in an Aadhaar Data Vault. Check current UIDAI regulations before designing storage.',
                   calloutType: 'important',
                 },
               ],
@@ -707,7 +707,7 @@ export const module12: Module = {
           description:
             'A technical deep-dive into anonymization and pseudonymization — the formal definitions, the re-identification risks, and the mathematical models (k-anonymity, l-diversity, t-closeness) that quantify anonymity.',
           content:
-            'Anonymization and pseudonymization are often confused but have very different legal and technical meanings. Under DPDPA Section 2(j), "anonymisation" means "such irreversible process of transforming or converting personal data to a form in which a Data Principal cannot be identified through any means reasonably likely to be used". Pseudonymization is reversible — the original can be recovered with additional information. This lesson covers the formal definitions, the re-identification risks of naive anonymisation, and the mathematical models that quantify anonymity.',
+            'Anonymization and pseudonymization are often confused but have very different legal and technical meanings. The DPDP Act does not define anonymisation; it applies to ‘personal data’, meaning data about an individual who is identifiable by or in relation to such data (section 2(t)). Data that has been irreversibly transformed so that no individual is identifiable is therefore outside the Act. Pseudonymization is reversible — the original can be recovered with additional information. This lesson covers the formal definitions, the re-identification risks of naive anonymisation, and the mathematical models that quantify anonymity.',
           learningObjectives: [
             'Distinguish anonymisation from pseudonymization under DPDPA',
             'Identify the re-identification risks of naive anonymisation',
@@ -729,7 +729,7 @@ export const module12: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'DPDPA Section 2(j) defines "anonymisation" as "the irreversible process of transforming or converting personal data to a form in which a Data Principal cannot be identified through any means reasonably likely to be used by a reasonably likely person". The key word is "irreversible" — once anonymised, the data cannot be re-identified, even by the anonymiser. This is what takes the data outside DPDPA\'s scope.',
+                    'The DPDP Act does not contain a definition of anonymisation (section 2(j) defines ‘Data Principal’). What matters is the definition of personal data in section 2(t): data about an individual who is identifiable by or in relation to such data. The practical test is therefore whether anyone could reasonably identify an individual from the data — once data is truly anonymised, it cannot be re-identified, even by the anonymiser. This is what takes the data outside DPDPA\'s scope.',
                 },
                 {
                   type: 'heading',
@@ -743,7 +743,7 @@ export const module12: Module = {
                 {
                   type: 'callout',
                   content:
-                    'DPDPA Section 2(j) defines "anonymisation" — but DPDPA does not define "pseudonymisation" explicitly. The general legal consensus, following GDPR Article 4(5), is that pseudonymisation is reversible and therefore remains within DPDPA\'s scope.',
+                    'The DPDP Act defines neither anonymisation nor pseudonymisation. The general legal consensus, following GDPR Article 4(5), is that pseudonymisation is reversible and therefore remains within DPDPA\'s scope.',
                   calloutType: 'note',
                 },
               ],
@@ -859,7 +859,7 @@ export const module12: Module = {
             },
           ],
           glossary: [
-            { term: 'Anonymisation', definition: 'An irreversible process of transforming personal data so that the Data Principal cannot be identified — takes data outside DPDPA scope (Section 2(j)).' },
+            { term: 'Anonymisation', definition: 'An irreversible process of transforming personal data so that the Data Principal cannot be identified — takes data outside DPDPA scope because it is no longer personal data under section 2(t).' },
             { term: 'Pseudonymisation', definition: 'A reversible process of replacing direct identifiers with pseudonyms — data remains personal data under DPDPA.' },
             { term: 'k-anonymity', definition: 'A formal anonymity model requiring each record to be indistinguishable from at least k-1 others on quasi-identifiers.' },
             { term: 'l-diversity', definition: 'An extension of k-anonymity requiring at least l distinct values of the sensitive attribute within each k-anonymous group.' },
@@ -870,7 +870,7 @@ export const module12: Module = {
             { title: 'Sweeney, L. — Simple Demographics Often Identify People Uniquely', source: 'Carnegie Mellon University', year: '2000' },
             { title: 'Machanavajjhala et al. — l-diversity: Privacy Beyond k-anonymity', source: 'ICDE 2006', year: '2006' },
             { title: 'Li et al. — t-closeness: Privacy Beyond k-anonymity and l-diversity', source: 'ICDE 2007', year: '2007' },
-            { title: 'DPDPA 2023 Section 2(j) — Anonymisation Definition', source: 'Government of India', year: '2023' },
+            { title: 'DPDPA 2023 Section 2(t) — definition of personal data', source: 'Government of India', year: '2023' },
           ],
         },
 
@@ -1057,9 +1057,9 @@ export const module12: Module = {
           duration: '20 min',
           type: 'reading',
           description:
-            'Ann Cavoukian\'s 7 foundational principles of Privacy by Design — the framework adopted by GDPR Article 25 and reflected in DPDPA Section 8(2).',
+            'Ann Cavoukian\'s 7 foundational principles of Privacy by Design — the framework adopted by GDPR Article 25 and reflected in DPDPA section 8(4)–(5).',
           content:
-            'Privacy by Design (PbD) is a framework developed by Ann Cavoukian, then-Information and Privacy Commissioner of Ontario, in the 1990s. It was adopted by the International Conference of Data Protection and Privacy Commissioners in 2010 and is reflected in GDPR Article 25 ("Data protection by design and by default"). DPDPA Section 8(2) embodies PbD principles through the general obligations of data fiduciaries. This lesson covers the 7 foundational principles and their practical implementation in code.',
+            'Privacy by Design (PbD) is a framework developed by Ann Cavoukian, then-Information and Privacy Commissioner of Ontario, in the 1990s. It was adopted by the International Conference of Data Protection and Privacy Commissioners in 2010 and is reflected in GDPR Article 25 ("Data protection by design and by default"). DPDPA section 8 — in particular the technical and organisational measures in section 8(4) and the security safeguards in section 8(5) — reflects PbD principles. This lesson covers the 7 foundational principles and their practical implementation in code.',
           learningObjectives: [
             'Recite the 7 foundational principles of Privacy by Design',
             'Map PbD principles to DPDPA Section 8 obligations',
@@ -1069,7 +1069,7 @@ export const module12: Module = {
           keyTakeaways: [
             'Privacy by Design is proactive not reactive — privacy is built in from the start, not bolted on.',
             'The 7 principles cover: proactive, privacy as default, embedded, full functionality, end-to-end security, visibility, respect for user privacy.',
-            'DPDPA Section 8(2) embodies PbD through the duty to comply with all DPDPA obligations in a manner that secures personal data.',
+            'DPDPA section 8 embodies PbD: section 8(4) requires appropriate technical and organisational measures to ensure effective observance of the Act, and section 8(5) requires reasonable security safeguards.',
             'GDPR Article 25 explicitly requires "data protection by design and by default" — a stronger formulation than DPDPA but functionally equivalent.',
             'PbD audit should be part of every new project\'s design phase, not an afterthought.',
           ],
@@ -1117,13 +1117,13 @@ export const module12: Module = {
                   type: 'table',
                   headers: ['PbD Principle', 'DPDPA Section', 'Implementation'],
                   rows: [
-                    ['Proactive not Reactive', 'Section 8(1) — compliance is ongoing', 'Threat modelling, security review at design phase'],
-                    ['Privacy as Default', 'Section 7 — consent required for processing', 'Default to no collection; opt-in not opt-out'],
+                    ['Proactive not Reactive', 'Section 8(4) — technical and organisational measures', 'Threat modelling, security review at design phase'],
+                    ['Privacy as Default', 'Section 6 — consent limited to necessary data for a specified purpose', 'Default to no collection; opt-in not opt-out'],
                     ['Embedded into Design', 'Section 8(5) — reasonable security safeguards', 'Architecture reviews; privacy threat modelling'],
-                    ['Full Functionality', 'Section 7 — purpose limitation', 'Achieve business purpose with minimal data'],
+                    ['Full Functionality', 'Sections 5–6 — specified purpose', 'Achieve business purpose with minimal data'],
                     ['End-to-End Security', 'Section 8(7) — data retention and deletion', 'Lifecycle management; secure deletion'],
-                    ['Visibility and Transparency', 'Section 8(4) — privacy policy', 'Public privacy policy; audit logs'],
-                    ['Respect for User Privacy', 'Section 11 — rights of Data Principals', 'DSAR APIs; consent withdrawal; grievance redressal'],
+                    ['Visibility and Transparency', 'Section 5 and Rule 3 — notice', 'Public privacy policy; audit logs'],
+                    ['Respect for User Privacy', 'Sections 11–14 and 6(4) — rights and withdrawal', 'DSAR APIs; consent withdrawal; grievance redressal'],
                   ],
                 },
               ],
@@ -1218,9 +1218,9 @@ export const module12: Module = {
           duration: '22 min',
           type: 'exercise',
           description:
-            'Hands-on exercise in designing a consent API that satisfies DPDPA Section 7 — including consent capture, storage, withdrawal, versioning, and audit trails.',
+            'Hands-on exercise in designing a consent API that satisfies DPDPA section 6 — including consent capture, storage, withdrawal, versioning, and audit trails.',
           content:
-            'Consent under DPDPA Section 7 is more than a checkbox — it is a structured data object with version, timestamp, purpose, and audit trail. This lesson walks through the design of a Consent API that captures, stores, and enforces consent, supports withdrawal at any time, and maintains an audit trail for DPDPA compliance.',
+            'Consent under DPDPA section 6 is more than a checkbox — it is a structured data object with version, timestamp, purpose, and audit trail. This lesson walks through the design of a Consent API that captures, stores, and enforces consent, supports withdrawal at any time, and maintains an audit trail for DPDPA compliance.',
           learningObjectives: [
             'Design a consent data model with versioning and audit trail',
             'Build a consent API for capture, retrieval, withdrawal',
@@ -1282,7 +1282,7 @@ export const module12: Module = {
                 {
                   type: 'example',
                   content:
-                    'A user registers on an Indian e-commerce site. The form has separate opt-in checkboxes for: (1) Order processing — required, no checkbox (implied under Section 7(2)(c) contractual necessity); (2) Marketing emails — optional, unchecked by default; (3) Personalised recommendations — optional, unchecked by default; (4) Sharing with partners — optional, unchecked by default. Each checkbox submission triggers a POST /consents call with the relevant purpose. The user can later view and withdraw consents from their account settings.',
+                    'A user registers on an Indian e-commerce site. The form has separate opt-in checkboxes for: (1) Order processing — required to deliver the order; the user voluntarily provides the data for that specified purpose (section 7(a)), with no checkbox; (2) Marketing emails — optional, unchecked by default; (3) Personalised recommendations — optional, unchecked by default; (4) Sharing with partners — optional, unchecked by default. Each checkbox submission triggers a POST /consents call with the relevant purpose. The user can later view and withdraw consents from their account settings.',
                 },
               ],
             },
@@ -1346,12 +1346,12 @@ export const module12: Module = {
           ],
           glossary: [
             { term: 'Consent Record', definition: 'A structured database record capturing a Data Principal\'s consent for a specific purpose, including scope, timestamp, version, and audit trail.' },
-            { term: 'Consent Withdrawal', definition: 'The right of a Data Principal to revoke consent at any time under DPDPA Section 7(4) — must be as easy as granting consent.' },
+            { term: 'Consent Withdrawal', definition: 'The right of a Data Principal to revoke consent at any time under DPDPA section 6(4) — must be as easy as granting consent.' },
             { term: 'Policy Versioning', definition: 'A version identifier (e.g., v2.3) tracked on each consent record, enabling re-consent flows when the privacy policy changes.' },
             { term: 'Consent Enforcement', definition: 'The practice of checking consent status in business logic before processing personal data — not just storing consent, but acting on it.' },
           ],
           references: [
-            { title: 'DPDPA 2023 Section 7 — Consent', source: 'Government of India', year: '2023' },
+            { title: 'DPDPA 2023 Section 6 — Consent', source: 'Government of India', year: '2023' },
             { title: 'IAPP Consent Management Vendor Comparison', source: 'International Association of Privacy Professionals', year: '2024' },
             { title: 'OneTrust Consent Vault Documentation', source: 'OneTrust', year: '2024' },
           ],
@@ -1364,17 +1364,17 @@ export const module12: Module = {
           duration: '22 min',
           type: 'exercise',
           description:
-            'Hands-on exercise in building the DSAR APIs that satisfy DPDPA Section 11 — including the right to access, correct, complete, update, erase, nominate, and grievance redressal.',
+            'Hands-on exercise in building the DSAR APIs that satisfy DPDPA sections 11 to 14 — information about processing, correction, completion, updating, erasure, grievance redressal and nomination.',
           content:
-            'DPDPA Section 11 grants Data Principals the right to access, correct, complete, update, erase, and nominate their personal data, plus the right to grievance redressal. A production DSAR API must support all of these rights through structured endpoints, with identity verification, audit trails, and SLA tracking. This lesson covers the design and implementation of DSAR APIs.',
+            'DPDPA sections 11 to 14 give Data Principals the right to information about processing (section 11), correction, completion, updating and erasure (section 12), grievance redressal (section 13) and nomination (section 14). A production DSAR API must support all of these rights through structured endpoints, with identity verification, audit trails, and SLA tracking. This lesson covers the design and implementation of DSAR APIs.',
           learningObjectives: [
-            'Design a DSAR API covering all Section 11 rights',
+            'Design a rights-request API covering sections 11 to 14',
             'Implement identity verification for DSAR requests',
             'Build a data retrieval pipeline that aggregates personal data across systems',
             'Implement SLA tracking and escalation',
           ],
           keyTakeaways: [
-            'DPDPA Section 11 grants 6 rights: access, correct, complete, update, erase, nominate — plus grievance redressal.',
+            'DPDPA rights sit in sections 11 to 14: information (11), correction/completion/updating/erasure (12), grievance (13) and nomination (14).',
             'Identity verification is mandatory before fulfilling a DSAR — to prevent unauthorised access to personal data.',
             'Data retrieval often requires aggregating from multiple systems (database, SaaS, backups) — design for federated retrieval.',
             'SLA tracking is required — DPDPA does not specify a timeline, but grievance redressal must be responded to within "the period specified" (likely 30 days per the Rules).',
@@ -1383,23 +1383,23 @@ export const module12: Module = {
           sections: [
             {
               id: 'sec-1',
-              title: 'The Section 11 Rights',
+              title: 'The Rights in Sections 11 to 14',
               content: [
                 {
                   type: 'paragraph',
                   content:
-                    'DPDPA Section 11 grants the following rights to Data Principals: (1) Right to access information about personal data processed; (2) Right to correct and complete personal data; (3) Right to update personal data; (4) Right to erase personal data; (5) Right to nominate (in case of death or incapacity); (6) Right to grievance redressal. Each right requires a corresponding API endpoint and operational workflow.',
+                    'The DPDP Act gives Data Principals: (1) the right to information about personal data processed (section 11); (2) the right to correction and completion (section 12); (3) the right to updating (section 12); (4) the right to erasure (section 12(3)); (5) the right to nominate (section 14); and (6) the right to grievance redressal (section 13). Each right requires a corresponding API endpoint and operational workflow.',
                 },
                 {
                   type: 'table',
                   headers: ['Right', 'DPDPA Section', 'API Endpoint', 'Method'],
                   rows: [
-                    ['Access', 'Section 11(2)', '/dsar/access', 'POST'],
-                    ['Correct / Complete', 'Section 11(3)', '/dsar/correct', 'POST'],
-                    ['Update', 'Section 11(3)', '/dsar/update', 'POST'],
-                    ['Erase', 'Section 11(4)', '/dsar/erase', 'POST'],
-                    ['Nominate', 'Section 11(5)', '/dsar/nominate', 'POST'],
-                    ['Grievance', 'Section 11(6)', '/dsar/grievance', 'POST'],
+                    ['Access', 'Section 11(1)', '/dsar/access', 'POST'],
+                    ['Correct / Complete', 'Section 12(2)', '/dsar/correct', 'POST'],
+                    ['Update', 'Section 12(2)', '/dsar/update', 'POST'],
+                    ['Erase', 'Section 12(3)', '/dsar/erase', 'POST'],
+                    ['Nominate', 'Section 14', '/dsar/nominate', 'POST'],
+                    ['Grievance', 'Section 13', '/dsar/grievance', 'POST'],
                   ],
                 },
                 {
@@ -1476,7 +1476,7 @@ export const module12: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Each DSAR has an SLA — typically 30 days from receipt. The DSAR system must track elapsed time, alert on approaching deadlines (e.g., at 50%, 75%, 90% of SLA), and escalate to the DPO if the SLA is at risk. Missed SLAs are reported to the Data Protection Board and may attract penalties under Section 33 (up to ₹50 crore for failure to respond to Data Principal requests).',
+                    'Each DSAR has an SLA — typically 30 days from receipt. The DSAR system must track elapsed time, alert on approaching deadlines (e.g., at 50%, 75%, 90% of SLA), and escalate to the DPO if the SLA is at risk. There is no statutory 30-day deadline for access or correction under the DPDP Act; Rule 14 sets an outer limit of 90 days for grievances. Persistent failure to honour rights can be a breach of the Act penalisable under the Schedule (entry 7, up to ₹50 crore).',
                 },
                 {
                   type: 'heading',
@@ -1504,13 +1504,13 @@ export const module12: Module = {
             },
           ],
           glossary: [
-            { term: 'DSAR', definition: 'Data Subject Access Request — a request by a Data Principal to exercise rights under DPDPA Section 11.' },
-            { term: 'Right to Erasure', definition: 'The right under DPDPA Section 11(4) to request erasure of personal data — also called "right to be forgotten".' },
-            { term: 'Right to Nominate', definition: 'The right under DPDPA Section 11(5) to nominate another person to exercise rights in case of death or incapacity — unique to DPDPA.' },
+            { term: 'DSAR', definition: 'Data Subject Access Request — a request by a Data Principal to exercise rights under DPDPA sections 11 to 14.' },
+            { term: 'Right to Erasure', definition: 'The right under DPDPA section 12(3) to request erasure of personal data — also called "right to be forgotten".' },
+            { term: 'Right to Nominate', definition: 'The right under DPDPA section 14 to nominate another person to exercise rights in case of death or incapacity — unique to DPDPA.' },
             { term: 'Federated Retrieval', definition: 'A DSAR pattern that aggregates personal data from multiple systems through parallel sub-queries, normalises the results, and packages for delivery.' },
           ],
           references: [
-            { title: 'DPDPA 2023 Section 11 — Rights of Data Principals', source: 'Government of India', year: '2023' },
+            { title: 'DPDPA 2023 Sections 11 to 14 — Rights of Data Principals', source: 'Government of India', year: '2023' },
             { title: 'IAPP DSAR Operationalisation Guide', source: 'International Association of Privacy Professionals', year: '2024' },
             { title: 'OneTrust DSAR Automation', source: 'OneTrust', year: '2024' },
           ],
@@ -2087,7 +2087,7 @@ export const module12: Module = {
         explanation: 'RBI mandated card-on-file tokenisation effective 1 October 2022 — merchants and payment aggregators cannot store actual card data, only issuer-generated tokens.',
       },
       {
-        question: 'Under DPDPA Section 2(j), what makes data fall outside the Act\'s scope?',
+        question: 'Under the DPDP Act, which technique can take data outside the Act\'s scope because it is no longer personal data under section 2(t)?',
         options: ['Encryption', 'Pseudonymisation', 'Anonymisation', 'Tokenisation'],
         correct: 2,
         explanation: 'Anonymisation — the irreversible transformation of personal data such that the Data Principal cannot be identified — takes data outside DPDPA scope.',
@@ -2117,10 +2117,10 @@ export const module12: Module = {
         explanation: 'Ann Cavoukian\'s Privacy by Design framework has 7 foundational principles — adopted by GDPR Article 25 and reflected in DPDPA Section 8.',
       },
       {
-        question: 'Under DPDPA Section 11, which right is unique to DPDPA (not in GDPR)?',
+        question: 'Which DPDPA right is not found in the GDPR?',
         options: ['Right to access', 'Right to erasure', 'Right to nominate', 'Right to grievance redressal'],
         correct: 2,
-        explanation: 'The Right to Nominate (Section 11(5)) — allowing a Data Principal to nominate another person to exercise rights in case of death or incapacity — is unique to DPDPA and not present in GDPR.',
+        explanation: 'The Right to Nominate (section 14) — allowing a Data Principal to nominate another person to exercise rights in case of death or incapacity — is unique to DPDPA and not present in GDPR.',
       },
       {
         question: 'Which algorithm is the foundational federated learning algorithm introduced by Google in 2016?',
