@@ -3,6 +3,56 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  cjeuSrb2025: {
+    title: "Judgment in Case C-413/23 P, EDPS v SRB (concept of personal data; pseudonymised data), 4 September 2025 — press release No 107/25",
+    publisher: "Court of Justice of the European Union (CURIA)",
+    url: "https://curia.europa.eu/jcms/jcms/p1_5127926/sv",
+  },
+  cjeuSchufa: {
+    title: "Judgments in Case C-634/21 SCHUFA Holding (Scoring) and Joined Cases C-26/22 and C-64/22, 7 December 2023 — press release No 186/23",
+    publisher: "Court of Justice of the European Union (CURIA)",
+    url: "https://curia.europa.eu/jcms/jcms/p1_4213242/en",
+  },
+  cjeuAustrianPost: {
+    title: "Judgment in Case C-300/21, Österreichische Post (non-material damage), 4 May 2023 — press release No 72/23",
+    publisher: "Court of Justice of the European Union (CURIA)",
+    url: "https://curia.europa.eu/jcms/jcms/p1_3952019/en",
+  },
+  cjeuMetaBka: {
+    title: "CJEU's landmark decision in Meta v Bundeskartellamt (Case C-252/21, 4 July 2023)",
+    publisher: "DLA Piper",
+    url: "https://www.dlapiper.com/insights/publications/2023/07/cjeus-landmark-decision-in-meta-vs-bundeskartellamt",
+  },
+  cjeuDnb: {
+    title: "Judgment in Case C-203/22, Dun & Bradstreet Austria (explanation of automated decisions), 27 February 2025 — press release No 22/25",
+    publisher: "Court of Justice of the European Union (CURIA)",
+    url: "https://curia.europa.eu/jcms/jcms/p1_4811088/en",
+  },
+  cjeuIlva: {
+    title: "ECJ: overall turnover of entire company group decisive for fine calculation (Case C-383/23, ILVA, 13 February 2025)",
+    publisher: "eucrim",
+    url: "https://eucrim.eu/news/ecj-overall-turnover-of-entire-company-group-decisive-for-fine-calculation-if-gdpr-was-infringed/",
+  },
+  gcBindl: {
+    title: "Judgment of the General Court in Case T-354/22, Bindl v Commission, 8 January 2025 — press release No 1/25",
+    publisher: "Court of Justice of the European Union (CURIA)",
+    url: "https://curia.europa.eu/jcms/jcms/p1_4736912/en",
+  },
+  gcLatombe: {
+    title: "Framework intact, for now: EU-US data flows dodge another bullet (General Court, Case T-553/23, Latombe v Commission, 3 September 2025)",
+    publisher: "King & Spalding",
+    url: "https://www.kslaw.com/news-and-insights/framework-intact-for-now-eu-us-data-flows-dodge-another-bullet",
+  },
+  dpcLinkedIn: {
+    title: "Irish Data Protection Commission fines LinkedIn Ireland €310 million (24 October 2024)",
+    publisher: "Data Protection Commission (Ireland)",
+    url: "https://www.dataprotection.ie/en/news-media/press-releases/irish-data-protection-commission-fines-linkedin-ireland-eu310-million",
+  },
+  dpcMeta251: {
+    title: "Irish Data Protection Commission fines Meta €251 million (17 December 2024)",
+    publisher: "Data Protection Commission (Ireland)",
+    url: "https://dataprotection.ie/en/news-media/press-releases/irish-data-protection-commission-fines-meta-eu251-million",
+  },
   itActIndiaCode: {
     title: "The Information Technology Act, 2000 (including sections 69, 69B and 70B)",
     publisher: "India Code, Legislative Department, Government of India",

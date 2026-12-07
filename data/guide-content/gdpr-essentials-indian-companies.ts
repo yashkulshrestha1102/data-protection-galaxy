@@ -2,10 +2,18 @@
 import type { GuideContent } from "./types";
 import { SRC } from "./sources";
 import { cite, callout, table, checklist, readTimeOf } from "./html";
+import { GDPRE_PART_2 } from "./gdpr-essentials-indian-companies-part2";
+import { GDPRE_PART_3 } from "./gdpr-essentials-indian-companies-part3";
+import { GDPRE_PART_4 } from "./gdpr-essentials-indian-companies-part4";
+import { GDPRE_PART_5 } from "./gdpr-essentials-indian-companies-part5";
+import { GDPRE_PART_6 } from "./gdpr-essentials-indian-companies-part6";
+import { GDPRE_PART_7 } from "./gdpr-essentials-indian-companies-part7";
 
 // Source numbers used in the text below (order of `sources`):
 // 1 GDPR text · 2 EDPB territorial scope · 3 EU adequacy list · 4 SCC decision
-// 5 DPDP Act · 6 WP243 DPO guidelines · 7 WP248 DPIA guidelines
+// 5 DPDP Act · 6 WP243 DPO guidelines · 7 WP248 DPIA guidelines · 8 C-413/23 P SRB · 9 C-634/21 SCHUFA · 10 C-300/21 Österreichische Post
+// 11 C-252/21 Meta v BKartA · 12 C-203/22 D&B · 13 C-383/23 ILVA · 14 T-354/22 Bindl · 15 T-553/23 Latombe · 16 Meta €1.2bn · 17 Uber €290m
+// 18 TikTok €530m · 19 LinkedIn €310m · 20 Meta €251m · 21 C-673/17 Planet49 · 22 EU Digital Omnibus
 
 const content = `
 <p class="lg-lead">The EU General Data Protection Regulation (GDPR) reaches well beyond Europe. An Indian SaaS start-up with customers in Berlin, an e-commerce site that ships to Paris, or an IT services company that processes payroll for a Dutch client can all be affected — directly by the Regulation or indirectly through their contracts. This guide explains when the GDPR applies to an Indian business, what it requires, and how to build a programme that also fits India's Digital Personal Data Protection Act, 2023 (DPDPA).</p>
@@ -153,6 +161,13 @@ ${table(
 <h2 id="dpdpa-alignment">Aligning GDPR with the DPDPA</h2>
 <p>Most Indian businesses that deal with Europe also process Indian customers' or employees' data, so they need one programme that satisfies both laws. The good news is that the core building blocks overlap: data mapping, notices, consent records, rights handling, vendor contracts, security and breach response. The key differences to plan for are summarised in our <a href="/resources/guides/gdpr-vs-dpdpa">GDPR vs DPDPA guide</a> and the detailed <a href="/compare/dpdpa-vs-gdpr">DPDPA vs GDPR comparison</a>.</p>
 
+${GDPRE_PART_2}
+${GDPRE_PART_3}
+${GDPRE_PART_4}
+${GDPRE_PART_5}
+${GDPRE_PART_6}
+${GDPRE_PART_7}
+
 <h2 id="checklist">GDPR readiness checklist for Indian companies</h2>
 ${checklist([
   "Decide whether you are in scope under Article 3(1), 3(2)(a) or 3(2)(b), or only contractually as a processor — and record the reasoning.",
@@ -171,12 +186,12 @@ ${checklist([
 
 export const gdprEssentials: GuideContent = {
   metaDescription:
-    "When the GDPR applies to Indian companies: scope, lawful bases, rights, processor duties, 72-hour breach rule, transfers to India and fines.",
+    "GDPR for Indian companies: scope and duties, plus a casebook of CJEU rulings and EU fines (SRB, SCHUFA, Meta, LinkedIn, TikTok) turned into controls.",
   excerpt:
-    "When the EU GDPR applies to Indian companies, what it requires — principles, lawful bases, rights, processor contracts, breach rules, transfers to India and fines — and how to align it with the DPDPA.",
+    "When the EU GDPR applies to Indian companies and what it requires, followed by a casebook of the CJEU judgments and EU regulator decisions that matter most to Indian businesses — personal data and pseudonymisation, joint control, consent and lawful bases, automated decisions, access rights, damages, fines, transfers and breach handling — and a matrix that turns each case into a control.",
   content,
   readTime: readTimeOf(content),
-  lastUpdated: "27 Nov 2026",
+  lastUpdated: "7 Dec 2026",
   tableOfContents: [
     { id: "why-care", title: "Why Indian companies must care" },
     { id: "when-applies", title: "When the GDPR applies" },
@@ -190,6 +205,22 @@ export const gdprEssentials: GuideContent = {
     { id: "cross-border", title: "Transfers to India" },
     { id: "penalties", title: "Penalties & enforcement" },
     { id: "dpdpa-alignment", title: "Aligning with the DPDPA" },
+    { id: "casebook", title: "The GDPR casebook" },
+    { id: "cases-personal-data", title: "What counts as personal data" },
+    { id: "cases-roles", title: "Controllers and joint controllers" },
+    { id: "cases-bases", title: "Lawful bases and consent" },
+    { id: "cases-adm", title: "Automated decisions" },
+    { id: "cases-rights", title: "Access rights" },
+    { id: "cases-damages", title: "Compensation claims" },
+    { id: "cases-fines", title: "How fines are decided" },
+    { id: "cases-transfers", title: "Transfer cases" },
+    { id: "transfer-fines", title: "Large transfer fines" },
+    { id: "regulator-decisions", title: "LinkedIn and Meta decisions" },
+    { id: "by-design", title: "Privacy by design in practice" },
+    { id: "dpdpa-parallels", title: "Parallels in the DPDP Act" },
+    { id: "case-control-matrix", title: "Case-to-control matrix" },
+    { id: "by-business-model", title: "Priorities by business model" },
+    { id: "watch-list", title: "Watch list for 2027" },
     { id: "checklist", title: "Readiness checklist" },
   ],
   keyTakeaways: [
@@ -200,8 +231,14 @@ export const gdprEssentials: GuideContent = {
     "Breaches go to the supervisory authority within 72 hours where feasible, and to individuals when the risk is high.",
     "India has no EU adequacy decision, so transfers usually rely on SCCs plus a transfer impact assessment.",
     "Fines reach €20 million or 4% of worldwide annual turnover, whichever is higher.",
+    "EDPS v SRB (2025): pseudonymised data may not be personal data for a recipient that cannot reasonably re-identify people, but the controller must still name recipients.",
+    "Meta v Bundeskartellamt (2023) reads contract necessity and legitimate interests strictly for personalised advertising.",
+    "SCHUFA (2023) and Dun & Bradstreet (2025): credit scores can be automated decisions, and people are entitled to an explanation they can understand and challenge.",
+    "No seriousness threshold applies to non-material damage (Österreichische Post), and after a hack the controller must prove its security was appropriate.",
+    "ILVA (2025): the fine ceiling for a group company is based on the whole group's worldwide turnover.",
+    "Transfer fines against Meta, Uber and TikTok show that intra-group and remote-access transfers need valid tools and documented assessments.",
   ],
-  sources: [SRC.gdpr, SRC.edpbScope, SRC.euAdequacy, SRC.euScc, SRC.dpdpAct, SRC.edpbDpo, SRC.edpbDpia],
+  sources: [SRC.gdpr, SRC.edpbScope, SRC.euAdequacy, SRC.euScc, SRC.dpdpAct, SRC.edpbDpo, SRC.edpbDpia, SRC.cjeuSrb2025, SRC.cjeuSchufa, SRC.cjeuAustrianPost, SRC.cjeuMetaBka, SRC.cjeuDnb, SRC.cjeuIlva, SRC.gcBindl, SRC.gcLatombe, SRC.metaTransfers2023, SRC.uberTransfers2024, SRC.dpcTikTok, SRC.dpcLinkedIn, SRC.dpcMeta251, SRC.planet49, SRC.euDigitalOmnibus],
   faqs: [
     {
       q: "Does the GDPR apply to an Indian company with no office in Europe?",
@@ -222,6 +259,38 @@ export const gdprEssentials: GuideContent = {
     {
       q: "What are the maximum GDPR fines?",
       a: "Up to €20 million or 4% of worldwide annual turnover, whichever is higher, for breaches of the principles, lawful bases, rights and transfer rules. Other infringements carry up to €10 million or 2%.",
+    },
+    {
+      q: "Is pseudonymised data still personal data under the GDPR?",
+      a: "For the controller that holds the key, yes. In EDPS v SRB (C-413/23 P, 4 September 2025) the Court of Justice clarified that for a recipient the answer depends on whether it can reasonably re-identify people. The controller must still inform people about recipients at the time of collection.",
+    },
+    {
+      q: "Can a company use legitimate interests for personalised advertising?",
+      a: "Very rarely for intrusive profiling. In Meta v Bundeskartellamt (C-252/21, 2023) the Court held that personalised advertising financing a social network could not justify the processing at issue as a legitimate interest without consent, and read contract necessity strictly. The Irish DPC's €310 million LinkedIn decision in 2024 applied similar reasoning.",
+    },
+    {
+      q: "Is a credit score an automated decision under Article 22?",
+      a: "It can be. In SCHUFA (C-634/21, 7 December 2023) the Court held that automatically generating a credit score is a decision under Article 22(1) where a third party draws strongly on it to decide on a contract. In Dun & Bradstreet Austria (C-203/22, 2025) it added that the person is entitled to an explanation they can understand and challenge.",
+    },
+    {
+      q: "Can someone claim GDPR compensation for a minor data protection breach?",
+      a: "A mere infringement is not enough; the person must show damage caused by it. But in Österreichische Post (C-300/21, 2023) the Court held there is no threshold of seriousness for non-material damage, and in C-340/21 it accepted that fear of misuse after a breach can be non-material damage.",
+    },
+    {
+      q: "How are GDPR fines calculated for companies in a group?",
+      a: "In ILVA (C-383/23, 13 February 2025) the Court held that the maximum fine is based on the worldwide annual turnover of the whole undertaking, meaning the economic group, and that group turnover can also be considered when setting the amount. A subsidiary of a large Indian group can therefore face a ceiling based on group turnover.",
+    },
+    {
+      q: "Is remote access from India to EU data a transfer?",
+      a: "Yes. Making EU personal data accessible to staff in a third country is a transfer that needs a valid transfer tool and assessment. The Irish DPC's €530 million TikTok decision in 2025 concerned remote access to EEA users' data from China.",
+    },
+    {
+      q: "Can EU data still go to US cloud providers used by Indian vendors?",
+      a: "Yes, for US providers certified under the EU-US Data Privacy Framework, whose adequacy decision of 10 July 2023 was upheld by the General Court in Latombe (T-553/23) on 3 September 2025. The leg from the EU to India still needs SCCs or another tool.",
+    },
+    {
+      q: "What did the Meta €251 million breach decision find?",
+      a: "The Irish DPC found, among other things, that Meta's breach notification lacked required information under Article 33(3), that the facts of the breach were not documented as Article 33(5) requires, and infringements of data protection by design and by default under Article 25. The breach, reported in 2018, affected about 29 million accounts worldwide.",
     },
   ],
   relatedLinks: [
