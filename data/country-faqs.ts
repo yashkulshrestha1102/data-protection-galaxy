@@ -16,111 +16,119 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   // =========================================================
 
   // --- Top Countries ---
-  india: [
-    {
-      q: "What is the penalty for a data breach under India's DPDP Act 2023?",
-      a: "Under the DPDP Act 2023, failure to take reasonable security safeguards to prevent a personal data breach can attract a penalty of up to ₹250 crore. Failure to notify a breach can attract an additional penalty of up to ₹200 crore."
-    },
-    {
-      q: "Does India's DPDP Act require data localisation?",
-      a: "No, the DPDP Act does not mandate general data localisation. However, the government can restrict data transfers to specific countries. Additionally, sectoral laws like RBI's payment data rules and IRDAI regulations require localisation for specific data types."
-    },
-    {
-      q: "Is a Data Protection Officer (DPO) mandatory in India?",
-      a: "A DPO is mandatory only for Significant Data Fiduciaries (SDFs) notified by the Central Government under Section 10 of the DPDP Act. Regular Data Fiduciaries are not required to appoint a DPO."
-    },
-    {
-      q: "Who is the regulatory authority in India for data protection?",
-      a: "The Data Protection Board of India (DPBI) is the regulatory authority established under the DPDP Act 2023. It is responsible for enforcing the Act, investigating data breaches, and imposing penalties."
-    }
+  'india': [
+  {
+    q: "What is the penalty for a data breach under India's DPDP Act 2023?",
+    a: "The Schedule to the DPDP Act sets maximum penalties: up to ₹250 crore for failing to take reasonable security safeguards to prevent a personal data breach, and up to ₹200 crore for failing to intimate a breach to the Data Protection Board and affected individuals. The Board decides the amount after an inquiry, considering the factors in section 33(2). These obligations apply from 13 May 2027."
+  },
+  {
+    q: "Does India's DPDP Act require data localisation?",
+    a: "No. The DPDP Act allows transfers outside India except to countries the Central Government restricts by notification (section 16); none had been notified as of December 2026. Stricter sector rules still apply, such as RBI's requirement that payment system data be stored only in India."
+  },
+  {
+    q: "Is a Data Protection Officer (DPO) mandatory in India?",
+    a: "A DPO based in India is mandatory only for Significant Data Fiduciaries notified by the Central Government under section 10. Other Data Fiduciaries must publish the business contact information of a person who can answer questions about processing (section 8(9))."
+  },
+  {
+    q: "Who is the regulatory authority in India for data protection?",
+    a: "The Data Protection Board of India, established with effect from 13 November 2025, inquires into breaches and imposes penalties; appeals go to the Telecom Disputes Settlement and Appellate Tribunal. Its Chairperson and Members had not been appointed as of late 2026."
+  }
   ],
-  eu: [
-    {
-      q: "What is the maximum penalty for a data breach under GDPR?",
-      a: "Under the GDPR, organizations can be fined up to €20 million or 4% of their global annual turnover (whichever is higher) for the most serious violations, including failure to protect personal data or unlawful processing."
-    },
-    {
-      q: "Is data localisation required under GDPR?",
-      a: "No. GDPR does not require data localisation. In fact, it promotes the free flow of data within the EU. However, transfers outside the EU require an adequacy decision or standard contractual clauses (SCCs)."
-    },
-    {
-      q: "Is a DPO mandatory under GDPR?",
-      a: "A Data Protection Officer (DPO) is mandatory for public authorities and organizations whose core activities involve regular and systematic monitoring of data subjects on a large scale, or large-scale processing of sensitive data."
-    },
-    {
-      q: "Who enforces GDPR?",
-      a: "The GDPR is enforced by the European Data Protection Board (EDPB) and national supervisory authorities (like the CNIL in France) in each EU member state."
-    }
+  'eu': [
+  {
+    q: "What is the maximum fine under the GDPR?",
+    a: "Up to €20 million or 4% of total worldwide annual turnover, whichever is higher, for the most serious infringements, and up to €10 million or 2% for others (Article 83). National supervisory authorities impose fines."
+  },
+  {
+    q: "When must a personal data breach be notified under the GDPR?",
+    a: "Controllers must notify the competent supervisory authority without undue delay and, where feasible, within 72 hours, unless the breach is unlikely to result in a risk to individuals (Article 33). Affected individuals must be told without undue delay if the risk is high (Article 34)."
+  },
+  {
+    q: "Is a DPO mandatory under the GDPR?",
+    a: "A DPO is mandatory for public authorities and for organisations whose core activities involve large-scale regular and systematic monitoring of individuals, or large-scale processing of special categories or criminal-offence data (Article 37). Member State law can require more."
+  },
+  {
+    q: "Who enforces the GDPR, and is it being changed?",
+    a: "National supervisory authorities enforce the GDPR, coordinated through the European Data Protection Board and the one-stop-shop mechanism. In November 2025 the Commission proposed targeted GDPR amendments as part of the Digital Omnibus; these were still being negotiated by Parliament and Council in 2026 and are not yet law."
+  }
   ],
-  usa: [
-    {
-      q: "What is the penalty for a data breach under US privacy laws like CCPA?",
-      a: "Under the CCPA/CPRA in California, businesses can be fined up to $2,500 per violation, or $7,500 per intentional violation or violation involving minors. This can be significantly higher in a data breach affecting many consumers."
-    },
-    {
-      q: "Does the US require data localisation?",
-      a: "There is no general data localisation mandate in the US. However, specific sectors like healthcare (HIPAA) and finance (GLBA) have strict data security and residency requirements."
-    },
-    {
-      q: "Who regulates data protection in the US?",
-      a: "The US has a patchwork of state laws (like CCPA in California) enforced by State Attorneys General. At the federal level, the FTC and specific agencies (like HHS for HIPAA) enforce sectoral privacy rules."
-    }
+  'usa': [
+  {
+    q: "Does the US have a federal data protection law?",
+    a: "No. There is no comprehensive federal privacy law. Federal rules are sectoral — for example HIPAA (health), GLBA (financial institutions), COPPA (children under 13) and FCRA (consumer reports) — and the Federal Trade Commission acts against unfair or deceptive practices under the FTC Act."
+  },
+  {
+    q: "How many US states have comprehensive privacy laws?",
+    a: "As of late 2026, 24 states had enacted comprehensive consumer privacy laws, including four enacted in 2026 (Alabama, Louisiana, Oklahoma and Vermont); about 20 were in effect, with the newest taking effect in 2027 and 2028. They share a broadly similar model of consumer rights and opt-outs, with differing thresholds."
+  },
+  {
+    q: "What are the penalties under California's CCPA?",
+    a: "The California Privacy Protection Agency and the Attorney General can impose administrative fines or civil penalties per violation; the amounts — originally US$2,500, or US$7,500 for intentional violations or those involving minors — are adjusted for inflation every two years. Consumers also have a private right of action for certain data breaches."
+  },
+  {
+    q: "Must US companies notify data breaches?",
+    a: "Yes. All 50 states have data breach notification laws, which differ in definitions, deadlines and regulator notice requirements. Sector rules, such as the HIPAA Breach Notification Rule and SEC cybersecurity disclosure rules for listed companies, may also apply."
+  }
   ],
-  uk: [
-    {
-      q: "What is the maximum penalty for a data breach under UK GDPR?",
-      a: "Under the UK GDPR and Data Protection Act 2018, the maximum fine is £17.5 million or 4% of global annual turnover, whichever is higher."
-    },
-    {
-      q: "Does the UK require data localisation?",
-      a: "No, the UK does not require data localisation. The UK follows a similar approach to the EU, allowing international transfers to countries deemed adequate by the UK government."
-    },
-    {
-      q: "Who regulates data protection in the UK?",
-      a: "The Information Commissioner's Office (ICO) is the independent regulatory authority responsible for enforcing data protection laws in the UK."
-    }
+  'uk': [
+  {
+    q: "What is the maximum penalty under UK data protection law?",
+    a: "The maximum fine under the UK GDPR and Data Protection Act 2018 is £17.5 million or 4% of total worldwide annual turnover, whichever is higher. The Data (Use and Access) Act 2025 raised fines under the Privacy and Electronic Communications Regulations to the same level."
+  },
+  {
+    q: "What changed with the Data (Use and Access) Act 2025?",
+    a: "The Act received Royal Assent on 19 June 2025, and most of its data protection changes commenced on 5 February 2026. They include recognised legitimate interests, revised rules on automated decision-making, a new 'data protection test' for international transfers and higher PECR fines."
+  },
+  {
+    q: "How do international transfers work from the UK?",
+    a: "Transfers are allowed to countries covered by UK adequacy regulations ('data bridges') or with appropriate safeguards such as the International Data Transfer Agreement or the UK Addendum to the EU SCCs. Under the DUAA test, protection abroad must not be 'materially lower' than in the UK."
+  },
+  {
+    q: "Who regulates data protection in the UK?",
+    a: "The Information Commissioner's Office (ICO). The DUAA provides for the ICO to be restructured as a corporate body, the Information Commission."
+  }
   ],
-  algeria: [
-    {
-      q: "Does Algeria require a Data Protection Officer (DPO)?",
-      a: "Algeria's Law 18-07 does not mandate a DPO for every company. However, the ANPDP (regulator) requires organizations processing sensitive data (like health or financial records) to designate a 'Data Protection Correspondent'. Indian companies entering Algeria should appoint one for high-risk processing."
-    },
-    {
-      q: "What are the breach notification requirements in Algeria?",
-      a: "Algeria's law has limited breach notification requirements. Unlike GDPR's strict 72-hour deadline, there is no explicit mandate to notify the ANPDP or affected individuals immediately. However, organizations should still maintain robust internal incident response plans."
-    },
-    {
-      q: "How does Algeria handle cross-border data transfers?",
-      a: "Cross-border transfers are permitted only if the receiving country provides an 'adequate level of protection' as determined by the ANPDP. Transfers without adequate protection require explicit authorization from the ANPDP."
-    }
+  'algeria': [
+  {
+    q: "What is Algeria's data protection law?",
+    a: "Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data, substantially amended by Law No. 25-11 of 24 July 2025, which added concepts such as profiling, pseudonymisation and personal data breach."
+  },
+  {
+    q: "Who is the regulator in Algeria?",
+    a: "The National Authority for the Protection of Personal Data (ANPDP), an independent administrative authority operational since August 2023, which receives declarations and authorisation requests and carries out inspections."
+  },
+  {
+    q: "What formalities apply in Algeria?",
+    a: "Most processing requires prior declaration to, or authorisation from, the ANPDP, and processing generally requires the data subject's express consent unless an exception applies. Transfers abroad are restricted and may require authorisation."
+  }
   ],
-  madagascar: [
-    {
-      q: "What are the breach notification requirements in Madagascar?",
-      a: "Madagascar's Law 2014-038 has very limited breach notification requirements. It may only require notifying the CMIL (regulator) without mandating notification to affected individuals. Organizations should still follow best practices."
-    },
-    {
-      q: "Does Madagascar require a Data Protection Officer (DPO)?",
-      a: "Partially. The law may require a DPO only for specific high-risk organizations or public bodies. It is not universally mandatory for all private businesses."
-    },
-    {
-      q: "How does Madagascar handle data localisation?",
-      a: "Madagascar does not mandate general data localisation. However, specific sectoral laws (like finance or health) might require data to be stored locally. Cross-border transfers typically require adequate protection."
-    }
+  'madagascar': [
+  {
+    q: "What is Madagascar's data protection law?",
+    a: "Law No. 2014-038 on the protection of personal data, enacted in January 2015, requires prior declaration or authorisation for most processing and gives individuals rights of access, rectification and objection."
+  },
+  {
+    q: "Who enforces it?",
+    a: "The Commission Malagasy de l'Informatique et des Libertés (CMIL), which became operational in December 2023 and can issue warnings, compliance notices and financial sanctions."
+  },
+  {
+    q: "Is breach notification required in Madagascar?",
+    a: "The law does not set a general obligation to notify the CMIL or affected individuals of data breaches, though controllers must secure personal data."
+  }
   ],
-  serbia: [
-    {
-      q: "Is Serbia's data protection law aligned with GDPR?",
-      a: "Yes, Serbia's 2018 Law on Personal Data Protection is heavily aligned with GDPR. If your organization is already GDPR-compliant, you have completed about 80% of the work needed for Serbia."
-    },
-    {
-      q: "Does Serbia require a Data Protection Officer (DPO)?",
-      a: "A DPO is mandatory for public authorities and organizations conducting large-scale systematic monitoring or processing sensitive data. For most Indian SMEs, it is not mandatory unless they meet these thresholds."
-    },
-    {
-      q: "How does Serbia regulate cross-border data transfers?",
-      a: "Transfers outside Serbia are allowed only to countries on the 'adequate protection' list or under specific safeguards like Standard Contractual Clauses (SCCs) approved by the Commissioner."
-    }
+  'serbia': [
+  {
+    q: "What is Serbia's data protection law?",
+    a: "The Law on Personal Data Protection, adopted in November 2018 and applicable since 21 August 2019, closely follows the GDPR."
+  },
+  {
+    q: "Who is the regulator in Serbia?",
+    a: "The Commissioner for Information of Public Importance and Personal Data Protection, which has investigative and corrective powers."
+  },
+  {
+    q: "How does Serbia regulate cross-border transfers?",
+    a: "Transfers to countries on Serbia's adequacy list are allowed without authorisation; other transfers need appropriate safeguards such as standard contractual clauses adopted by the Commissioner, or a specific derogation."
+  }
   ],
   'armenia': [
     {
@@ -136,19 +144,23 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
       a: "The 2015 law does not impose a general DPO requirement. Processors must take technical and organisational measures to protect data and may have notification obligations to the Agency."
     }
   ],
-  rwanda: [
-    {
-      q: "Does Rwanda require a Data Protection Officer (DPO)?",
-      a: "Yes, Rwanda's Law No. 058/2021 mandates the appointment of a Data Protection Officer (DPO) for all organizations processing personal data, making it stricter than many other African jurisdictions."
-    },
-    {
-      q: "What are the breach notification timelines in Rwanda?",
-      a: "Under the Law No. 058/2021, organizations must notify the National Cyber Security Authority (NCSA) and affected individuals 'without undue delay' in the event of a personal data breach."
-    },
-    {
-      q: "How does Rwanda handle cross-border data transfers?",
-      a: "Transfers are permitted to countries with adequate data protection laws. If transferred to a country without adequate protection, the data controller must ensure appropriate safeguards are in place or obtain explicit consent."
-    }
+  'rwanda': [
+  {
+    q: "What is Rwanda's data protection law?",
+    a: "Law No. 058/2021 of 13 October 2021 on the protection of personal data and privacy, in force since 15 October 2021, with a two-year transition that ended in October 2023. The National Cyber Security Authority (NCSA) is the supervisory authority."
+  },
+  {
+    q: "Must controllers register in Rwanda?",
+    a: "Yes. Data controllers and processors must register with the NCSA before processing personal data."
+  },
+  {
+    q: "What are Rwanda's breach notification rules?",
+    a: "Controllers must notify the NCSA within 48 hours of becoming aware of a breach, and inform affected data subjects where the breach is likely to result in high risk."
+  },
+  {
+    q: "Can personal data be stored or transferred outside Rwanda?",
+    a: "Storage outside Rwanda is allowed only with a valid registration certificate authorising it from the NCSA, and transfers abroad require a legal basis such as authorisation, adequate safeguards or consent."
+  }
   ],
   'uzbekistan': [
     {
@@ -179,32 +191,32 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
     }
   ],
   'north-macedonia': [
-    {
-      q: "Is North Macedonia's data protection law aligned with GDPR?",
-      a: "Yes, North Macedonia's 2020 Law on Personal Data Protection is broadly aligned with European standards. The Agency for Personal Data Protection (AZLP) supervises compliance."
-    },
-    {
-      q: "What are the breach notification requirements in North Macedonia?",
-      a: "Under the 2020 Law, organizations must notify the Agency for Personal Data Protection (AZLP) and affected individuals without undue delay. This is similar to GDPR's 72-hour rule."
-    },
-    {
-      q: "Does North Macedonia require a Data Protection Officer (DPO)?",
-      a: "Partially. A DPO is required only for public authorities and organizations conducting large-scale monitoring or processing sensitive data. It is not universally mandatory."
-    }
+  {
+    q: "Is North Macedonia's data protection law aligned with the GDPR?",
+    a: "Yes. The Law on Personal Data Protection (Official Gazette No. 42/2020), in force since 24 February 2020 and later amended, is closely harmonised with the GDPR. The Personal Data Protection Agency (AZLP) supervises it."
+  },
+  {
+    q: "What are the breach notification requirements in North Macedonia?",
+    a: "Controllers must notify the Agency of a breach without undue delay and, where feasible, within 72 hours, and inform affected individuals where the risk is high."
+  },
+  {
+    q: "Does North Macedonia require a Data Protection Officer?",
+    a: "Yes, in GDPR-style cases: public bodies and organisations whose core activities involve large-scale monitoring or large-scale processing of special categories of data."
+  }
   ],
   'costa-rica': [
-    {
-      q: "What is the penalty for a data breach in Costa Rica?",
-      a: "Under Law No. 8968, penalties for data breaches can include heavy fines and even criminal sanctions (imprisonment) depending on the severity of the breach and whether it was intentional."
-    },
-    {
-      q: "Does Costa Rica require a Data Protection Officer (DPO)?",
-      a: "Partially. While there is no universal DPO mandate, organizations processing sensitive data or large volumes of personal data are expected to have a designated privacy officer or department."
-    },
-    {
-      q: "How does Costa Rica handle cross-border data transfers?",
-      a: "Cross-border transfers require the receiving country to have an adequate level of data protection, or the transfer must be covered by specific contractual safeguards authorized by PRODHAB."
-    }
+  {
+    q: "What is Costa Rica's data protection law?",
+    a: "Law No. 8968 of 2011 on the Protection of the Person Against the Processing of Personal Data, enforced by the Agency for the Protection of Inhabitants' Data (PRODHAB). Reform bills inspired by the GDPR are under consideration."
+  },
+  {
+    q: "Must databases be registered in Costa Rica?",
+    a: "Databases used for distribution, dissemination or commercialisation of personal data must be registered with PRODHAB."
+  },
+  {
+    q: "How does Costa Rica regulate transfers?",
+    a: "Transfers of personal data generally require the data subject's consent, and PRODHAB can sanction unlawful transfers. Check PRODHAB guidance for specific requirements."
+  }
   ],
 
   // =========================================================
@@ -522,291 +534,239 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   // =========================================================
   'germany': [
   {
-    q: "How does Germany's Federal Data Protection Act (BDSG) interact with the GDPR?",
-    a: "The BDSG (Bundesdatenschutzgesetz), last reformed in 2017 to align with the GDPR, supplements rather than overrides the GDPR. It adds national specifics such as broader employee data protection rights under Section 26 BDSG, stricter rules on automated decision-making, and a data protection officer (Datenschutzbeauftragter) mandate for entities with 20+ employees (compared to the GDPR's broader risk-based threshold). Companies operating in Germany must comply with both layers simultaneously."
+    q: "How does Germany supplement the GDPR?",
+    a: "The Federal Data Protection Act (BDSG) supplements the GDPR, for example on employee data, video surveillance and DPO appointment. Sector laws and the Telecommunications Digital Services Data Protection Act (TDDDG) also apply."
   },
   {
-    q: "Do German works councils have a say in data protection matters?",
-    a: "Yes. Under Section 26 BDSG together with the Works Constitution Act (BetrVG), works councils (Betriebsrat) must be consulted before introducing or significantly changing processing operations involving employee data, including AI-powered HR tools or monitoring software. The Federal Labour Court has repeatedly affirmed this co-determination right (Mitbestimmung), making it one of Germany's most distinctive employer obligations. Failure to consult can render processing unlawful even if technically GDPR-compliant."
+    q: "When is a DPO mandatory in Germany?",
+    a: "In addition to GDPR cases, section 38 BDSG requires a DPO where at least 20 persons are regularly engaged in automated processing of personal data, or where processing requires a DPIA or is carried out commercially for transfer or market research."
   },
   {
-    q: "Which authority enforces data protection in Germany and what fines have they issued?",
-    a: "Germany has 16 state data protection authorities (LDAs) plus the federal BfDI, but since 2022 a Conference of Data Protection Authorities (DSK) coordinates enforcement. The Hamburg DPA fined H&M €35.3 million (2020) for excessive employee surveillance, while the Baden-Württemberg LDA imposed €400,000 on a real estate company. In 2024, the DSK confirmed Germany's €1.25 billion claim against Dun & Bradstreet for unlawful data trading."
-  },
-  {
-    q: "What are Germany's rules on transferring data outside the EU?",
-    a: "Germany follows GDPR Chapter V rules (adequacy decisions, SCCs, BCRs), but Section 79 BDSG adds criminal penalties — up to two years' imprisonment — for unlawful transfers of personal data to recipients in non-adequate third countries, even when done for commercial gain. The German DPAs are among the most stringent in Europe on surveillance risks, warning since Schrems II that US transfers require case-by-case assessment and supplementary measures like encryption."
-  },
+    q: "Who enforces data protection in Germany?",
+    a: "The Federal Commissioner for Data Protection and Freedom of Information (BfDI) supervises federal bodies and telecom and postal providers; the data protection authorities of the 16 federal states supervise most private companies."
+  }
 ],
   'france': [
   {
-    q: "How active is the CNIL in enforcement compared to other EU regulators?",
-    a: "The Commission Nationale de l'Informatique et des Libertés (CNIL) is one of Europe's most proactive regulators. Notable fines include €150 million against Google (2021) for cookie consent manipulation, €60 million against TikTok (2023), and €35 million against Orange for marketing without consent. The CNIL also pioneered online sanctions via its 2023 guidance on dark patterns and cookie walls."
+    q: "What is France's data protection law?",
+    a: "The Loi Informatique et Libertés of 6 January 1978, amended to implement the GDPR, together with the GDPR itself. The CNIL is the supervisory authority."
   },
   {
-    q: "What does France's Loi Informatique et Libertés add beyond the GDPR?",
-    a: "The 1978 law (modernized in 2018) pre-dates the GDPR and adds French-specific rules: a unique authorization regime for health data (reference methodology MR-004), mandatory CNIL declaration for video surveillance in public spaces, and stricter rules on political and union affiliation processing. It also maintains France's distinctive right to oppose processing 'for legitimate reasons' even post-consent."
+    q: "How strict is France on cookies?",
+    a: "The CNIL actively enforces consent requirements for cookies and trackers and has imposed large fines on major online platforms for making refusal harder than acceptance."
   },
   {
-    q: "What is France's specific cookie consent regime?",
-    a: "France tightened cookie rules in 2021 via CNIL Deliberation 2020-091, requiring explicit consent before any non-essential cookie, no pre-ticked boxes, and equal 'accept' and 'reject' button visibility. Fines can reach €20 million or 4% of global turnover under Article 82 of the Loi Informatique et Libertés. The CNIL fined Facebook €60 million and Google €150 million in 2021 for violating these requirements."
-  },
-  {
-    q: "How does France handle health data under the GDPR national carve-out?",
-    a: "France uses Article 9(2)(h) GDPR to allow health data processing under the 'reference methodologies' (MR) system administered by the CNIL. The MR-004 (2023 version) allows research without individual authorization for low-risk studies, while the Health Data Hub hosts sensitive health datasets. The CNIL has also authorized AI trials on oncology data, balancing innovation with Article 16 of the 1978 law."
-  },
+    q: "What is the age of digital consent in France?",
+    a: "15. For information society services offered directly to children under 15, consent must be given jointly by the child and a holder of parental authority."
+  }
 ],
   'italy': [
   {
-    q: "What is the Garante's role and how aggressive is its enforcement?",
-    a: "Italy's Garante per la protezione dei dati personali (Garante) is a collegiate body with broad powers under Legislative Decree 196/2003 (Codice Privacy) as amended in 2018. It fined Google €1 million in 2022 for direct marketing without consent, penalized ChatGPT-maker OpenAI in 2024 with the first EU restriction on generative AI, and fined TIM €27.8 million in 2020 for unlawful profiling. The Garante can suspend data flows and order data erasure."
+    q: "What is Italy's data protection law?",
+    a: "The Personal Data Protection Code (Legislative Decree No. 196/2003), as amended by Legislative Decree No. 101/2018 to align with the GDPR. The Garante per la protezione dei dati personali is the supervisory authority."
   },
   {
-    q: "How did the Garante approach ChatGPT in 2023-2024?",
-    a: "On March 31, 2023, the Garante became the first EU regulator to temporarily ban ChatGPT, citing OpenAI's failure to verify user age, lack of legal basis for training data collection, and insufficient transparency. OpenAI resumed service after fixes, but in December 2024 the Garante imposed a €15 million fine for processing user data without legal basis and violating transparency duties — the largest AI-related fine in Italy."
+    q: "Is the Italian Garante active on AI?",
+    a: "Yes. It temporarily restricted ChatGPT in 2023 and in December 2024 fined OpenAI €15 million over its processing of personal data for training and transparency."
   },
   {
-    q: "What specific rules does Italy's Codice Privacy add for journalists?",
-    a: "Italy's Legislative Decree 196/2003 Article 7-quinquies and Article 137 give journalists special dispensation from consent requirements for 'current events' reporting, balanced against dignity rights. The Garante has upheld these limits, ruling in 2022 that publishing photos of crime victims' relatives without consent breached Article 8 of the Italian Constitution even with journalistic privilege."
-  },
-  {
-    q: "Does Italy require a Data Protection Officer more strictly than the GDPR?",
-    a: "Italy expands DPO requirements beyond the GDPR's Article 37. Under Article 37 of Legislative Decree 196/2003, the Garante requires a DPO for all public bodies (including small municipalities), providers of electronic communications services, and entities processing genetic or biometric data at scale. Italy also mandates DPO publication in a public register held by the Garante since 2019."
-  },
+    q: "What is the age of digital consent in Italy?",
+    a: "14."
+  }
 ],
   'spain': [
   {
-    q: "What is the digital age of consent in Spain and why does it matter?",
-    a: "Spain set the digital age of consent at 14 under Article 7 of the LOPDGDD (Ley Orgánica 3/2018), meaning minors aged 14+ can independently consent to information society services. Below 14, parental consent is required. The AEPD (Agencia Española de Protección de Datos) has fined several apps — including a €10 million fine against a social network in 2023 — for failing to verify parental consent mechanisms."
+    q: "What is Spain's data protection law?",
+    a: "Organic Law 3/2018 on the Protection of Personal Data and Guarantee of Digital Rights (LOPDGDD), which supplements the GDPR and adds digital rights such as the right to digital disconnection."
   },
   {
-    q: "What are Spain's most notable AEPD enforcement actions?",
-    a: "The AEPD has become one of Europe's most active mid-tier regulators, imposing €6.19 million on Vueling (2024) for unlawful CCTV and inadequate information, €5 million on Repsol for privacy violations, and €3 million on BBVA in 2020. Spain also led a 2023 joint action with CNIL against Tinder for children's data. Total AEPD fines exceeded €40 million in 2023 alone."
+    q: "Who enforces data protection in Spain?",
+    a: "The Spanish Data Protection Agency (AEPD), one of the EU's most active authorities by number of sanctions, alongside regional authorities in Catalonia and the Basque Country."
   },
   {
-    q: "Does Spain have a national data breach notification regime distinct from the GDPR?",
-    a: "Spain's LOPDGDD Article 72 sets the national 72-hour breach notification rule aligned with GDPR Article 33, but adds sectoral obligations for electronic communications (aligning with the ePrivacy Directive). The AEPD has fined a Spanish bank €300,000 for delayed breach reporting and operates an online breach notification portal (RITBA) that requires both initial and final reports."
-  },
-  {
-    q: "How does Spain handle political campaigning and electoral data?",
-    a: "Under LOPDGDD Article 9 bis, political parties must obtain explicit consent for electoral profiling, and cannot use personal data gathered from public sources for political microtargeting without additional safeguards. Following the Cambridge Analytica scandal, the AEPD fined the Partido Popular €200,000 in 2019 for using unlawfully obtained voter data, setting a precedent for Spanish electoral data enforcement."
-  },
+    q: "What is the age of digital consent in Spain?",
+    a: "14."
+  }
 ],
   'netherlands': [
   {
-    q: "How does the Dutch Autoriteit Persoonsgegevens (AP) enforce GDPR in the Netherlands?",
-    a: "The AP (Autoriteit Persoonsgegevens) has gained prominence for fintech and rideshare enforcement. Its landmark €290 million fine against Uber (2021) for transferring EU drivers' data to US servers without adequate safeguards was upheld in 2024. The AP also fined the Dutch Tax and Customs Administration €525,000 in 2023 for dual nationality discrimination in fraud detection algorithms."
+    q: "What is the Dutch data protection law?",
+    a: "The GDPR Implementation Act (Uitvoeringswet AVG, UAVG), which supplements the GDPR. The Dutch Data Protection Authority (Autoriteit Persoonsgegevens) enforces it."
   },
   {
-    q: "What does the Dutch UAVG add to the GDPR nationally?",
-    a: "The Uitvoeringswet Algemene Verordening Gegevensbescherming (UAVG, 2018) implements the GDPR nationally and adds specific provisions: stricter rules on citizen service number (BSN) processing (Article 44 UAVG), special provisions for municipal registers (GBA), and explicit limits on processing for scientific research. The UAVG also clarifies AP powers including dawn raids and home entry under Article 58."
+    q: "Has the Dutch authority imposed major fines?",
+    a: "Yes. In 2024 it fined Uber €290 million for transferring drivers' data to the United States without appropriate safeguards and fined Clearview AI €30.5 million."
   },
   {
-    q: "What was the Dutch childcare benefits scandal and how did it reshape Dutch data protection?",
-    a: "The 2019 toeslagenaffaire revealed that the Tax and Customs Administration used discriminatory algorithms to falsely accuse 26,000 families of childcare benefit fraud — many with dual nationality — leading to the government's resignation in 2021. The AP issued multiple fines, the largest €2.75 million, for unlawful automated decision-making and racial profiling under GDPR Article 22."
-  },
-  {
-    q: "What are the Netherlands' rules on CCTV and public surveillance?",
-    a: "Under the UAVG and Dutch Criminal Code Article 441c, public CCTV surveillance by municipalities requires AP notification and a clear legal basis. The AP's 2023 guidance limits facial recognition in public spaces unless authorized by law. The Dutch government dropped plans for a nationwide camera surveillance system in 2022 after the AP warned of disproportionate interference with Article 8 ECHR."
-  },
+    q: "What is the age of digital consent in the Netherlands?",
+    a: "16."
+  }
 ],
   'ireland': [
   {
-    q: "Why is the Irish Data Protection Commission (DPC) so central to EU GDPR enforcement?",
-    a: "Because many global tech giants (Meta, Google, X, Microsoft, Apple) have EU headquarters in Dublin, the DPC acts as lead supervisory authority under GDPR's one-stop-shop mechanism. The DPC has handled landmark cases including the €1.2 billion fine against Meta (2023) for transatlantic data transfers and €405 million against Instagram (2022) for children's data — Ireland accounts for over 60% of total EU GDPR fines by value."
+    q: "Why is Ireland's Data Protection Commission so important?",
+    a: "Many large technology companies have their EU headquarters in Ireland, so under the GDPR one-stop-shop the Data Protection Commission is their lead supervisory authority."
   },
   {
-    q: "What does Ireland's Data Protection Act 2018 add to the GDPR?",
-    a: "The 2018 Act designates the DPC structure, expands on processing for law enforcement under Part 4, and sets the age of digital consent at 16 — the maximum allowed under GDPR Article 8. It also introduces Irish-specific requirements like Section 17 (mandatory recording of processing by controllers) and establishes the Circuit Court as the forum for DPC enforcement orders."
+    q: "What major fines has the Irish DPC imposed?",
+    a: "Among others, €1.2 billion on Meta (May 2023) for EU–US transfers, €310 million on LinkedIn (October 2024) and €530 million on TikTok (May 2025) for transfers of EEA data to China."
   },
   {
-    q: "How did the DPC handle the Meta €1.2 billion case?",
-    a: "In May 2023, the DPC imposed its largest-ever fine — €1.2 billion ($1.3 billion) — on Meta Ireland for transferring EU user data to the United States without adequate safeguards, citing the absence of a valid SCC + supplementary measures regime post-Schrems II. The decision was shaped by the European Data Protection Board's binding decision under Article 65, reflecting dissent from Austria, Germany, and France on the DPC's initial draft."
-  },
-  {
-    q: "How does Ireland approach children's data specifically?",
-    a: "The DPC's 2021 'Children's Front: Guidance for Frontline Public Bodies' and its 2020 Children's Data Protection Code set granular standards — including default privacy settings for under-18s and restrictions on behavioral advertising. The 2022 €405 million Instagram fine (later reduced on appeal to €405 million) targeted exposure of minors' phone numbers and email addresses, codifying the DPC's stricter-than-average stance on children's processing."
-  },
+    q: "What is Ireland's national data protection law?",
+    a: "The Data Protection Act 2018, which supplements the GDPR and sets the age of digital consent at 16."
+  }
 ],
   'poland': [
   {
-    q: "What is the role of the Polish UODO (Urząd Ochrony Danych Osobowych)?",
-    a: "The President of the Personal Data Protection Office (UODO) is Poland's GDPR supervisory authority, replacing the former GIODO under the 2018 Polish Data Protection Act. UODO has issued fines including PLN 580,000 (≈€130,000) against T-Mobile Polska (2021) and PLN 2.5 million (≈€580,000) against a debt collector in 2023. UODO is also notable for actively engaging with Polish courts on data subject compensation claims."
+    q: "What is Poland's data protection law?",
+    a: "The Act of 10 May 2018 on the Protection of Personal Data, which supplements the GDPR and established the President of the Personal Data Protection Office (UODO) as the supervisory authority."
   },
   {
-    q: "How does Polish law regulate CCTV and biometric data?",
-    a: "Poland's 2018 Data Protection Act Article 21(1) requires explicit information notices for CCTV and prohibits processing of biometric data (like fingerprints or face templates) for general employee time-attendance unless strictly necessary. UODO has fined a fitness chain and several schools for unlawful biometric processing, with sanctions reaching PLN 200,000 per violation under Article 89 of the Act."
+    q: "Is the UODO active?",
+    a: "Yes. It regularly issues fines, including for failures to notify breaches and inadequate security measures."
   },
   {
-    q: "Does Poland mandate DPO appointments beyond the GDPR thresholds?",
-    a: "The Polish Data Protection Act Article 37 mirrors GDPR thresholds but adds that all public authorities — including smallest municipal offices (urzędy gmin) — must appoint a DPO. UODO maintains a public register of DPOs and requires re-notification when changes occur. UODO has also issued guidance that legal firms and medical providers should designate DPOs due to systematic large-scale processing."
-  },
-  {
-    q: "What are Poland's specific rules on direct marketing?",
-    a: "Poland's Telecommunications Law Article 172 and the 2018 Act Article 21(2) restrict telemarketing to existing customers (soft opt-in) for 30 days after sale, with express consent required otherwise. UODO fined Yes Telecom PLN 943,000 (≈€210,000) in 2020 for cold-calling without legal basis, and has issued detailed guidance distinguishing GDPR Article 6(1)(f) legitimate interest from Polish Law on Counteracting Unfair Market Practices."
-  },
+    q: "What is the age of digital consent in Poland?",
+    a: "16, the GDPR default."
+  }
 ],
   'sweden': [
   {
-    q: "What is the role of Sweden's IMY (Integritetsskyddsmyndigheten)?",
-    a: "Sweden's data protection authority was renamed IMY in 2021 (formerly Datainspektionen) to reflect expanded GDPR responsibilities under the Data Protection Act 2018:218. IMY has issued notable fines including SEK 525 million (≈€58 million) against Spotify (2023) for unlawful processing of user data and inadequate transparency, and SEK 200 million against Google in 2022 for failing to delete search results under the right to erasure."
+    q: "What is Sweden's data protection law?",
+    a: "The Data Protection Act (2018:218), which supplements the GDPR. The Swedish Authority for Privacy Protection (IMY) is the supervisory authority."
   },
   {
-    q: "What is Sweden's camera permit system under the 2018:218 Act?",
-    a: "Sweden uniquely requires a camera permit (kameratillstånd) from the County Administrative Board (Länsstyrelsen) for CCTV covering public areas, even for private businesses. The Data Protection Act 2018:218 Chapter 6 maintains this 2003-origin rule with criminal penalties (up to 1 year's imprisonment) for unpermitted surveillance. IMY confirmed in 2023 that workplace cameras monitoring employees require both a permit and GDPR legal basis."
+    q: "What is the age of digital consent in Sweden?",
+    a: "13."
   },
   {
-    q: "How does Sweden's law handle public access to official documents vs. privacy?",
-    a: "Sweden balances privacy with the 1766 Principle of Public Access to Official Records (offentlighetsprincipen), the world's oldest transparency law. The 2018:218 Act Chapter 7 allows public authorities to disclose personal data in official documents unless exempt, creating unique tension with GDPR Article 15. IMY guidance permits re-use for journalism and research but limits commercial repurposing."
-  },
-  {
-    q: "What is Sweden's stance on the Schrems II decision and US data transfers?",
-    a: "IMY has been among Europe's strictest regulators on post-Schrems II compliance, issuing detailed guidance requiring transfer impact assessments (TIAs) and supplementary measures like end-to-end encryption. The Spotify fine in 2023 partially cited inadequate US transfer safeguards, and IMY advised Swedish authorities in 2023 against using Google Workspace without verified SCCs and encryption for certain public sector data."
-  },
+    q: "Is IMY an active enforcer?",
+    a: "Yes. IMY has issued fines in areas such as use of analytics tools involving transfers to the US and credit information processing."
+  }
 ],
   'belgium': [
   {
-    q: "How does Belgium's Data Protection Authority (GBA/APD) operate?",
-    a: "Belgium's Gegevensbeschermingsautoriteit (GBA), established under the 2018 Belgian Data Protection Act, has a three-tier structure with a Secretariat, Litigation Chamber, and Knowledge Centre. Notable enforcements include a €600,000 fine against a political party (2020) for illegal voter profiling, and €100,000 against the City of Antwerp for excessive CCTV use. The GBA processed over 11,000 complaints in 2023 alone."
+    q: "What is Belgium's data protection law?",
+    a: "The Act of 30 July 2018 on the protection of natural persons with regard to the processing of personal data, which supplements the GDPR. The Belgian Data Protection Authority (APD/GBA) is the supervisory authority."
   },
   {
-    q: "What is Belgium's national data breach regime under the 2018 Act?",
-    a: "Belgium's Data Protection Act Article 30 implements GDPR Article 33 but adds a 72-hour notification to the GBA, with potential fines of up to €20 million or 4% of global turnover. Belgium also requires notification of breaches involving electronic communications networks under the 2022 amendment transposing the EECC, with the Belgian Institute for Postal Services and Telecommunications (BIPT) as a co-regulator."
+    q: "What is the age of digital consent in Belgium?",
+    a: "13."
   },
   {
-    q: "How does Belgium regulate political microtargeting and elections?",
-    a: "Following the 2018 Cambridge Analytica fallout, Belgium's 2018 Act Article 12 requires explicit consent for political profiling, and the GBA fined the Vlaams Belang party €60,000 in 2022 for using unlawfully obtained phone numbers. The Belgian Electoral Code (2020) further bans political microtargeting based on sensitive data within 30 days of elections."
-  },
-  {
-    q: "What is Belgium's stance on cookies and dark patterns?",
-    a: "The GBA's 2022 recommendation on dark patterns prohibits pre-ticked boxes, hidden 'reject' buttons, and consent fatigue tactics. The Belgian Data Protection Act Article 130 allows fines up to €1 million per violation for cookie violations, and the GBA fined several real estate websites a combined €150,000 in 2023 for non-compliant cookie walls."
-  },
+    q: "What notable case involved the Belgian DPA?",
+    a: "Its 2022 decision on IAB Europe's Transparency and Consent Framework, used for online advertising consent, led to a 2024 CJEU ruling that the TC string can be personal data and IAB Europe can be a joint controller."
+  }
 ],
   'turkey': [
   {
-    q: "What does Turkey's KVKK Law 6698 require for lawful processing?",
-    a: "Turkey's Kişisel Verilerin Korunması Kanunu (KVKK, Law No. 6698, in force since April 2016) requires a legal basis from Article 5 — including explicit consent (açık rıza), contract necessity, or legitimate interest — for any processing. Unlike the GDPR, Turkish law treats consent as a 'declaration of intent' that must be in writing or electronic form and revocable at any time. The KVKK Board (Kişisel Verileri Koruma Kurulu) imposes administrative fines up to TRY 18 million (≈€530,000 / $575,000) for violations as of 2024."
+    q: "What is Turkey's data protection law?",
+    a: "Law No. 6698 on the Protection of Personal Data (KVKK), in force since 2016 and substantially amended by Law No. 7499, published on 12 March 2024 and in force from 1 June 2024. The Personal Data Protection Authority and its Board enforce it."
   },
   {
-    q: "Does Turkey require data localisation or registration of processing?",
-    a: "Yes — Turkey's distinctive feature is mandatory data registration (VERBİS) for entities processing more than 50,000 records annually or with annual turnover above a threshold. Article 18 KVKK also requires localisation for processing sensitive data abroad: the Turkish Board must authorise the destination country, and certain sectoral laws (banking, telecom) impose stricter local storage rules. Non-compliance can trigger fines up to TRY 9 million (≈€265,000)."
+    q: "How do cross-border transfers work after the 2024 amendments?",
+    a: "Transfers are allowed under an adequacy decision, appropriate safeguards (standard contracts, binding corporate rules or written undertakings approved by the Board) or, for occasional transfers, specific exceptions. Standard contracts must be notified to the Authority within five business days; failure can lead to fines of TRY 50,000 to TRY 1 million. Explicit consent stopped being valid for regular transfers on 1 September 2024."
   },
   {
-    q: "What enforcement actions has the KVKK Board taken against big tech?",
-    a: "The Turkish KVKK Board fined Meta TRY 4.8 million (≈€140,000) in 2022 and a further TRY 1.7 million in 2023 for unlawful data sharing between Instagram and Facebook, plus WhatsApp consent issues. The Board also fined TikTok TRY 5 million for data transfer violations. Turkey's breach notification rule (72-hour to KVKK under Article 13) has led to over 800 breach reports annually since 2020."
+    q: "Must controllers register in Turkey?",
+    a: "Yes. Controllers meeting the Board's thresholds, and all foreign controllers, must register in the Data Controllers' Registry (VERBIS)."
   },
   {
-    q: "How does Turkey's KVKK compare to the GDPR on data subject rights?",
-    a: "Turkey provides GDPR-aligned rights (access, rectification, erasure, portability, objection) under Articles 11-15 KVKK. Differences include a shorter erasure response period (30 days vs GDPR's 30-60 day range), no explicit automated decision-making prohibition in the original text, and narrower 'sensitive data' categories. The KVKK Board issued guidelines in 2023 clarifying that genetic and biometric data qualify as sensitive."
-  },
+    q: "What are Turkey's breach notification rules?",
+    a: "Under Board decisions, controllers must notify the Board within 72 hours of learning of a breach and inform affected individuals as soon as possible."
+  }
 ],
   'switzerland': [
   {
-    q: "What changed in Switzerland's revised FADP that entered into force in September 2023?",
-    a: "The revised Federal Act on Data Protection (revFADP, in force 1 September 2023) modernised Switzerland's 1992 law to near-GDPR alignment. New features include mandatory DPO for large-scale processing (Article 10), a 72-hour breach notification rule to the FDPIC (Article 24), and explicit rights to data portability. Fines can reach CHF 250,000 (≈€260,000 / $290,000) for criminal violations, with criminal liability for executives."
+    q: "What is Switzerland's data protection law?",
+    a: "The revised Federal Act on Data Protection (FADP), in force since 1 September 2023, with the Data Protection Ordinance. The Federal Data Protection and Information Commissioner (FDPIC) supervises it."
   },
   {
-    q: "What is the role of Switzerland's FDPIC?",
-    a: "The Federal Data Protection and Information Commissioner (FDPIC, currently Adrian Lobsiger) supervises federal and cantonal processing. The FDPIC cannot directly impose administrative fines under the revFADP — unlike the GDPR — but can issue recommendations and refer cases to prosecutors. The FDPIC also oversees adequacy and is recognised as adequate by the EU since 2000, allowing free EU-Swiss data flows."
+    q: "What penalties apply in Switzerland?",
+    a: "The FADP provides criminal fines of up to CHF 250,000, imposed on responsible individuals rather than companies, for intentional breaches of certain duties such as information and security obligations."
   },
   {
-    q: "How does Switzerland handle cross-border data transfers?",
-    a: "The revFADP Article 16 permits transfers to countries with 'adequate' protection — the EU/EEA, Andorra, and certain others recognised by the Federal Council. For non-adequate countries, Swiss controllers must use the Federal Council's model SCCs (adopted 2023) or BCRs, with mandatory transfer risk assessments post-Schrems II. The FDPIC's 2023 guidance treats the EU-US Data Privacy Framework as adequate for Switzerland automatically."
+    q: "Must breaches be notified in Switzerland?",
+    a: "Yes. Controllers must notify the FDPIC as soon as possible of a data security breach likely to result in a high risk to individuals, and inform individuals where necessary for their protection."
   },
   {
-    q: "Does Switzerland require a Data Protection Officer under the revFADP?",
-    a: "The revFADP Article 10 requires designation of a DPO only when controllers or processors conduct 'extensive profiling' or large-scale processing of sensitive data — narrower than the GDPR's criteria. The DPO must have expertise and report to top management, but cannot face dismissal for performing DPO duties. Switzerland's cantons can impose stricter DPO requirements, and several (Zurich, Geneva) have done so for public sector entities."
-  },
+    q: "How do transfers to the US work?",
+    a: "Since 15 September 2024, US companies certified under the Swiss–US Data Privacy Framework can receive personal data from Switzerland without further safeguards."
+  }
 ],
   'norway': [
   {
-    q: "How does Norway's Personal Data Act 2018 implement GDPR despite non-EU membership?",
-    a: "Norway, as an EEA member, transposed the GDPR via the Personal Data Act 2018:15 (Personopplysningsloven), effective July 2018. The Act mirrors GDPR Articles 1-91 with EEA-specific adaptations such as references to EFTA Surveillance Authority oversight instead of the European Commission. Norway retains a separate healthcare-specific statute (Patient Records Act 2018) for medical data."
+    q: "Does the GDPR apply in Norway?",
+    a: "Yes. As an EEA member, Norway applies the GDPR through the Personal Data Act of 2018. Datatilsynet is the supervisory authority."
   },
   {
-    q: "What is the role of Norway's Datatilsynet?",
-    a: "The Datatilsynet (Norwegian Data Protection Authority) enforces the Act with powers to impose fines up to €10 million or 2% of global turnover — slightly below the GDPR maximums for certain infringements. Notable actions include a NOK 1.4 million (≈€125,000) fine against a municipality for unlawful CCTV in schools and a 2023 ruling against Grindr requiring it to stop sharing user data with advertising networks without explicit consent."
+    q: "Is Datatilsynet active?",
+    a: "Yes. For example, it fined Grindr NOK 65 million for sharing user data with advertisers without valid consent, a decision upheld on appeal."
   },
   {
-    q: "What is Norway's stance on cookies and behavioural advertising?",
-    a: "The Datatilsynet was an early adopter of strict cookie enforcement, issuing in 2022 an enforcement notice against Grindr for unlawful sharing of precise location data with third-party adtech — the first European action against a dating app. Norway's Marketing Control Act also bans dark patterns, and the Datatilsynet has coordinated with Sweden and the Netherlands on joint adtech investigations since 2023."
-  },
-  {
-    q: "How does Norway approach AI and facial recognition?",
-    a: "The Datatilsynet's 2023 AI guidance prohibits real-time facial recognition in public spaces without specific statutory authorisation. Norway has suspended police use of live facial recognition pending legislative framework, and the Datatilsynet fined the Norwegian state railways NSB NOK 500,000 in 2022 for testing facial recognition ticketing without legal basis under Article 9 GDPR."
-  },
+    q: "What is the age of digital consent in Norway?",
+    a: "13."
+  }
 ],
   'russia': [
   {
-    q: "What does Russia's Federal Law 152-FZ require for personal data processing?",
-    a: "Russia's Federal Law No. 152-FZ 'On Personal Data' (in force since 2006, last amended 2022) requires operators to obtain consent (except in narrow legal-basis cases), designate a 'person responsible for personal data processing' (roughly a DPO), and maintain a register of processing with Roskomnadzor. Russian law treats all data subjects equally — there is no enhanced protection for children beyond general consent requirements."
+    q: "Does Russia require data localisation?",
+    a: "Yes. Since 2015, operators must use databases located in Russia for recording, systematising, accumulating, storing, updating and retrieving personal data of Russian citizens."
   },
   {
-    q: "What is Russia's data localisation requirement?",
-    a: "Article 18(5) of 152-FZ, in force since September 2015, requires that the initial collection and storage of Russian citizens' personal data must occur in databases located physically in Russia. Foreign operators (e.g., LinkedIn, Twitter) have been blocked by Roskomnadzor for non-compliance. LinkedIn was blocked in November 2016 and remains inaccessible, while Meta/Facebook was officially blocked in March 2022 alongside Twitter."
+    q: "What fines apply for data leaks in Russia?",
+    a: "Since 30 May 2025, under Federal Law No. 420-FZ, leaks attract fines that depend on the number of data subjects and the type of data — for example RUB 3–5 million for 1,000–10,000 subjects and up to RUB 15 million for over 100,000 — and repeat leaks attract turnover-based fines of 0.1% to 3% of revenue (minimum RUB 15 million, maximum RUB 500 million)."
   },
   {
-    q: "What enforcement powers does Roskomnadzor have?",
-    a: "Roskomnadzor (Federal Service for Supervision of Communications, Information Technology and Mass Media) can impose administrative fines under the Administrative Code Article 13.11 — up to RUB 6 million (≈€60,000 / $65,000) per violation for legal entities, doubled for repeat offences. In December 2021, Roskomnadzor fined Google RUB 7.2 billion (≈€85 million) for repeated failures to delete illegal content, Russia's largest data-related fine to date."
+    q: "Must breaches be reported in Russia?",
+    a: "Yes. Operators must notify Roskomnadzor within 24 hours of discovering an unlawful transfer of personal data and report the results of their investigation within 72 hours."
   },
   {
-    q: "How does Russia's 2022 'foreign agents' law affect data protection?",
-    a: "Following the 2022 amendments to Federal Law 255-FZ and 327-FZ, organisations designated 'foreign agents' (иностранный агент) face additional reporting obligations to the Ministry of Justice, including personal data of founders and donors. Roskomnadzor can require service providers to share user data with security services under SORM-2 surveillance framework. Several VPN providers withdrew from Russia after refusing to comply with data-sharing orders in 2022-2023."
-  },
+    q: "Who regulates data protection in Russia?",
+    a: "Roskomnadzor enforces Federal Law No. 152-FZ on Personal Data, and operators must notify it before processing and before cross-border transfers."
+  }
 ],
   'albania': [
   {
-    q: "What is Albania's new Law 124/2024 on personal data protection?",
-    a: "Albania's Law No. 124/2024 'On the Protection of Individuals in the Processing of Personal Data' entered into force in October 2024, replacing the 1999 law and aligning Albania with GDPR standards as part of EU accession reforms. It establishes the Information and Data Protection Commissioner (IDP) as the supervisory authority and introduces GDPR-equivalent fines up to ALL 30 million (≈€280,000 / $300,000) or 4% of annual turnover."
+    q: "What is Albania's current data protection law?",
+    a: "Law No. 124/2024 on Personal Data Protection modernises Albania's framework and aligns it closely with the GDPR. Check commencement provisions for specific obligations."
   },
   {
-    q: "Does Albania require a Data Protection Officer under Law 124/2024?",
-    a: "Yes — mirroring GDPR Article 37, Law 124/2024 Article 41 requires DPO appointment for public authorities, large-scale systematic monitoring, and large-scale processing of sensitive data. The DPO must have expert knowledge and report directly to top management. Albania's previous law required a 'Data Protection Officer' only for high-risk sectors; the 2024 law significantly expands this obligation."
+    q: "Who is the regulator in Albania?",
+    a: "The Information and Data Protection Commissioner."
   },
   {
-    q: "What are Albania's rules on cross-border data transfers?",
-    a: "Albania's Law 124/2024 permits transfers to countries with adequacy recognition by the Albanian IDP Commissioner — currently the EU, EEA, and Council of Europe Convention 108+ signatories. For non-adequate countries, controllers must use Albanian-model SCCs (issued 2024) or BCRs, plus transfer impact assessments. Albania is a party to Convention 108+ (modernised 2022), binding it to similar protections."
-  },
-  {
-    q: "How does Albanian law handle data breach notification?",
-    a: "Law 124/2024 Article 36 requires controllers to notify the IDP Commissioner within 72 hours of becoming aware of a personal data breach, with affected individuals notified without undue delay if high risk is involved. The previous 1999 law had no breach notification requirement, making this a major new compliance obligation. Failure to notify can trigger administrative fines up to ALL 10 million (≈€95,000)."
-  },
+    q: "Does Albania align with EU rules on transfers?",
+    a: "The new law follows the GDPR model of adequacy, appropriate safeguards and derogations for transfers outside Albania."
+  }
 ],
   'andorra': [
   {
-    q: "What is Andorra's Qualified Law 29/2021 on personal data protection?",
-    a: "Andorra's Llei Qualificada 29/2021 ('Qualified Law') on Personal Data Protection entered into force in February 2022, replacing the 2003 law and aligning the principality with GDPR standards. It is called 'qualified' because under Andorra's Constitution, certain rights-related laws require a two-thirds parliamentary majority. The Andorran Data Protection Agency (APDA) enforces the law with fines up to EUR 1 million ($1.1 million) or 4% of annual turnover."
+    q: "What is Andorra's data protection law?",
+    a: "Qualified Law 29/2021 on the protection of personal data, closely modelled on the GDPR, supervised by the Andorran Data Protection Agency (APDA)."
   },
   {
-    q: "What is the role of the APDA in Andorra?",
-    a: "The Andorran Data Protection Agency (Agència de Protecció de Dades d'Andorra, APDA) is the independent supervisory authority under Qualified Law 29/2021. The APDA can investigate, issue warnings, impose fines, and authorise international transfers. Andorra has been recognised as adequate by the EU since 2010 (Commission Decision 2010/625/EC), allowing personal data flows from the EU without additional safeguards."
+    q: "Does Andorra have EU adequacy?",
+    a: "Yes. The European Commission has recognised Andorra as providing adequate protection since 2010."
   },
   {
-    q: "What are Andorra's rules on data subject rights?",
-    a: "Qualified Law 29/2021 Articles 15-21 grant data subjects access, rectification, erasure, restriction, portability, and objection rights, similar to GDPR Articles 15-21. The law also provides explicit rights regarding automated decision-making (Article 22) including profiling. APDA processed over 300 complaints in 2023, mainly involving banking and telecommunications sectors — significant given Andorra's status as a financial centre."
-  },
-  {
-    q: "Does Andorra require data breach notification?",
-    a: "Yes. Qualified Law 29/2021 Article 35 requires controllers to notify the APDA within 72 hours of becoming aware of a personal data breach, with affected individuals notified when high risk exists. The law applies extraterritorially to entities processing Andorran residents' data in Andorra — important for Andorran banks and digital service providers. Failure to notify can result in administrative fines up to EUR 300,000."
-  },
+    q: "Are DPOs required in Andorra?",
+    a: "Yes, in cases similar to the GDPR, such as public bodies and large-scale monitoring or sensitive data processing."
+  }
 ],
   'ukraine': [
   {
-    q: "What is Ukraine's Law 2297-VI on personal data protection?",
-    a: "Ukraine's Law No. 2297-VI 'On Personal Data Protection' (in force since January 2011, last amended 2023) governs personal data processing. The Ukrainian Parliament Commissioner for Human Rights (Ombudsman) supervises enforcement through the Department for Personal Data Protection. Following Ukraine's EU candidate status (2022), the law is being aligned with the GDPR, with a major reform draft submitted to parliament in 2024."
+    q: "What is Ukraine's data protection law?",
+    a: "The Law on Personal Data Protection No. 2297-VI of 1 June 2010, in force since 1 January 2011, which predates the GDPR. The Ukrainian Parliament Commissioner for Human Rights supervises it."
   },
   {
-    q: "What are Ukraine's data localisation and cross-border transfer rules?",
-    a: "Article 8 of Law 2297-VI requires Ukrainian citizens' personal data transferred abroad to be protected at a level 'not lower' than in Ukraine. Transfers to non-adequate countries require explicit consent or contractual safeguards. Following Russia's 2022 invasion, Ukraine tightened data localisation for state registries, requiring storage on servers physically located in Ukraine with backup copies in EU member states for security reasons."
+    q: "Is Ukraine adopting a GDPR-style law?",
+    a: "A GDPR-aligned reform (Draft Law No. 8153) passed first reading on 20 November 2024 but had not been enacted as of mid-2026. As part of EU accession, Ukraine is expected to create an independent data protection authority."
   },
   {
-    q: "How does the Ukrainian Ombudsman enforce data protection during martial law?",
-    a: "The Ukrainian Parliament Commissioner for Human Rights (Ombudsman, currently Dmytro Lubinets) enforces Law 2297-VI through inspections, mandatory state registration of data processing (Article 6), and administrative fines under Code of Administrative Offences Article 188-39 — up to UAH 8,500 (≈€190 / $210) for individuals, UAH 17,000 for officials. During martial law (since February 2022), the Ombudsman has issued guidance permitting some derogations for security-related processing."
-  },
-  {
-    q: "How has the war affected Ukrainian data protection law?",
-    a: "Following Russia's invasion, Ukraine adopted emergency amendments (2022-2023) allowing broader processing of personal data for national security, military needs, and identifying war crimes. The Diia mobile app became a major platform for citizen-state data exchange, processing ID documents and military registration. The Ombudsman issued guidance in 2023 requiring all war-related processing to maintain proportionality and post-war deletion, balancing security with Article 8 ECHR commitments."
-  },
+    q: "Who enforces data protection in Ukraine today?",
+    a: "The Parliament Commissioner for Human Rights, through its representative for information rights, carries out inspections and can draw up administrative offence reports."
+  }
 ],
   'georgia': [
   {
@@ -850,39 +810,39 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   // =========================================================
   'brazil': [
   {
-    q: "What are the maximum fines under Brazil's LGPD and who enforces them?",
-    a: "Brazil's Lei Geral de Proteção de Dados (LGPD, Law No. 13,709/2018) is enforced by the Autoridade Nacional de Proteção de Dados (ANPD). The maximum administrative fine is 2% of the offending organization's revenue in Brazil, excluding taxes, capped at R$50 million (approximately US$10 million) per infraction. ANPD began issuing sanctioning fines only after August 1, 2021, when the sanctions provisions took effect, and has since levied significant penalties including a R$14.6 million fine against Serasa (reduced on appeal) and a R$16.6 million fine against TIM Brasil in 2023 for failing to respond to data subject requests."
+    q: "What fines apply under Brazil's LGPD?",
+    a: "The ANPD can impose warnings, daily fines and simple fines of up to 2% of the company's revenue in Brazil, capped at R$50 million per infraction, as well as publicisation and suspension measures. Sanctions have applied since August 2021."
   },
   {
-    q: "Does Brazil's LGPD require appointing a Data Protection Officer?",
-    a: "Yes. Article 41 of the LGPD requires every controller (natural person or legal entity) to appoint an 'encarregado' (Data Protection Officer), whose identity and contact information must be publicly disclosed. The encarregado is responsible for accepting communications from the ANPD and data subjects, providing further information, guiding employees and contractors, and executing other duties set by the controller. Small-sized processing agents are exempt under ANPD's Resolution No. 7/2021, and the role can be internal or external."
+    q: "What is the ANPD's status?",
+    a: "Since 18 September 2025, under Provisional Measure No. 1.317/2025, the ANPD has been a regulatory agency — the National Data Protection Agency — with functional, technical, decision-making, administrative and financial autonomy."
   },
   {
-    q: "What makes Brazil's LGPD unique in terms of lawful bases for processing?",
-    a: "The LGPD lists ten legal bases for processing personal data in Article 7 — including consent, contract, legal duty, public policy, studies by research entities, exercise of rights, life protection, public safety, and the unusual 'proteção do crédito' (credit protection) basis. This credit-protection basis is largely unique to Brazil and allows credit bureaus and financial institutions to process data for credit assessments without separate consent, reflecting the influence of Serasa/SPC-style credit scoring systems in Brazilian commerce."
+    q: "How do international transfers work from Brazil?",
+    a: "Resolution CD/ANPD No. 19/2024 approved standard contractual clauses for international transfers; organisations relying on contractual clauses had to adopt them by 23 August 2025. On 26 January 2026, the ANPD and the European Commission agreed that the LGPD and the GDPR provide equivalent protection."
   },
   {
-    q: "What are Brazil's breach notification requirements under the LGPD?",
-    a: "Article 48 of the LGPD requires the controller to communicate a security incident that may create risk or relevant harm to data subjects to both the ANPD and the affected data subject within a 'reasonable time' (prazo razoável). ANPD's Resolution No. 15/2024 later specified a 3-business-day deadline to notify the ANPD (with a possibility of extension) and requires a detailed incident report. Data subjects must be informed of the risks, measures taken, and recommended protective actions."
-  },
+    q: "What are Brazil's breach notification rules?",
+    a: "Under Resolution CD/ANPD No. 15/2024, controllers must notify the ANPD and affected individuals within three working days of becoming aware of a security incident that may cause relevant risk or damage."
+  }
 ],
   'canada': [
   {
-    q: "How does Canada's fragmented federal-provincial data protection system work?",
-    a: "Canada's privacy landscape is divided between the federal PIPEDA (Personal Information Protection and Electronic Documents Act), enforced by the Office of the Privacy Commissioner (OPC), and substantially-similar provincial laws — notably Quebec's Law 25 (formerly Bill 64), Alberta's Personal Information Protection Act (PIPA), and British Columbia's PIPA. PIPEDA applies to commercial activities across Canada except in provinces that have passed 'substantially similar' legislation; organizations subject to Quebec Law 25, Alberta PIPA, or BC PIPA are governed by those laws instead. Each province has its own privacy commissioner — Quebec's Commission d'accès à l'information (CAI), the Office of the Information and Privacy Commissioner of Alberta (OIPC Alberta), and the OIPC for British Columbia."
+    q: "What is Canada's federal private-sector privacy law?",
+    a: "The Personal Information Protection and Electronic Documents Act (PIPEDA) applies to private-sector organisations in commercial activities in most provinces. Quebec, Alberta and British Columbia have their own substantially similar laws, and Quebec's Law 25 is the strictest."
   },
   {
-    q: "What are the maximum penalties under PIPEDA for knowingly breaching the law?",
-    a: "Under section 16.1 of PIPEDA (added in 2018 by the Digital Privacy Act), knowing violations — including failing to report a breach involving a 'real risk of significant harm' (RROSH) or failing to maintain records of breaches — can result in fines up to CAD $100,000 per offence, prosecuted by summary conviction. Notably, the OPC itself cannot levy these fines; it must refer matters to the Public Prosecution Service of Canada, which is one reason PIPEDA enforcement has been criticized as weaker than the GDPR model."
+    q: "Is PIPEDA being replaced?",
+    a: "Bill C-27 died on prorogation in January 2025. On 15 June 2026 the Government introduced Bill C-36, the Protecting Privacy and Consumer Data Act, which would replace Part 1 of PIPEDA and transfer oversight to a new Digital Safety and Data Protection Commission. It was still before Parliament in late 2026."
   },
   {
-    q: "What does Quebec's Law 25 add beyond PIPEDA?",
-    a: "Quebec's Law 25 (passed September 22, 2021, with phased implementation through 2024) imposes requirements stricter than PIPEDA, including a mandatory Data Protection Officer designation (effective 2022), mandatory privacy impact assessments for projects involving personal information, mandatory incident notification to the CAI within a 'reasonable time' (with an industry benchmark of 72 hours), and new governance obligations around automated decision-making and de-identification. Maximum fines under Quebec's Act can reach CAD $25 million or 4% of worldwide turnover (whichever is greater) — penalties aligned with GDPR-style deterrence."
+    q: "What are Canada's breach notification rules?",
+    a: "Since November 2018, organisations must report to the Privacy Commissioner, and notify affected individuals, any breach of security safeguards involving personal information that creates a real risk of significant harm, and keep records of all breaches."
   },
   {
-    q: "When must a Canadian organization report a data breach under PIPEDA?",
-    a: "PIPEDA requires organizations to notify affected individuals and the OPC of any breach of security safeguards involving personal information that poses a 'real risk of significant harm' (RROSH) as soon as feasible after determining the breach poses such a risk, and to keep breach records. The RROSH assessment considers the sensitivity of the data and the probability of harm (e.g., identity theft, financial loss, humiliation). Alberta's PIPA has a similar notification regime, and Quebec's Law 25 additionally requires CAI notification even where harm may not be significant."
-  },
+    q: "Can the Privacy Commissioner fine companies?",
+    a: "No. Under PIPEDA the Office of the Privacy Commissioner acts largely as an ombudsman, investigating complaints and making non-binding findings; it can go to Federal Court. Quebec's regulator can impose administrative penalties under Law 25."
+  }
 ],
   'mexico': [
   {
@@ -904,21 +864,17 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'argentina': [
   {
-    q: "Why is Argentina considered a 'GDPR-adequate' country and what does that mean?",
-    a: "Argentina was the first Latin American country to receive an EU adequacy finding, granted by European Commission Decision C(2003)1731 of June 30, 2003, on the basis of Law No. 25,326 (2000) and its implementing Decree 1558/2001. This means personal data can flow from the EU/EEA to Argentina without additional safeguards such as Standard Contractual Clauses, making Argentina a common data-processing nearshore destination for European companies. The adequacy finding has been periodically reviewed, and Argentina has been updating its law through the pending Bill on the Protection of Personal Data (announced in 2022) to align more closely with the GDPR and ensure continued adequacy after the CJEU Schrems II ruling."
+    q: "What is Argentina's data protection law?",
+    a: "Personal Data Protection Law No. 25,326 of 2000, supervised by the Agency for Access to Public Information (AAIP). A modernising bill has been under discussion for several years."
   },
   {
-    q: "What is the 'habeas data' action in Argentina and how does it relate to data protection?",
-    a: "Argentina's Constitution (Article 43, second paragraph) enshrines the 'habeas data' action, which allows any individual to file a judicial proceeding to access records containing their personal data held by public or private registries, learn of their use and disclosure, and demand rectification, updating, or destruction of inaccurate or unlawful data. Law 25,326 operationalizes habeas data procedurally (Articles 33-43), giving data subjects a direct judicial remedy that complements the administrative enforcement by the Agencia de Acceso a la Información Pública (AAIP). Habeas data actions are summary and free of charge, and have been used in notable cases against credit bureaus and online directories."
+    q: "Does Argentina have EU adequacy?",
+    a: "Yes. The European Commission recognised Argentina as adequate in 2003, and Argentina has ratified Council of Europe Convention 108+."
   },
   {
-    q: "What fines can the AAIP impose under Argentina's Law 25,326?",
-    a: "Under Law 25,326 (as amended) and Decree 1558/2001, the Agencia de Acceso a la Información Pública (AAIP) can impose sanctions including warnings, suspension from the Registry of Databases, fines ranging from ARS 1,001 to ARS 100,000 (adjusted annually by the AAIP's disposition, which has multiplied nominal figures substantially), and total or partial closure of files. In practice, the AAIP has applied fines in cases such as the 2019 sanction against Mercado Libre and cases against credit bureaus, although the static fine cap (not linked to revenue) has been criticized as insufficient deterrent for large companies, prompting reform proposals to introduce turnover-based fines."
-  },
-  {
-    q: "Does Argentina require appointing a Data Protection Officer?",
-    a: "Argentina introduced a DPO requirement through AAIP Disposition 9/2018 (effective 2019), which obliges certain entities — particularly those processing sensitive data at scale, public bodies, and those engaged in large-scale credit, financial, or health data processing — to designate a 'Responsable de Tratamiento de Datos Personales' or privacy officer. Unlike the GDPR's universal DPO threshold, Argentina's requirement is targeted: entities must self-assess whether they meet the criteria and register their DPO with the AAIP's National Registry of Personal Data Databases (RNPDP)."
-  },
+    q: "Must databases be registered in Argentina?",
+    a: "Yes. Private databases containing personal data must be registered with the AAIP's National Registry of Personal Databases."
+  }
 ],
   'chile': [
   {
@@ -940,111 +896,91 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'colombia': [
   {
-    q: "What is the maximum fine Colombia's SIC can impose under Statutory Law 1581 of 2012?",
-    a: "Under Statutory Law 1581 of 2012 (Article 23), the Superintendencia de Industria y Comercio (SIC) can impose fines of up to 2,000 current legal monthly minimum wages (SMMLV — Salario Mínimo Legal Mensual Vigente). With the 2024 SMMLV at COP $1,300,000, this means a theoretical maximum fine of COP $2.6 billion (approximately US$650,000) per infraction, with fines being imposed per violation and cumulative across affected data subjects in some cases, allowing the SIC to reach higher aggregate totals in major enforcement actions."
+    q: "What is Colombia's data protection law?",
+    a: "Statutory Law 1581 of 2012 and Decree 1377 of 2013 (now in Decree 1074 of 2015), supervised by the Superintendence of Industry and Commerce (SIC)."
   },
   {
-    q: "What are some notable enforcement actions by Colombia's SIC?",
-    a: "The SIC has actively enforced Statutory Law 1581, with notable sanctions including fines against Telefónica Móviles Colombia (Claro) for failing to safeguard customer data, sanctions against credit bureaus Datacrédito and CIFIN for unauthorized data processing, and a 2021 COP $62 million fine against Interbolsa. The SIC has also used its authority to suspend processing activities and require deletion of data, as in cases against direct marketing firms that processed data without lawful basis."
+    q: "Must databases be registered in Colombia?",
+    a: "Yes. Companies with total assets above the threshold set by regulation (100,000 UVT), and public entities, must register their databases in the National Registry of Databases (RNBD) managed by the SIC."
   },
   {
-    q: "Does Colombia require registering databases with the SIC?",
-    a: "Yes. Under Decree 1377 of 2013 (Articles 12-13), all public and private entities acting as data controllers must register their databases with the National Registry of Databases (Registro Nacional de Bases de Datos — RNBD) maintained by the SIC. Registration must be updated annually and includes details such as the controller's identity, the purpose of each database, whether sensitive data is processed, and the mechanisms available for data subjects to exercise their habeas data rights. Failure to register can result in sanctions under Article 23 of Law 1581."
+    q: "How does Colombia regulate international transfers?",
+    a: "Transfers are permitted to countries the SIC considers to provide adequate protection, or under exceptions such as express consent; transmissions to processors abroad require a data transmission agreement."
   },
   {
-    q: "What are the cross-border data transfer rules under Colombian law?",
-    a: "Under Article 26 of Statutory Law 1581 of 2012 and Chapter VII of Decree 1377 of 2013, international transfers of personal data require the data subject's explicit, prior, and informed consent, unless an exception applies (such as transfers to financial or medical authorities for their statutory functions, transfers between related companies for internal purposes, or transfers to countries providing an adequate level of protection). The destination country is presumed adequate if it has a data protection authority comparable to Colombia's, but in practice the SIC evaluates adequacy on a case-by-case basis, and contracts with GDPR-style safeguards are commonly used to bridge the gap."
-  },
+    q: "Must security incidents be reported in Colombia?",
+    a: "Yes. Controllers must report security incidents to the SIC through the RNBD within 15 business days of detecting them."
+  }
 ],
   'peru': [
   {
-    q: "What are the maximum fines Peru's ANPDP can impose under Law 29733?",
-    a: "Under Law No. 29733 (Personal Data Protection Law, 2011, effective 2013) and its implementing regulation (Supreme Decree 003-2013-JUS), the National Authority for Personal Data Protection (ANPDP — Autoridad Nacional de Protección de Datos Personales), operating within the Ministry of Justice, can impose fines of up to 100 UIT (Unidad Impositiva Tributaria). With the 2024 UIT set at S/ 5,350, the maximum aggregate fine is approximately S/ 535,000 (about US$143,000), divided into three sanctioning tiers (minor, serious, and very serious infractions) ranging from 0.5 to 100 UIT."
+    q: "What changed with Peru's new data protection regulations?",
+    a: "Supreme Decree No. 016-2024-JUS, published on 30 November 2024, replaced the 2013 regulations of Law No. 29733 from 30 March 2025. It introduced mandatory personal data officers in specified cases, breach notification, and extraterritorial application to offers of goods or services and behaviour analysis aimed at people in Peru."
   },
   {
-    q: "Does Peru require a Data Protection Officer under Law 29733?",
-    a: "Peru's framework does not impose a universal DPO requirement like the GDPR; instead, Law 29733 requires controllers to designate a 'persona designada' (designated person) responsible for handling data subject requests and serving as a contact point with the ANPDP. Public-sector entities and large-scale processors are de facto expected to have a designated privacy function, but the law does not prescribe specific qualifications or independence guarantees for this role as the GDPR does for DPOs."
+    q: "How quickly must breaches be reported in Peru?",
+    a: "Security incidents must be notified to the National Authority for Personal Data Protection within 48 hours of detection, and affected individuals must also be informed where their rights are affected."
   },
   {
-    q: "What are Peru's rules for processing sensitive personal data?",
-    a: "Under Article 7 of Law 29733, 'sensitive data' — defined to include biometric, genetic, health, sexual life, ideological/political opinions, union membership, and racial/ethnic data — may only be processed when explicitly authorized by the data subject in writing or when required by law for medical or health purposes by health professionals under professional secrecy. Unlike ordinary personal data, sensitive data cannot be processed based on implied consent, and the ANPDP can impose the highest-tier fines (up to 100 UIT) for unauthorized sensitive data processing."
-  },
-  {
-    q: "How does Peru handle cross-border data transfers?",
-    a: "Article 14 of Law 29733 requires that international transfers of personal data be made only to countries that provide an adequate level of protection, with adequacy determined by the ANPDP. In the absence of a formal adequacy list (Peru has not published a comprehensive country list like the EU's), transfers are commonly authorized through the data subject's explicit consent, contractual clauses incorporating Law 29733's principles, or binding corporate rules for intra-group transfers. The ANPDP has issued guidance (e.g., Directiva de Transferencias Internacionales) clarifying acceptable safeguards."
-  },
+    q: "Do foreign companies need a representative in Peru?",
+    a: "Yes. Controllers covered by the regulations, whether or not located in Peru, must designate a representative in Peru as a point of contact with the Authority."
+  }
 ],
   'uruguay': [
   {
-    q: "Why is Uruguay considered GDPR-adequate and how does this affect data transfers?",
-    a: "Uruguay was declared 'adequate' by the European Commission under Implementing Decision 2012/484/EU of August 21, 2012, making it the first South American country to receive this status on the basis of Law No. 18,331 (2008) and Decree No. 414/009. The adequacy finding, confirmed after a 2018 review, means personal data can flow freely from the EU/EEA to Uruguay without Standard Contractual Clauses or other safeguards — a key advantage for Uruguay's growing IT outsourcing and business process outsourcing sector. The Unidad Reguladora y de Control de Datos Personales (URCDP) is the supervisory authority."
+    q: "What is Uruguay's data protection law?",
+    a: "Law No. 18,331 of 2008 on personal data protection, supervised by the Regulatory and Control Unit of Personal Data (URCDP). Law No. 19,670 (2018) added breach notification and DPO requirements for certain organisations."
   },
   {
-    q: "What fines can Uruguay's URCDP impose under Law 18,331?",
-    a: "Under Article 31 of Law 18,331, the Unidad Reguladora y de Control de Datos Personales (URCDP) can impose sanctions including warnings, fines of up to 2,000 Unidades Indexadas (UI) per infraction, suspension of database registration, and closure of files. With the UI indexed for inflation (one UI was approximately UYU 5.07 in early 2024, indexed to the consumer price index), the maximum fine reaches roughly UYU 10,000 (about US$250) — a relatively low amount that has been criticized as insufficient, prompting discussions in Uruguay's Congress (e.g., the pending 2022 reform bill) to introduce turnover-based fines aligned with the GDPR."
+    q: "Does Uruguay have EU adequacy?",
+    a: "Yes. The European Commission recognised Uruguay as adequate in 2012, and Uruguay is a party to Council of Europe Convention 108."
   },
   {
-    q: "Does Uruguay's data protection law require a Data Protection Officer?",
-    a: "Uruguay's Law 18,331 does not impose a universal GDPR-style DPO requirement, but Decree 414/009 requires controllers to designate a representative ('representante') before the URCDP for matters of personal data protection, with the representative's details published in the General Registry of Personal Data Protection maintained by the URCDP. The 2022 reform bill under consideration in Uruguay's General Assembly would strengthen this requirement to align more closely with the GDPR's DPO regime, including qualification, independence, and reporting duties."
-  },
-  {
-    q: "What are Uruguay's rules on data breach notification?",
-    a: "Unlike the GDPR's explicit 72-hour regime, Uruguay's Law 18,331 does not contain a specific breach notification provision, though Article 16 generally requires controllers to adopt security measures and notify the URCDP of significant security incidents. The URCDP has issued guidance recommending notification within a 'reasonable time' (with a 72-hour benchmark mirroring the GDPR) and the pending 2022 reform bill would formalize a 72-hour notification window to the URCDP and affected data subjects — a key step toward maintaining EU adequacy after the Schrems II judgment."
-  },
+    q: "Must databases be registered in Uruguay?",
+    a: "Yes. Databases must be registered with the URCDP."
+  }
 ],
   'ecuador': [
   {
-    q: "When did Ecuador's LOPDP take effect and who enforces it?",
-    a: "Ecuador's Ley Orgánica de Protección de Datos Personales (LOPDP) was published in the Official Registry on May 18, 2021, with most substantive obligations phased in over two years — becoming fully enforceable on May 18, 2023. The Superintendencia de Protección de Datos Personales (SPDP) was established as the independent supervisory authority, with the first Superintendent appointed in 2023, marking the first time Ecuador had a dedicated data protection regulator (previously, oversight was split between the Defensoría del Pueblo and the constitutional habeas data action)."
+    q: "What is Ecuador's data protection law?",
+    a: "The Organic Law on Personal Data Protection (LOPDP), published in May 2021, with its General Regulation issued in November 2023. The Superintendence of Personal Data Protection supervises it."
   },
   {
-    q: "What are the maximum fines under Ecuador's LOPDP?",
-    a: "Under Article 81 of the LOPDP, the Superintendencia de Protección de Datos Personales (SPDP) can impose fines of up to 1,000 unified basic salaries (salarios básicos unificados). With Ecuador's 2024 unified basic salary at US$460, this translates to a maximum fine of approximately US$460,000 per infraction — notably denominated in US dollars since Ecuador dollarized its economy. For repeat or very serious infractions, fines can reach up to 1,500 unified basic salaries (about US$690,000), and additional sanctions can include suspension of processing activities and database deletion orders."
+    q: "Does Ecuador require breach notification?",
+    a: "Yes. Controllers must notify the Superintendence and affected individuals of security breaches within the deadlines set by the LOPDP."
   },
   {
-    q: "Does Ecuador's LOPDP require a Data Protection Officer?",
-    a: "Yes. Article 16 of the LOPDP requires controllers (and processors, where designated by the controller) to appoint a 'Delegado de Protección de Datos' (DPO) whose functions mirror the GDPR Article 39 role, including advising the controller, monitoring compliance, and serving as contact point with the SPDP and data subjects. The DPO requirement is mandatory for public entities and for private entities whose core activities involve large-scale or systematic processing of personal data (including sensitive data), and the DPO must be registered with the SPDP's public registry."
-  },
-  {
-    q: "What is the constitutional habeas data action in Ecuador and how does it complement the LOPDP?",
-    a: "Ecuador's Constitution (Article 20) recognizes the constitutional 'habeas data' action, allowing any individual to access databases containing their personal information, know its source, purpose, and recipients, and demand correction or deletion of inaccurate or unauthorized data. Article 87 of the LOPDP preserves this constitutional remedy as a complementary path to administrative enforcement by the SPDP, allowing data subjects to file a judicial habeas data action within 60 days of the controller's response (or 30 days of silence). Habeas data judgments can order immediate rectification and, in some cases, indemnification."
-  },
+    q: "Does Ecuador require DPOs?",
+    a: "Yes, in specified cases, such as public bodies and organisations carrying out large-scale processing or processing of sensitive data."
+  }
 ],
   'panama': [
   {
-    q: "Why are Panama's data protection fines denominated in US dollars?",
-    a: "Panama's Law No. 81 of 2019 (effective March 2021) sets administrative fines in US dollars — from US$1,000 to US$100,000 per infraction — reflecting Panama's unique economic status as a dollarized economy (the Panamanian balboa is pegged 1:1 to the US dollar and US currency circulates as legal tender). This USD-denomination is distinctive in Latin America, where most data protection fines are tied to local indexed units or minimum wages, and it provides clarity for international businesses operating in Panama's large financial services and free-trade zones (Colón Free Zone, Panama Pacifico)."
+    q: "What is Panama's data protection law?",
+    a: "Law 81 of 2019 on personal data protection, in force since March 2021, with Executive Decree 285 of 2021. The National Authority for Transparency and Access to Information (ANTAI) supervises it."
   },
   {
-    q: "Who enforces Panama's Law 81 of 2019?",
-    a: "Law 81 of 2019 initially designated the Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) as the authority responsible for personal data protection oversight, with the law also contemplating the eventual creation of a dedicated Autoridad de Protección de Datos Personales. ANTAI's responsibilities include maintaining the registry of databases and codes of conduct, handling data subject complaints, and imposing sanctions under Article 53 of Law 81, though in practice enforcement has been limited due to ANTAI's broader transparency mandate and resource constraints."
+    q: "What do controllers need to do in Panama?",
+    a: "Obtain consent unless an exception applies, apply security measures, respect ARCO rights and follow rules on transfers, including that the destination provides adequate protection or other conditions are met."
   },
   {
-    q: "Does Panama require a Data Protection Officer under Law 81?",
-    a: "Yes. Article 12 of Law 81 of 2019 requires every data controller to designate a 'Encargado de Seguridad' (Security Officer) responsible for the security of personal data and ensuring compliance with the law, with the officer's identity and contact details registered with ANTAI. This role functions as a hybrid DPO/security officer and is mandatory regardless of the size of the controller (unlike the GDPR's risk-based thresholds), although small businesses can apply for simplified compliance under the regulatory decrees (Decreto Ejecutivo No. 285 of 2021)."
-  },
-  {
-    q: "What are Panama's cross-border data transfer rules under Law 81?",
-    a: "Article 41 of Law 81 permits international transfers of personal data only to countries that provide an 'adequate' level of protection, with adequacy determined by ANTAI based on the destination country's legislation, international commitments, and sectoral rules. Where the destination country is not deemed adequate, transfers may proceed based on the data subject's explicit consent, contractual clauses incorporating Law 81's principles, or binding corporate rules — mirroring the GDPR's transfer toolkit. Panama's status as a regional financial hub means the regime is particularly relevant for cross-border banking, insurance, and maritime sector transfers."
-  },
+    q: "Can ANTAI impose sanctions?",
+    a: "Yes. ANTAI can impose fines for violations, graded by seriousness."
+  }
 ],
   'jamaica': [
   {
-    q: "When did Jamaica's Data Protection Act take effect and who enforces it?",
-    a: "Jamaica's Data Protection Act, 2020 entered into force on December 1, 2023 (with phased commencement allowing for transition), making Jamaica one of the most recent Caribbean jurisdictions to implement comprehensive data protection legislation. The Act is enforced by the Information Commissioner, who heads the Office of the Information Commissioner (OIC) — an independent statutory body separate from the existing Access to Information Act regime. The first Information Commissioner was appointed in 2023, and the OIC has issued guidance on registration, breach notification, and codes of practice."
+    q: "What is Jamaica's data protection law?",
+    a: "The Data Protection Act, 2020. Its substantive provisions came into force on 1 December 2023, after a two-year transition. The Office of the Information Commissioner supervises it."
   },
   {
-    q: "What are the maximum penalties under Jamaica's Data Protection Act?",
-    a: "The Data Protection Act, 2020 imposes significant criminal and administrative penalties: controllers who knowingly or recklessly process personal data without lawful basis, fail to register with the OIC (where required), or breach notification duties can face fines up to JMD $5 million (approximately US$32,000) or imprisonment for up to 5 years (Summary conviction), or fines up to JMD $100 million (about US$640,000) on indictment. For breaches of the duty to notify the OIC and data subjects of a personal data breach within 72 hours (where feasible), penalties include fines up to JMD $1 million or 12 months' imprisonment on summary conviction."
+    q: "What are the main obligations in Jamaica?",
+    a: "Data controllers must register with the Information Commissioner, follow eight data protection standards, appoint a DPO in specified cases, and report security breaches to the Commissioner within 72 hours."
   },
   {
-    q: "Does Jamaica require a Data Protection Officer?",
-    a: "Yes — Jamaica's regime is unusual in the Caribbean for its relatively broad DPO requirement. Under Section 12 of the Data Protection Act, every data controller must designate a 'Data Protection Officer' (or equivalent) responsible for advising the controller on compliance, monitoring internal data protection practices, and serving as the contact point with the OIC and data subjects. There is no size-based exemption (unlike the GDPR's threshold), though the Act allows a Data Protection Officer to be an existing employee or external contractor, and public sector bodies must designate DPOs separately."
-  },
-  {
-    q: "What is Jamaica's breach notification regime under the Data Protection Act?",
-    a: "Section 36 of the Data Protection Act, 2020 requires controllers to notify the Information Commissioner of a personal data breach within 72 hours of becoming aware of it (where the breach is likely to result in a risk to the rights and freedoms of data subjects). Where the breach is likely to result in a high risk to those rights, controllers must also notify affected data subjects without undue delay, communicating the nature of the breach, the likely consequences, and the measures taken or proposed. Failure to notify can trigger fines of up to JMD $1 million or imprisonment for up to 12 months on summary conviction, or up to JMD $5 million / 5 years on indictment."
-  },
+    q: "What penalties apply in Jamaica?",
+    a: "The Act provides fixed penalties and, for certain breaches, fines of up to 4% of annual gross worldwide turnover, as well as criminal offences."
+  }
 ],
 
   // =========================================================
@@ -1182,38 +1118,34 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   // =========================================================
   'south-africa': [
   {
-    q: "What are the maximum penalties under South Africa's POPIA, and how has the Information Regulator enforced them?",
-    a: "Section 107 of the Protection of Personal Information Act 4 of 2013 (POPIA) permits administrative fines up to ZAR 10 million, while criminal offences under section 100 carry imprisonment of up to 10 years, a fine, or both. The Information Regulator imposed its first major administrative fine of ZAR 5 million on Dis-Chem Pharmacies in July 2023 for failing to implement adequate safeguards during a data breach affecting roughly 3.6 million records, and it has since issued enforcement notices against Liberty Holdings and the Department of Justice and Constitutional Development."
+    q: "What penalties apply under South Africa's POPIA?",
+    a: "Serious offences can lead to fines and imprisonment of up to 10 years, and the Information Regulator can impose administrative fines of up to R10 million."
   },
   {
-    q: "Does POPIA require the appointment of a Data Protection Officer?",
-    a: "POPIA uses the term 'Information Officer' rather than DPO, building on the Promotion of Access to Information Act (PAIA). Under the 2018 POPIA Regulations, every private body must designate and register an Information Officer (and any deputy) with the Information Regulator, submit an annual compliance report, and serve as the contact point with the regulator. Public bodies rely on their PAIA-designated Information Officers, who must also discharge POPIA obligations and may delegate functions to deputy Information Officers."
+    q: "When did POPIA take effect?",
+    a: "Most provisions commenced on 1 July 2020, with a one-year grace period; POPIA has been enforceable since 1 July 2021."
   },
   {
-    q: "How does POPIA regulate cross-border transfers of personal information?",
-    a: "Section 72 of POPIA prohibits the transfer of personal information to a foreign third party unless the recipient is subject to a law, binding corporate rule, or contract that provides an 'adequate' level of protection, or unless one of the limited exceptions applies (consent, contract performance, public interest, or legal claim). The Information Regulator has not yet published an 'adequate countries' list, so most South African exporters rely on contractual safeguards, GDPR adequacy, or data subject consent. Section 72 also extends to juristic persons (companies), reflecting POPIA's broader scope compared to the GDPR."
+    q: "What are South Africa's breach notification rules?",
+    a: "Responsible parties must notify the Information Regulator and affected data subjects as soon as reasonably possible after discovering a security compromise. Since April 2025, notifications to the Regulator must be submitted through its eServices portal."
   },
   {
-    q: "What is the breach notification deadline under POPIA?",
-    a: "Section 22 of POPIA requires responsible parties to notify the Information Regulator and affected data subjects 'as soon as reasonably possible' after discovering a compromise of personal information where there is a reasonable likelihood of harm. The Regulations require notification using the prescribed form, including the nature of the breach, the Identity/contact details of the responsible party, and steps taken or planned to mitigate. Although POPIA does not specify a fixed 72-hour deadline like the GDPR, the Information Regulator has signalled that undue delay could itself constitute an interference with data subject rights."
+    q: "Must an information officer be appointed?",
+    a: "Yes. Every responsible party has an information officer (by default the head of the organisation), who must be registered with the Information Regulator."
   }
 ],
   'kenya': [
   {
-    q: "What was the Oppo Kenya enforcement, and what fines can the ODPC impose?",
-    a: "In May 2023, the Office of the Data Protection Commissioner (ODPC) fined Oppo Kenya KES 5 million (approximately USD 35,000) for processing customer personal data without consent and failing to implement adequate security measures — one of the ODPC's most prominent enforcement actions to date. Under section 63 of the Data Protection Act 2019, the ODPC may impose administrative fines of up to KES 5 million, or in the case of undertakings with annual turnover above KES 5 million, up to 1% of annual turnover, whichever is lower."
+    q: "What penalties apply under Kenya's Data Protection Act?",
+    a: "The Data Protection Commissioner can impose administrative fines of up to KES 5 million or 1% of the previous year's annual turnover, whichever is lower, and has issued fines against businesses since 2023."
   },
   {
-    q: "Is appointment of a Data Protection Officer mandatory in Kenya?",
-    a: "Yes, section 24 of the Data Protection Act 2019 requires every data controller and data processor — irrespective of size — to appoint a Data Protection Officer (DPO) who must be registered with the ODPC. The DPO must have expert knowledge of data protection law and practice, may be a staff member or a contracted service provider, and is statutorily protected from dismissal or penalty for performing their functions. They serve as the contact point with the ODPC and with data subjects exercising their rights."
+    q: "Must organisations register in Kenya?",
+    a: "Yes. Data controllers and processors meeting the thresholds in the Data Protection (Registration of Data Controllers and Data Processors) Regulations, 2021 must register with the Office of the Data Protection Commissioner."
   },
   {
-    q: "What are the data controller registration requirements in Kenya?",
-    a: "Section 18 of the Data Protection Act 2019, operationalised by the Data Protection (General) Regulations 2021, requires data controllers and processors above prescribed thresholds to register with the ODPC. Registration is mandatory for entities with annual turnover above KES 5 million or those processing data above defined volume thresholds, with annual renewal. Operating without registration is an offence carrying fines up to KES 5 million or imprisonment up to 10 years, or both."
-  },
-  {
-    q: "How does Kenya regulate international transfers of personal data?",
-    a: "Section 50 of the Data Protection Act 2019 permits cross-border transfers only where the recipient is subject to a law, binding scheme, or contract providing comparable safeguards, or where the data subject has consented, or under limited exceptions such as contract performance, public interest, or legal claims. The Data Protection (General) Regulations 2021 require controllers to notify the ODPC of recurring transfers and to conduct a Transfer Impact Assessment before transferring data to countries without recognised adequate protection."
+    q: "What are Kenya's breach notification rules?",
+    a: "Controllers must notify the Data Protection Commissioner within 72 hours of becoming aware of a breach that creates a real risk of harm, and inform affected individuals within a reasonable time."
   }
 ],
   'nigeria': [
@@ -1254,308 +1186,240 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'ghana': [
   {
-    q: "What are the maximum penalties under Ghana's Data Protection Act 2012?",
-    a: "Section 145 of the Data Protection Act 2012 (Act 843) imposes a fine of up to 250 penalty units (approximately GHS 3,000) or imprisonment for up to two years, or both, for processing personal data without registration. More serious offences — such as selling personal data, unauthorised disclosure, or breach of security obligations — carry fines up to 5,000 penalty units (approximately GHS 60,000) or imprisonment of up to 10 years. The Data Protection Commission may also impose administrative penalties under its 2023 compliance directives."
+    q: "What is Ghana's data protection law?",
+    a: "The Data Protection Act, 2012 (Act 843), supervised by the Data Protection Commission. A Data Protection Bill, 2025 to replace it has been consulted on but had not been enacted as of 2026."
   },
   {
-    q: "Is appointment of a Data Protection Officer mandatory in Ghana?",
-    a: "Yes, section 28 of the Data Protection Act 2012 requires every data controller and processor — regardless of size or sector — to appoint a personal data protection officer (sometimes called the data protection supervisor), who must be registered with the Data Protection Commission (DPC). The DPO is responsible for ensuring compliance, liaising with the Commission, and serving as the point of contact for data subjects. The DPO can be a staff member or an external consultant, and their contact details must be publicly available."
+    q: "Must data controllers register in Ghana?",
+    a: "Yes. Under section 27 of Act 843, every data controller must register with the Data Protection Commission before processing personal data. The Commission declared 2026 a year of active enforcement."
   },
   {
-    q: "What is the registration requirement for data controllers in Ghana?",
-    a: "Section 18 of the Data Protection Act 2012 requires all data controllers — public, private, and non-profit — to register with the Data Protection Commission before processing personal data. Registration must be renewed annually and the register is public, with categories including data controller type, purpose of processing, and intended recipients. Operating without registration is an offence under section 145 carrying fines up to GHS 3,000 or imprisonment up to two years."
-  },
-  {
-    q: "Does Ghana restrict cross-border transfers of personal data?",
-    a: "Section 98 of the Data Protection Act 2012 prohibits the transfer of personal data outside Ghana unless the recipient country is subject to a law or binding contract that provides an adequate level of protection, or unless one of the exceptions applies (consent, contract performance, public interest, legal claim). The DPC has not yet published an adequacy list, so exporters typically rely on contractual safeguards. The Commission has discretion to prohibit specific transfers where it identifies undue risk to data subjects."
+    q: "What would Ghana's new Data Protection Bill do?",
+    a: "It would repeal Act 843, establish a Data Protection Authority and address AI, automated decision-making, deepfakes and cross-border transfers. Its provisions may change before enactment."
   }
 ],
   'morocco': [
   {
-    q: "What is the status of EU adequacy for Morocco under Law 09-08?",
-    a: "Although Morocco's Law 09-08 (enacted in 2009) is partially modelled on the EU's former Directive 95/46/EC and has been recognised by the European Commission as providing an 'adequate' framework in certain EU-Morocco bilateral instruments, Morocco has not received a standalone GDPR adequacy decision under Article 45. Transfers from the EU to Morocco therefore typically rely on Standard Contractual Clauses, Binding Corporate Rules, or derogations under Article 49 GDPR. The Commission Nationale de Contrôle de la Protection des Données à Caractère Personnel (CNDP) continues to advocate for a full adequacy assessment."
+    q: "What is Morocco's data protection law?",
+    a: "Law No. 09-08 on the protection of individuals with regard to the processing of personal data and its implementing Decree No. 2-09-165, supervised by the CNDP (Commission Nationale de Contrôle de la Protection des Données à Caractère Personnel)."
   },
   {
-    q: "Does Morocco require the appointment of a Data Protection Officer?",
-    a: "Article 23 of Law 09-08 requires every data controller — public or private — to appoint a 'correspondant à la protection des données' (internal correspondent / DPO), who must be approved and registered with the CNDP. The DPO must be of Moroccan nationality or hold a residence permit, must have relevant expertise, and serves as the contact point with the CNDP and data subjects. The CNDP can refuse the appointment of a DPO if it considers the candidate lacks the necessary qualifications."
+    q: "What formalities apply in Morocco?",
+    a: "Most processing requires prior declaration to, or authorisation from, the CNDP."
   },
   {
-    q: "How does Morocco's CNDP authorisation vs declaration system work?",
-    a: "Law 09-08 distinguishes between two compliance regimes: a 'declaration' regime for standard processing (made via the CNDP's online portal before processing begins) and a prior 'authorisation' regime for sensitive processing — including biometric data, genetic data, health data, and certain automated processing for public security. The CNDP issues authorisations following a review that may include consultation with the relevant sectoral regulator, and publishes decisions in the Official Gazette. Processing without the required declaration or authorisation is an offence."
-  },
-  {
-    q: "What are the penalties for violations of Morocco's Law 09-08?",
-    a: "Article 51 of Law 09-08 imposes imprisonment of one month to one year and/or a fine of MAD 2,000–200,000 for offences such as processing without declaration or authorisation, unauthorised disclosure of personal data, or unlawful collection. More serious offences — particularly processing sensitive data without consent — attract penalties at the upper end of the scale. The CNDP can also issue formal warnings, suspend processing operations, and refer cases to the public prosecutor."
+    q: "How are transfers regulated in Morocco?",
+    a: "Transfers are allowed to countries whose legislation is recognised as providing equivalent protection; other transfers generally require CNDP authorisation or a specific exception."
   }
 ],
   'tanzania': [
   {
-    q: "When did Tanzania's Personal Data Protection Act 2022 come into force, and what penalties apply?",
-    a: "The Personal Data Protection Act, 2022 was published in the Government Gazette on 28 April 2023 and most provisions commenced on 1 May 2023, establishing the Personal Data Protection Commission (PDPC). Under section 86, the PDPC may impose administrative fines of up to TZS 5 million or 5% of the data controller's annual turnover for the preceding financial year, whichever is greater. Criminal offences — including unauthorised processing of sensitive data — carry imprisonment of up to seven years or fines up to TZS 5 million, or both."
+    q: "What is Tanzania's data protection law?",
+    a: "The Personal Data Protection Act, 2022, in force since 1 May 2023, with regulations issued in 2023. The Personal Data Protection Commission supervises it."
   },
   {
-    q: "Is appointment of a Data Protection Officer mandatory in Tanzania?",
-    a: "Yes, section 32 of the Personal Data Protection Act 2022 requires every data controller and data processor — public or private — to appoint a Data Protection Officer (DPO) registered with the PDPC. The DPO must possess expert knowledge of data protection law and practice, may be a staff member or external contractor, and is statutorily protected from dismissal or penalty for performing their duties. They serve as the contact point with the Commission and with data subjects exercising their rights."
+    q: "Must controllers register in Tanzania?",
+    a: "Yes. Data controllers and processors must register with the Personal Data Protection Commission."
   },
   {
-    q: "How does Tanzania regulate cross-border transfers of personal data?",
-    a: "Section 26 of the Personal Data Protection Act 2022 prohibits the transfer of personal data outside Tanzania unless the recipient country provides an 'adequate' level of protection — assessed by the PDPC — or unless one of the exceptions applies (consent, contract performance, public interest, legal claim, or vital interests of the data subject). Where the destination country is not on the PDPC's adequacy list, the controller must rely on contractual safeguards approved by the PDPC or seek prior authorisation. Transfers to non-adequate countries without authorisation attract the Act's maximum penalties."
-  },
-  {
-    q: "What are the data subject rights under Tanzania's Personal Data Protection Act 2022?",
-    a: "Part IV of the Act confers a comprehensive set of data subject rights, including the right to be informed, the right of access, the right to rectification, the right to erasure, the right to object to processing (including for direct marketing), and the right not to be subject to a decision based solely on automated processing. Data subjects may lodge complaints with the PDPC, which has authority to investigate, mediate, and impose administrative penalties. Controllers must respond to access requests within 30 days."
+    q: "How are transfers regulated in Tanzania?",
+    a: "Transfers abroad are allowed where the destination has adequate protection or appropriate safeguards are in place, subject to the Act and regulations."
   }
 ],
   'uganda': [
   {
-    q: "What are the maximum penalties under Uganda's Data Protection and Privacy Act 2019?",
-    a: "Section 89 of the Data Protection and Privacy Act 2019 (Act 3 of 2019) provides for fines up to UGX 4.8 million (approximately USD 1,300) or 2% of the data controller's annual gross revenue, whichever is greater, for unauthorised processing or breach of security obligations. Certain offences — including unauthorised disclosure of personal data — also carry imprisonment of up to three years or a fine of UGX 4.8 million, or both. The Personal Data Protection Office (PDPO) can also issue compliance notices and suspension orders."
+    q: "What is Uganda's data protection law?",
+    a: "The Data Protection and Privacy Act, 2019 and the Data Protection and Privacy Regulations, 2021. The Personal Data Protection Office, under the National Information Technology Authority, supervises them."
   },
   {
-    q: "Does Uganda require the appointment of a Data Protection Officer?",
-    a: "Yes, section 12 of the Data Protection and Privacy Act 2019 requires every data controller and data processor to appoint a Data Protection Officer (DPO) registered with the PDPO. The DPO may be a staff member or external contractor, must possess expert knowledge of data protection, and is statutorily protected from dismissal or penalty for performing their duties. They serve as the contact point with the PDPO, data subjects, and other controllers, and must oversee compliance, impact assessments, and breach notifications."
+    q: "Must organisations register in Uganda?",
+    a: "Yes. Data collectors, processors and controllers must register with the Personal Data Protection Office."
   },
   {
-    q: "What is the registration requirement for data controllers in Uganda?",
-    a: "Section 8 of the Data Protection and Privacy Act 2019 requires data controllers and processors to register with the Personal Data Protection Office (PDPO) before processing personal data, with renewal periods determined by the PDPO. Registration categories depend on the volume of data and the sector, and registration details are published in a public register maintained by the PDPO. Operating without registration is an offence under section 89, attracting fines of up to UGX 4.8 million or 2% of annual gross revenue, or imprisonment up to three years."
-  },
-  {
-    q: "How does Uganda regulate cross-border transfers of personal data?",
-    a: "Section 10 of the Data Protection and Privacy Act 2019 prohibits the transfer of personal data outside Uganda unless the recipient country has adequate data protection laws, the data subject has consented, or one of the exceptions applies (contract performance, public interest, legal claim). The PDPO has not yet published an adequacy list, so most exporters rely on contractual safeguards or data subject consent. Unauthorised transfers attract the same penalties as unauthorised processing — up to 2% of annual turnover or imprisonment up to three years."
+    q: "Must breaches be reported in Uganda?",
+    a: "Yes. Controllers must notify the Personal Data Protection Office immediately of unauthorised access or acquisition of personal data."
   }
 ],
   'zambia': [
   {
-    q: "When did Zambia's Data Protection Act No. 3 of 2021 commence, and what penalties apply?",
-    a: "The Data Protection Act No. 3 of 2021 was assented to by President Edgar Lungu on 29 March 2021 and commenced on 1 November 2021, establishing the Data Protection Commission (DPC). Under section 99, criminal offences — including unauthorised processing of sensitive data, breach of security, and unlawful disclosure — carry imprisonment of up to 10 years or a fine of up to ZMW 10 million (approximately USD 380,000), or both. The DPC can also impose administrative fines and issue compliance notices."
+    q: "What is Zambia's data protection law?",
+    a: "The Data Protection Act No. 3 of 2021, which regulates processing, gives data subjects rights and creates an Office of the Data Protection Commissioner."
   },
   {
-    q: "Is appointment of a Data Protection Officer mandatory in Zambia?",
-    a: "Yes, section 24 of the Data Protection Act No. 3 of 2021 requires every data controller and data processor — public or private — to appoint a Data Protection Officer (DPO) registered with the DPC. The DPO must have expert knowledge of data protection, may be a staff member or external contractor, and is statutorily protected from dismissal or penalty for performing their duties. They are responsible for compliance monitoring, breach notification, and serving as the contact point with the Commission and data subjects."
+    q: "Must controllers register in Zambia?",
+    a: "Yes. Data controllers and processors must register with the Data Protection Commissioner."
   },
   {
-    q: "How does Zambia regulate cross-border transfers of personal data?",
-    a: "Section 56 of the Data Protection Act No. 3 of 2021 prohibits the transfer of personal data outside Zambia unless the recipient country provides an 'adequate' level of protection as determined by the DPC, or unless one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the DPC's adequacy list, exporters must rely on contractual safeguards approved by the Commission. Unauthorised cross-border transfers constitute a criminal offence under section 99, attracting fines up to ZMW 10 million or imprisonment up to 10 years."
-  },
-  {
-    q: "What is the breach notification deadline under Zambia's Data Protection Act?",
-    a: "Section 27 of the Act requires data controllers to notify the DPC of any personal data breach within 72 hours of becoming aware of it, and to communicate the breach to affected data subjects without undue delay where it is likely to result in a risk to their rights and freedoms. The notification must include the nature of the breach, the categories and approximate number of data subjects and records concerned, the likely consequences, and the measures taken or proposed. Failure to notify is an offence under section 99."
+    q: "How are transfers regulated in Zambia?",
+    a: "The Act restricts cross-border transfers and allows localisation requirements for certain categories of data; check the Act and current regulations for the conditions."
   }
 ],
   'ethiopia': [
   {
-    q: "When was Ethiopia's Personal Data Protection Proclamation 1321/2024 adopted, and what is its scope?",
-    a: "The Personal Data Protection Proclamation No. 1321/2024 was approved by the House of Peoples' Representatives on 14 May 2024 and published in the Official Gazette, marking Ethiopia's first comprehensive data protection law. The Proclamation applies to all processing of personal data carried out in Ethiopia, and to controllers or processors established outside Ethiopia that process personal data of data subjects located in Ethiopia where the processing relates to offering goods or services or monitoring behaviour. It is modelled on the GDPR, with elements reflecting Ethiopia's continental commitments under the African Union Malabo Convention."
+    q: "What is Ethiopia's data protection law?",
+    a: "The Personal Data Protection Proclamation No. 1321/2024, Ethiopia's first comprehensive data protection law, with the Ethiopian Communications Authority as the supervisory body."
   },
   {
-    q: "Who is the supervisory authority for data protection in Ethiopia?",
-    a: "The Proclamation designates the Ethiopian Communications Authority (ECA) as the supervisory authority responsible for monitoring and enforcing compliance, supported by a dedicated Personal Data Protection Directorate established within the ECA. The ECA's powers include maintaining the public register of data controllers and processors, issuing binding decisions, imposing administrative fines, approving DPO appointments, and authorising cross-border transfers. The ECA also works in cooperation with the National Intelligence and Security Service and the Information Network Security Administration (INSA) on cybersecurity matters."
+    q: "What does the Proclamation require?",
+    a: "A lawful basis for processing, data subject rights, security measures, registration of controllers and processors, and restrictions on cross-border transfers."
   },
   {
-    q: "Does Ethiopia require the appointment of a Data Protection Officer?",
-    a: "Yes, the Proclamation requires data controllers and processors of 'significant importance' — a threshold to be defined by the ECA's implementing regulations — to appoint a Data Protection Officer (DPO). The DPO must have expert knowledge of data protection law, must report to the highest level of management, and may not be dismissed or penalised for performing their duties. Smaller entities are not strictly required to appoint a DPO but must designate a contact person for the ECA and data subjects."
-  },
-  {
-    q: "How does Ethiopia regulate cross-border transfers of personal data?",
-    a: "The Proclamation permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the ECA, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the ECA's adequacy list, exporters must rely on appropriate safeguards — including Standard Contractual Clauses or Binding Corporate Rules — approved by the ECA. Transfers in the public interest require specific authorisation, and unauthorised transfers attract administrative fines and possible criminal prosecution."
+    q: "Is it fully operational?",
+    a: "Implementation depends on directives and the authority's procedures; check current official instruments before relying on specific timelines."
   }
 ],
   'angola': [
   {
-    q: "What penalties apply under Angola's Law 22/11 on Personal Data Protection?",
-    a: "Law 22/11 of 17 June 2011 provides for administrative fines of up to AOA 100 million (approximately USD 110,000) for serious violations by data controllers or processors. Criminal offences — including unauthorised disclosure of personal data and unlawful cross-border transfer — also carry imprisonment of up to two years or fines. The Agência de Proteção de Dados (APD) has authority to issue compliance notices, suspend processing operations, and impose administrative penalties proportionate to the severity of the offence and the controller's turnover."
+    q: "What is Angola's data protection law?",
+    a: "Law No. 22/11 on Personal Data Protection, supervised by the Data Protection Agency (Agência de Protecção de Dados, APD)."
   },
   {
-    q: "Does Angola impose data localisation requirements under Law 22/11?",
-    a: "Yes, Article 9 of Law 22/11 imposes a strict data localisation requirement — personal data of Angolan residents must be stored on servers physically located in Angola, unless the controller obtains prior authorisation from the APD for cross-border storage. The APD grants authorisation only where the recipient country provides an adequate level of protection or where contractual safeguards are in place. This localisation requirement has been a major compliance challenge for international groups operating in Angola, particularly in the banking and telecoms sectors."
+    q: "What formalities apply in Angola?",
+    a: "Processing generally requires notification to, or authorisation from, the APD, and transfers abroad are restricted to countries with adequate protection or authorised cases."
   },
   {
-    q: "Does Angola require the appointment of a Data Protection Officer?",
-    a: "Article 17 of Law 22/11 requires every data controller — public or private — to designate a person responsible for personal data protection (sometimes called the 'encarregado de proteção de dados' or DPO), who must be registered with the APD and serve as the contact point with the regulator and data subjects. The DPO must have appropriate expertise, may be a staff member or external contractor, and is responsible for ensuring compliance, monitoring internal practice, and overseeing breach notification."
-  },
-  {
-    q: "What is the registration requirement for data controllers in Angola?",
-    a: "Article 16 of Law 22/11 requires data controllers to register their processing operations with the APD's National Register of Personal Data Processing before processing begins, unless an exemption applies. Registration covers the controller's identity, the purposes of processing, the categories of data subjects and personal data, the recipients, and the intended cross-border transfers. The register is public and the APD can refuse registration where it identifies that processing would violate the law."
+    q: "Are there penalties?",
+    a: "Yes. The law provides administrative fines and criminal penalties for violations."
   }
 ],
   'benin': [
   {
-    q: "What is the Benin Digital Code 2017 and how does it regulate data protection?",
-    a: "The Digital Code (Act No. 2017-20 of 26 April 2017) consolidates Benin's data protection framework into a single law, replacing the former 2004 data protection regime. The Code is modelled on the GDPR and EU's Convention 108, and covers electronic communications, cybersecurity, e-commerce, and personal data protection. It established the Agence de Protection des Données Personnelles (APDP) as the supervisory authority, with broad powers to authorise processing, conduct investigations, and impose administrative penalties."
+    q: "What is Benin's data protection law?",
+    a: "Book V of the Digital Code (Law No. 2017-20, as amended in 2020), supervised by the Personal Data Protection Authority (APDP)."
   },
   {
-    q: "What are the penalties under Benin's Digital Code 2017?",
-    a: "The Digital Code imposes administrative fines of up to XOF 100 million (approximately USD 165,000) for serious violations by data controllers or processors. Criminal offences — including unauthorised processing, unlawful disclosure, and breach of security — also carry imprisonment of one to five years and fines of XOF 1–10 million. The APDP can issue compliance notices, suspend processing operations, and impose both administrative and disciplinary sanctions on the controller's representatives."
+    q: "What formalities apply in Benin?",
+    a: "Many processing operations require declaration to, or authorisation from, the APDP, and transfers abroad are restricted."
   },
   {
-    q: "Does Benin require the appointment of a Data Protection Officer?",
-    a: "Yes, the Digital Code requires every data controller — public or private — to appoint a Data Protection Officer (DPO), known in French as the 'correspondant à la protection des données', who must be registered with the APDP. The DPO must have appropriate expertise, may be a staff member or external contractor, and serves as the contact point with the APDP and data subjects. They are responsible for ensuring compliance, monitoring internal practice, conducting impact assessments, and overseeing breach notification."
-  },
-  {
-    q: "How does Benin regulate cross-border transfers of personal data?",
-    a: "The Digital Code permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the APDP, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the APDP's adequacy list, exporters must rely on contractual safeguards approved by the APDP — typically Standard Contractual Clauses based on EU models. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
+    q: "Are there penalties?",
+    a: "Yes. The APDP can impose sanctions and the Digital Code provides criminal penalties."
   }
 ],
   'burkina-faso': [
   {
-    q: "What is Burkina Faso's Law 001-2021/AN and how does it update the previous 2004 framework?",
-    a: "Law 001-2021/AN on the Protection of Personal Data was adopted on 26 January 2021 and published in the Official Gazette on 1 March 2021, replacing the 2004 Law 010-2004/AN. The 2021 law modernises Burkina Faso's regime by aligning with the GDPR, expanding data subject rights, introducing breach notification obligations, and strengthening the powers of the Commission de l'Informatique et des Libertés (CIL). It also incorporates the African Union's Malabo Convention principles and updates rules on cross-border transfers, automated decision-making, and direct marketing."
+    q: "What is Burkina Faso's data protection law?",
+    a: "Law No. 001-2021/AN on the protection of persons with regard to the processing of personal data, supervised by the Commission on Information Technology and Civil Liberties (CIL)."
   },
   {
-    q: "What are the penalties under Burkina Faso's Law 001-2021/AN?",
-    a: "Article 156 of Law 001-2021/AN provides for administrative fines of up to XOF 100 million (approximately USD 165,000) for serious violations, with criminal penalties including imprisonment of one to five years and fines of XOF 1–10 million for offences such as unauthorised processing, unlawful disclosure, and breach of security. The CIL can also issue compliance notices, suspend processing operations, and impose both administrative and disciplinary sanctions on the controller's representatives."
+    q: "What does the law require?",
+    a: "Lawful and fair processing, prior formalities with the CIL for many operations, data subject rights and security obligations."
   },
   {
-    q: "Does Burkina Faso require the appointment of a Data Protection Officer?",
-    a: "Article 49 of Law 001-2021/AN requires every data controller — public or private — to appoint a Data Protection Officer (DPO), referred to as the 'correspondant à la protection des données personnelles', who must be registered with the CIL. The DPO must have appropriate expertise, may be a staff member or external contractor, and serves as the contact point with the CIL and data subjects. They are responsible for ensuring compliance, monitoring internal practice, conducting impact assessments, and overseeing breach notification."
-  },
-  {
-    q: "What is the role of Burkina Faso's CIL?",
-    a: "The Commission de l'Informatique et des Libertés (CIL), restructured under the 2021 law, is the supervisory authority responsible for monitoring compliance, authorising processing operations (particularly for sensitive data), maintaining the public register of controllers, and imposing administrative fines. The CIL also has investigative powers, can issue compliance notices, and may refer criminal cases to the public prosecutor. It works with sectoral regulators — including the Telecommunications and Postal Regulator (ARCEP) — and represents Burkina Faso in regional data protection cooperation."
+    q: "Are transfers restricted?",
+    a: "Yes. Transfers abroad are subject to conditions set by the law and the CIL."
   }
 ],
   'cameroon': [
   {
-    q: "What is Cameroon's Law 2024/017 and when was it enacted?",
-    a: "Law No. 2024/017 of 26 December 2024 on the Protection of Personal Data was enacted in December 2024, replacing the 2010 framework (Law 2010/012). The 2024 law modernises Cameroon's regime by aligning with the GDPR and the African Union Malabo Convention, expanding data subject rights, introducing mandatory breach notification, and establishing the National Commission for the Protection of Personal Data (CNILP) as the supervisory authority. Implementation regulations are being developed throughout 2025."
+    q: "What is Cameroon's data protection law?",
+    a: "Law No. 2024/017 of 23 December 2024 on personal data protection, Cameroon's first comprehensive law, which provides for a personal data protection authority and a transition period for compliance."
   },
   {
-    q: "What are the penalties under Cameroon's Law 2024/017?",
-    a: "Law 2024/017 provides for administrative fines imposed by the CNILP of up to XAF 100 million (approximately USD 165,000) for serious violations, and criminal penalties including imprisonment of one to five years and fines of XAF 1–10 million for offences such as unauthorised processing, unlawful disclosure of personal data, and breach of security obligations. The CNILP can also issue compliance notices, suspend processing operations, and refer cases to the public prosecutor."
+    q: "Is the law fully operational?",
+    a: "Implementation depends on implementing texts and the establishment of the authority; verify the latest status before treating the framework as fully operational."
   },
   {
-    q: "Does Cameroon require the appointment of a Data Protection Officer?",
-    a: "Law 2024/017 requires every data controller — public or private — to appoint a Data Protection Officer (DPO), referred to in French as the 'délégué à la protection des données', who must be registered with the CNILP. The DPO must have appropriate expertise, may be a staff member or external contractor, and serves as the contact point with the Commission and data subjects. They are responsible for ensuring compliance, monitoring internal practice, conducting impact assessments, and overseeing breach notification."
-  },
-  {
-    q: "How does Cameroon regulate cross-border transfers of personal data under Law 2024/017?",
-    a: "Law 2024/017 permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the CNILP, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the CNILP's adequacy list, exporters must rely on contractual safeguards — typically Standard Contractual Clauses based on EU models — approved by the Commission. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
+    q: "What obligations does the law introduce?",
+    a: "Principles for lawful processing, data subject rights, security and breach obligations, and restrictions on cross-border transfers."
   }
 ],
   'senegal': [
   {
-    q: "What are the penalties under Senegal's Law 2008-12 on Data Protection?",
-    a: "Law 2008-12 of 25 January 2008 imposes criminal penalties — including imprisonment of one month to five years and fines of XOF 100,000–10 million (approximately USD 165–16,500) — for offences such as unauthorised processing, unlawful disclosure of personal data, and breach of security obligations. The Commission des Données Personnelles (CDP) can also issue compliance notices, suspend processing operations, and impose administrative fines. The law was supplemented in 2016 by Decree 2016-973 which established the CDP as a fully functioning independent authority."
+    q: "What is Senegal's data protection law?",
+    a: "Law No. 2008-12 on the protection of personal data, supervised by the Commission for the Protection of Personal Data (CDP). A reform bill has been under preparation."
   },
   {
-    q: "Does Senegal require the appointment of a Data Protection Officer?",
-    a: "Article 28 of Law 2008-12 requires every data controller — public or private — to appoint a 'correspondant à la protection des données' (DPO), who must be registered with the CDP. The DPO must have appropriate expertise, may be a staff member or external contractor, and serves as the contact point with the Commission and data subjects. They are responsible for ensuring compliance, monitoring internal practice, conducting impact assessments, and overseeing breach notification."
+    q: "What formalities apply in Senegal?",
+    a: "Most processing requires declaration to, or authorisation from, the CDP."
   },
   {
-    q: "How does Senegal regulate cross-border transfers of personal data?",
-    a: "Article 50 of Law 2008-12 permits cross-border transfers of personal data only where the recipient country provides an 'adequate' level of protection as determined by the CDP, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the CDP's adequacy list, exporters must rely on contractual safeguards approved by the Commission. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
-  },
-  {
-    q: "What is the role of Senegal's CDP?",
-    a: "The Commission des Données Personnelles (CDP), established by Decree 2016-973 of 30 November 2016, is the supervisory authority responsible for monitoring compliance, authorising processing operations (particularly for sensitive data), maintaining the public register of controllers, and imposing administrative fines. The CDP has investigative powers, can issue compliance notices, and may refer criminal cases to the public prosecutor. It also represents Senegal in regional cooperation through the Network of African Data Protection Authorities (RAIPDC)."
+    q: "How are transfers regulated?",
+    a: "Transfers outside Senegal are allowed only to countries with adequate protection or with CDP authorisation."
   }
 ],
   'cote-divoire': [
   {
-    q: "What is Côte d'Ivoire's Law 2013-450 and which regulator supervises it?",
-    a: "Law 2013-450 of 19 December 2013 on the Protection of Personal Data is the principal data protection statute, modelled on the EU's Directive 95/46/EC and the OECD Privacy Guidelines. The supervisory authority is the Personal Data Protection Authority — operating within the broader Telecommunications and ICT Regulatory Authority (ARTCI) — through a dedicated Personal Data Protection Committee (Comité d'Experts pour la Protection des Données, CE-PD). The CE-PD has authority to authorise processing, conduct investigations, and impose administrative penalties."
+    q: "What is Côte d'Ivoire's data protection law?",
+    a: "Law No. 2013-450 on the protection of personal data, under which the Telecommunications/ICT Regulatory Authority (ARTCI) acts as the protection authority."
   },
   {
-    q: "What are the penalties under Côte d'Ivoire's Law 2013-450?",
-    a: "Law 2013-450 imposes administrative fines of up to XOF 100 million (approximately USD 165,000) for serious violations, alongside criminal penalties including imprisonment of one to five years and fines of XOF 1–10 million for offences such as unauthorised processing, unlawful disclosure, and breach of security obligations. The ARTCI/CE-PD can also issue compliance notices, suspend processing operations, and refer cases to the public prosecutor."
+    q: "What formalities apply?",
+    a: "Processing generally requires prior declaration to, or authorisation from, ARTCI."
   },
   {
-    q: "Does Côte d'Ivoire require the appointment of a Data Protection Officer?",
-    a: "Article 31 of Law 2013-450 requires every data controller — public or private — to appoint a 'correspondant à la protection des données' (DPO), who must be registered with the CE-PD. The DPO must have appropriate expertise, may be a staff member or external contractor, and serves as the contact point with the Authority and data subjects. They are responsible for ensuring compliance, monitoring internal practice, conducting impact assessments, and overseeing breach notification."
-  },
-  {
-    q: "How does Côte d'Ivoire regulate cross-border transfers of personal data?",
-    a: "Article 78 of Law 2013-450 permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the CE-PD, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the CE-PD's adequacy list, exporters must rely on contractual safeguards approved by the Authority — typically Standard Contractual Clauses based on EU models. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
+    q: "How are transfers regulated?",
+    a: "Transfers abroad are allowed only to countries with adequate protection, subject to ARTCI authorisation."
   }
 ],
   'tunisia': [
   {
-    q: "What changes did Tunisia's 2024 reform introduce to the 2004 data protection framework?",
-    a: "Organic Act 2024-54 of 23 September 2024 substantially amended the original Organic Act 2004-63 of 27 July 2004 on the Protection of Personal Data, aligning Tunisian law more closely with the GDPR. The 2024 reform expanded data subject rights (including the right to portability and to object to automated decision-making), introduced mandatory breach notification within 72 hours, strengthened the powers of the Instance Nationale de Protection des Données Personnelles (INPDP), and added specific rules on cross-border transfers, sensitive data, and children's data."
+    q: "What is Tunisia's data protection law?",
+    a: "Organic Act No. 2004-63 on the protection of personal data, supervised by the National Authority for the Protection of Personal Data (INPDP). Tunisia acceded to Council of Europe Convention 108 in 2017."
   },
   {
-    q: "What are the penalties under Tunisia's data protection law?",
-    a: "The reformed Organic Act imposes administrative fines of up to TND 1 million (approximately USD 320,000) for serious violations, alongside criminal penalties including imprisonment of one to five years and fines of TND 1,000–50,000 for offences such as unauthorised processing, unlawful disclosure, and breach of security. The INPDP can also issue compliance notices, suspend processing operations, and impose both administrative and disciplinary sanctions on the controller's representatives."
+    q: "What formalities apply in Tunisia?",
+    a: "Processing generally requires prior declaration to the INPDP, and some processing needs authorisation."
   },
   {
-    q: "Does Tunisia require the appointment of a Data Protection Officer?",
-    a: "Yes, the reformed Organic Act requires every data controller — public or private — to appoint a 'délégué à la protection des données' (DPO), who must be registered with the INPDP. The DPO must have appropriate expertise, may be a staff member or external contractor, and serves as the contact point with the Authority and data subjects. They are responsible for ensuring compliance, monitoring internal practice, conducting impact assessments, and overseeing breach notification."
-  },
-  {
-    q: "How does Tunisia regulate cross-border transfers of personal data?",
-    a: "The reformed Organic Act permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the INPDP, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the INPDP's adequacy list, exporters must rely on contractual safeguards approved by the Authority — typically Standard Contractual Clauses based on EU models. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
+    q: "How are transfers regulated?",
+    a: "Transfers abroad require INPDP authorisation and are prohibited where they could endanger public security or Tunisia's vital interests."
   }
 ],
   'botswana': [
   {
-    q: "What is Botswana's Data Protection Act 2024 and how does it differ from the previous 2018 law?",
-    a: "The Data Protection Act 2024 was assented to by President Mokgweetsi Masisi in February 2024, replacing the Data Protection Act 2018 (which had not yet entered into force). The 2024 Act modernises Botswana's framework by aligning with the GDPR, the African Union Malabo Convention, and the SADC Model Law on Data Protection. It establishes the Information and Data Protection Commission (IDPC) as the supervisory authority with broader enforcement powers and introduces mandatory breach notification, expanded data subject rights, and explicit rules on cross-border transfers."
+    q: "What is Botswana's data protection law?",
+    a: "The Data Protection Act, 2024, which replaced the 2018 Act and modernised Botswana's framework. The Information and Data Protection Commission supervises it."
   },
   {
-    q: "What are the penalties under Botswana's Data Protection Act 2024?",
-    a: "The 2024 Act imposes administrative fines of up to BWP 1 million (approximately USD 75,000) for serious violations, alongside criminal penalties including imprisonment of up to five years or fines of up to BWP 1 million for offences such as unauthorised processing, unlawful disclosure, and breach of security. The IDPC can also issue compliance notices, suspend processing operations, and impose both administrative and disciplinary sanctions on the controller's representatives."
+    q: "What does the 2024 Act require?",
+    a: "GDPR-style principles, data subject rights, DPO and breach notification requirements, and conditions for cross-border transfers. Check commencement notices and regulations for operational details."
   },
   {
-    q: "Does Botswana require the appointment of a Data Protection Officer?",
-    a: "Yes, the 2024 Act requires every data controller — public or private — to appoint a Data Protection Officer (DPO), who must be registered with the IDPC. The DPO must have expert knowledge of data protection law and practice, may be a staff member or external contractor, and is statutorily protected from dismissal or penalty for performing their duties. They serve as the contact point with the Commission and with data subjects exercising their rights."
-  },
-  {
-    q: "How does Botswana regulate cross-border transfers of personal data?",
-    a: "The 2024 Act permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the IDPC, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the IDPC's adequacy list, exporters must rely on contractual safeguards approved by the Commission. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
+    q: "Who is the regulator?",
+    a: "The Information and Data Protection Commission (IDPC)."
   }
 ],
   'zimbabwe': [
   {
-    q: "What is Zimbabwe's Cyber and Data Protection Act 2021, and how does it combine cyber and data protection?",
-    a: "The Cyber and Data Protection Act 2021 (Act 12 of 2021) was assented to by President Mnangagwa on 1 December 2021 and commenced in 2022, combining cybersecurity regulation and data protection in a single statute. The Act designates the Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ) as the data protection authority, with responsibility for monitoring compliance, authorising processing, and imposing administrative penalties. It is modelled on the GDPR and the African Union Malabo Convention, and includes provisions on cybercrime, electronic communications, and digital evidence."
+    q: "What is Zimbabwe's data protection law?",
+    a: "The Cyber and Data Protection Act [Chapter 12:07] of 2021, under which the Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ) is the data protection authority."
   },
   {
-    q: "What are the penalties under Zimbabwe's Cyber and Data Protection Act 2021?",
-    a: "Section 19 of the Act imposes administrative fines of up to USD 5,000 (Zimbabwe uses multi-currency regime) or imprisonment of up to 10 years, or both, for offences such as unauthorised processing of personal data, unlawful disclosure, and breach of security. The Act also criminalises specific cyber-related offences — including unauthorised access, data interference, and computer-related fraud — with maximum sentences of 10–35 years' imprisonment. POTRAZ can also issue compliance notices, suspend processing, and impose additional administrative penalties."
+    q: "Must controllers be licensed in Zimbabwe?",
+    a: "Yes. Regulations issued in 2024 require data controllers to obtain a licence from POTRAZ and to appoint a data protection officer."
   },
   {
-    q: "Does Zimbabwe require the appointment of a Data Protection Officer?",
-    a: "Yes, section 12 of the Act requires every data controller — public or private — to appoint a Data Protection Officer (DPO), who must be registered with POTRAZ. The DPO must have expert knowledge of data protection, may be a staff member or external contractor, and is statutorily protected from dismissal or penalty for performing their duties. They serve as the contact point with POTRAZ, data subjects, and other controllers, and must oversee compliance, impact assessments, and breach notifications."
-  },
-  {
-    q: "How does Zimbabwe regulate cross-border transfers of personal data?",
-    a: "Section 16 of the Act permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by POTRAZ, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the POTRAZ adequacy list, exporters must rely on contractual safeguards approved by the Authority. Unauthorised cross-border transfers constitute a criminal offence under section 19, attracting fines or imprisonment up to 10 years."
+    q: "How are transfers regulated?",
+    a: "Transfers abroad are allowed only to countries with adequate protection or with authorisation, under the Act's conditions."
   }
 ],
   'seychelles': [
   {
-    q: "What is Seychelles' Data Protection Act 2023 and when did it commence?",
-    a: "The Data Protection Act 2023 was enacted on 28 July 2023, replacing the earlier Data Protection Act 2003 and aligning Seychelles' regime with the GDPR and the African Union Malabo Convention. The Act modernises the framework by expanding data subject rights (including rights of access, rectification, erasure, portability, and objection to automated decision-making), introducing mandatory breach notification, and strengthening the powers of the Information Commissioner as the supervisory authority. Implementation commenced in phases throughout 2024."
+    q: "What is Seychelles' data protection law?",
+    a: "The Data Protection Act, 2023, which replaced the 2003 Act and aligns Seychelles more closely with modern standards."
   },
   {
-    q: "What are the penalties under Seychelles' Data Protection Act 2023?",
-    a: "The 2023 Act imposes administrative fines of up to SCR 1 million (approximately USD 75,000) for serious violations by data controllers or processors. Criminal offences — including unauthorised processing, unlawful disclosure, and breach of security — also carry imprisonment of up to five years and fines of up to SCR 500,000. The Information Commissioner can issue compliance notices, suspend processing operations, and impose both administrative and disciplinary sanctions on the controller's representatives."
+    q: "Who supervises it?",
+    a: "The Act provides for an Information Commission to supervise data protection; check commencement notices and the current designation before relying on specific requirements."
   },
   {
-    q: "Does Seychelles require the appointment of a Data Protection Officer?",
-    a: "Yes, the 2023 Act requires every data controller — public or private — to appoint a Data Protection Officer (DPO), who must be registered with the Information Commissioner. The DPO must have expert knowledge of data protection law and practice, may be a staff member or external contractor, and is statutorily protected from dismissal or penalty for performing their duties. They serve as the contact point with the Commissioner and with data subjects exercising their rights."
-  },
-  {
-    q: "How does Seychelles regulate cross-border transfers of personal data?",
-    a: "The 2023 Act permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the Information Commissioner, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). Where the destination is not on the Commissioner's adequacy list, exporters must rely on contractual safeguards approved by the Authority. Transfers in the public interest require specific authorisation, and unauthorised transfers attract both administrative fines and criminal penalties."
+    q: "What does the 2023 Act require?",
+    a: "Lawful processing principles, data subject rights, security and breach obligations, and conditions for transfers abroad."
   }
 ],
   'mauritius': [
   {
-    q: "Does Mauritius have EU adequacy, and what is the legal basis for it?",
-    a: "Yes — the European Commission adopted an adequacy decision for Mauritius on 12 December 2018 under Article 45 of the GDPR, recognising the Data Protection Act 2017 (Act 25 of 2017) as providing an essentially equivalent level of personal data protection to the EU. The adequacy decision permits personal data transfers from the EU/EEA to Mauritius without additional contractual safeguards. Mauritius is one of only a few African jurisdictions with full GDPR adequacy, alongside the United Kingdom, and is reviewed periodically by the European Commission."
+    q: "What is Mauritius' data protection law?",
+    a: "The Data Protection Act 2017, closely aligned with the GDPR and supervised by the Data Protection Office. Mauritius is a party to Council of Europe Convention 108+."
   },
   {
-    q: "What are the penalties under Mauritius' Data Protection Act 2017?",
-    a: "Section 45 of the Data Protection Act 2017 provides for administrative fines of up to MUR 1 million (approximately USD 22,000) for serious violations by data controllers or processors. Criminal offences — including unauthorised processing, unlawful disclosure, and breach of security — also carry imprisonment of up to five years. The Data Protection Commissioner (DPC) can also issue compliance notices, suspend processing operations, and impose both administrative and disciplinary sanctions on the controller's representatives."
+    q: "Must controllers register in Mauritius?",
+    a: "Yes. Controllers and processors must register with the Data Protection Commissioner and renew registration periodically."
   },
   {
-    q: "Does Mauritius require the appointment of a Data Protection Officer?",
-    a: "Yes, section 22 of the Data Protection Act 2017 requires every data controller — public or private — to appoint a Data Protection Officer (DPO), who must be registered with the Data Protection Office (DPO). The DPO must have expert knowledge of data protection law and practice, may be a staff member or external contractor, and is statutorily protected from dismissal or penalty for performing their duties. They serve as the contact point with the DPC and with data subjects exercising their rights."
-  },
-  {
-    q: "How does Mauritius regulate cross-border transfers of personal data?",
-    a: "Section 41 of the Data Protection Act 2017 permits cross-border transfers only where the recipient country provides an 'adequate' level of protection as determined by the DPC, or where one of the exceptions applies (consent, contract performance, public interest, legal claim). The DPC maintains an adequacy list, and Mauritius itself benefits from EU adequacy — which simplifies transfers in both directions. Where the destination is not adequate, exporters must rely on contractual safeguards approved by the Commissioner."
+    q: "What are the breach notification rules?",
+    a: "Controllers must notify the Data Protection Commissioner of a personal data breach without undue delay and, where feasible, within 72 hours, and inform data subjects where the risk is high."
   }
 ],
 
@@ -1564,56 +1428,48 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   // =========================================================
   'australia': [
   {
-    q: "What are the 13 Australian Privacy Principles (APPs) and which entities must comply with them?",
-    a: "The 13 Australian Privacy Principles (APPs), set out in Schedule 1 of the Privacy Act 1988 (Cth), commenced on 12 March 2014 and replaced the earlier National Privacy Principles and Information Privacy Principles. The APPs govern the collection, use, disclosure, storage, and cross-border transfer of personal information by APP entities — including most private sector organisations with annual turnover above AUD 3 million, all Commonwealth government agencies, and certain smaller entities (e.g., health service providers, traders in personal information). The Office of the Australian Information Commissioner (OAIC) enforces the APPs."
+    q: "What penalties apply under Australia's Privacy Act?",
+    a: "For serious or repeated interferences with privacy, a body corporate can face a civil penalty of up to the greater of A$50 million, three times the benefit obtained, or 30% of adjusted turnover. The 2024 reforms added lower-tier penalties and infringement notices."
   },
   {
-    q: "What is the Notifiable Data Breaches (NDB) scheme in Australia?",
-    a: "The NDB scheme under Part IIIC of the Privacy Act 1988 commenced on 22 February 2018 and requires APP entities to notify the OAIC and affected individuals of 'eligible data breaches' — those likely to result in serious harm to individuals whose personal information is involved. Entities must notify as soon as practicable after becoming aware of an eligible breach, normally within 30 days of forming a suspicion. Failure to notify is an 'interference with privacy' attracting civil penalties of up to AUD 50 million per breach for serious or repeated interferences."
+    q: "What are the Notifiable Data Breaches rules?",
+    a: "Since February 2018, entities covered by the Privacy Act must notify the OAIC and affected individuals of eligible data breaches likely to result in serious harm, after a reasonable and expeditious assessment (usually within 30 days)."
   },
   {
-    q: "What changes did the Privacy and Other Legislation Amendment Act 2024 introduce?",
-    a: "The Privacy and Other Legislation Amendment Act 2024 (passed in November 2024) introduces a statutory tort for serious invasions of privacy — commencing no later than 10 June 2026 — allowing individuals to sue for actionable invasions such as misuse or unauthorised disclosure of private information. The 2024 reforms also strengthened the OAIC's powers to investigate and enforce, introduced a Children's Online Privacy Code (binding on social media and other online services targeting children), created new criminal offences for malicious doxxing, and restricted foreign disclosure of personal information deemed contrary to public interest."
+    q: "What did the 2024 Privacy Act reforms change?",
+    a: "They created a statutory tort for serious invasions of privacy (in force from 10 June 2025), new civil penalty tiers, OAIC powers, a Children's Online Privacy Code process and transparency requirements for automated decisions applying from December 2026."
   },
   {
-    q: "What are the maximum civil penalties for serious or repeated privacy breaches in Australia?",
-    a: "Following the Privacy Legislation Amendment (Enforcement and Other Measures) Act 2022 (commenced 17 December 2022), the maximum civil penalty for serious or repeated interferences with privacy is the greater of AUD 50 million, 30% of the entity's adjusted turnover during the breach period, or three times the benefit obtained from the conduct. Prior to these amendments, the maximum was AUD 2.22 million. The OAIC has used these expanded powers in actions against Optus (2022 data breach) and Medibank (2022 data breach), although the latter matter was also the subject of separate regulatory action."
+    q: "Does the Privacy Act apply to small businesses?",
+    a: "Generally not. Most businesses with annual turnover of A$3 million or less are exempt, unless they fall into specific categories such as health service providers or traders in personal information."
   }
 ],
   'new-zealand': [
   {
-    q: "What are the 13 Information Privacy Principles (IPPs) under New Zealand's Privacy Act 2020?",
-    a: "The Privacy Act 2020 (which commenced 1 December 2020, replacing the Privacy Act 1993) sets out 13 Information Privacy Principles (IPPs) governing the collection, use, disclosure, storage, and cross-border transfer of personal information. IPPs 1–4 govern collection, IPPs 5–8 govern storage and access, IPPs 9–10 govern use, IPPs 11–12 govern disclosure (including cross-border disclosure), and IPP 13 governs unique identifiers. The Office of the Privacy Commissioner (OPC) enforces the IPPs and may issue compliance notices binding on agencies."
+    q: "What is New Zealand's privacy law?",
+    a: "The Privacy Act 2020, in force since 1 December 2020, with information privacy principles enforced by the Office of the Privacy Commissioner. New Zealand has EU adequacy."
   },
   {
-    q: "How does New Zealand's IPP 12 regulate cross-border disclosures?",
-    a: "IPP 12 — unique to the Privacy Act 2020 — requires that, before an agency discloses personal information to a person or entity in another country, it must take 'reasonable steps' to ensure the recipient is subject to comparable privacy protections, or obtain the individual's authorisation, or otherwise satisfy one of the limited exceptions. This replaced the previous regime where the disclosing agency was deemed to hold the information and remained liable. IPP 12 is particularly significant for cloud service arrangements and offshore business process outsourcing."
+    q: "What is IPP 3A?",
+    a: "The Privacy Amendment Act 2025 added Information Privacy Principle 3A, in force since 1 May 2026, requiring agencies that collect personal information indirectly to notify the individual, subject to exceptions."
   },
   {
-    q: "What is New Zealand's mandatory breach notification scheme?",
-    a: "Part 6 of the Privacy Act 2020 introduced a mandatory breach notification scheme — requiring agencies to notify the OPC and affected individuals of any privacy breach that has caused or is likely to cause 'serious harm' as soon as practicable after becoming aware of the breach. Failure to notify a notifiable privacy breach is an infringement offence carrying a fine of up to NZD 10,000 for individuals. The OPC has published detailed guidance on assessing 'serious harm' and the notification threshold, with particular focus on breaches involving sensitive data such as health, financial, and biometric information."
-  },
-  {
-    q: "Does New Zealand require agencies to appoint a Privacy Officer?",
-    a: "Yes — section 203 of the Privacy Act 2020 requires every 'agency' (a broad term covering public and private sector organisations) to have at least one Privacy Officer responsible for ensuring the agency's compliance with the Act. The Privacy Officer handles data subject access requests, manages breach notifications, liaises with the OPC, and develops internal privacy policies. Unlike the GDPR's DPO role, the New Zealand Privacy Officer need not be independent of the agency's operational structure, but they must be identifiable and contactable."
+    q: "What are New Zealand's breach notification rules?",
+    a: "Agencies must notify the Privacy Commissioner and affected individuals as soon as practicable after becoming aware of a notifiable privacy breach — one that has caused, or is likely to cause, serious harm. Failure to notify is an offence with a fine of up to NZ$10,000."
   }
 ],
   'papua-new-guinea': [
   {
-    q: "Does Papua New Guinea currently have a dedicated data protection law?",
-    a: "No — Papua New Guinea does not yet have a dedicated data protection statute. The Data Protection Bill, drafted with assistance from international partners, has been in development since 2018 and is expected to be tabled in Parliament in 2025, though no firm date has been announced. In the absence of a specific law, privacy protection relies on Section 49 of the National Constitution (right to privacy of person and property), common law, the Cybercrime Code Act 2016, and sector-specific rules such as those issued by the Bank of Papua New Guinea and the National Information and Communications Technology Authority (NICTA)."
+    q: "Does Papua New Guinea have a data protection law?",
+    a: "Not a comprehensive one. Data protection proposals have been developed as part of the country's digital government agenda, but a general data protection law had not been enacted as of 2026."
   },
   {
-    q: "What is the expected approach of PNG's draft Data Protection Bill?",
-    a: "Based on the consultation drafts circulated in 2022 and 2023, the Data Protection Bill is expected to follow a GDPR-influenced model with provisions on lawful processing, consent, data subject rights (access, rectification, erasure, objection), mandatory breach notification, and cross-border transfer safeguards. The Bill is expected to establish a supervisory authority — likely within NICTA or as a standalone body — and to provide for administrative fines. Implementation is likely to involve a phased commencement period to allow public and private sector entities time to build compliance capacity."
+    q: "Which rules apply to personal data in Papua New Guinea?",
+    a: "Constitutional privacy protections, sector rules and contractual obligations, along with digital government legislation governing public-sector data."
   },
   {
-    q: "What privacy protections currently apply in Papua New Guinea pending enactment of the Bill?",
-    a: "Pending the Data Protection Bill's enactment, privacy protections in PNG are fragmented. Section 49 of the National Constitution guarantees the right to privacy of person, home, and property. The Cybercrime Code Act 2016 criminalises unauthorised access, data interference, and certain forms of misuse of personal information. Sector-specific rules — including NICTA's consumer protection regulations and the Bank of PNG's prudential guidelines on customer information — impose data security obligations on telecommunications providers and financial institutions. Common law actions for breach of confidence also remain available."
-  },
-  {
-    q: "How should organisations operating in PNG prepare for the anticipated Data Protection Act?",
-    a: "Organisations operating in PNG should anticipate a GDPR-influenced regime and begin building compliance capacity — including data mapping, privacy policies, consent mechanisms, breach response procedures, and appointment of a designated privacy contact. Particular attention should be paid to sectoral rules already in force (telecoms, banking, health) and to the Cybercrime Code Act 2016's criminal penalties for unauthorised data access. Engaging with NICTA and monitoring the Department of Information and Communications Technology's consultations on the Bill is advisable, as the final framework may include phased timelines for compliance."
+    q: "What should organisations do?",
+    a: "Apply recognised good practice — consent, security, purpose limitation — and monitor legislative developments."
   }
 ],
 
