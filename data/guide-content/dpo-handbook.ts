@@ -2,8 +2,16 @@
 import type { GuideContent } from "./types";
 import { SRC } from "./sources";
 import { cite, callout, table, checklist, readTimeOf } from "./html";
+import { DPO_PART_2 } from "./dpo-handbook-part2";
+import { DPO_PART_3 } from "./dpo-handbook-part3";
+import { DPO_PART_4 } from "./dpo-handbook-part4";
+import { DPO_PART_5 } from "./dpo-handbook-part5";
+import { DPO_PART_6 } from "./dpo-handbook-part6";
+import { DPO_PART_7 } from "./dpo-handbook-part7";
+import { DPO_PART_8 } from "./dpo-handbook-part8";
 
-// Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 GDPR · 4 WP243 DPO guidelines
+// Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 GDPR · 4 WP243 DPO guidelines · 5 CJEU X-FAB · 6 DPO rulings commentary
+// 7 EDPB CEF 2023 report · 8 Proximus decision · 9 RoD Order 2026 · 10 PIB on DPDP Rules · 11 DPBI portal · 12 CERT-In
 
 const content = `
 <p class="lg-lead">The Data Protection Officer (DPO) is the person who turns privacy law into day-to-day practice — advising leadership, guiding product teams, handling grievances and dealing with the regulator. India's Digital Personal Data Protection Act, 2023 (DPDPA) makes the role mandatory for Significant Data Fiduciaries, and the EU GDPR requires it in specified cases. This handbook covers who must appoint a DPO, the legal requirements, what the job involves, the toolkit and metrics a good DPO uses, and an annual calendar you can adopt.</p>
@@ -119,6 +127,14 @@ ${table(
 )}
 <p class="lg-source-note">Log retention requirement from Rule 6 of the DPDP Rules.${cite(2)}</p>
 
+${DPO_PART_2}
+${DPO_PART_3}
+${DPO_PART_4}
+${DPO_PART_5}
+${DPO_PART_6}
+${DPO_PART_7}
+${DPO_PART_8}
+
 <h2 id="checklist">DPO appointment checklist</h2>
 ${checklist([
   "Decide whether a DPO is legally required (SDF status, GDPR Article 37) or a contact person is enough.",
@@ -134,12 +150,12 @@ ${checklist([
 
 export const dpoHandbook: GuideContent = {
   metaDescription:
-    "DPO handbook for India and the EU: who must appoint a DPO, DPDPA section 10 rules, GDPR Articles 37–39, duties, KPIs and an annual plan.",
+    "DPO handbook: DPDP Act and Rules workbook, enforcement and penalties, GDPR Articles 37–39 with CJEU cases, conflicts, 12 decision memos and templates.",
   excerpt:
-    "A practical handbook for Data Protection Officers under India's DPDPA and the EU GDPR — who must appoint one, legal requirements, responsibilities, grievances and breach response, the DPO toolkit, KPIs and an annual calendar.",
+    "The working handbook for Data Protection Officers and contact persons under India's DPDPA and the EU GDPR: who must appoint a DPO, a section-by-section workbook for the Act and the Rules, the enforcement and penalty map, the GDPR role in depth with CJEU case law, independence and conflicts, twelve decision memos, and templates for the charter, board resolution, annual report and handover.",
   content,
   readTime: readTimeOf(content),
-  lastUpdated: "27 Nov 2026",
+  lastUpdated: "7 Dec 2026",
   tableOfContents: [
     { id: "who-needs-dpo", title: "Who needs a DPO?" },
     { id: "dpdpa-requirements", title: "DPDPA requirements" },
@@ -150,6 +166,17 @@ export const dpoHandbook: GuideContent = {
     { id: "toolkit", title: "The DPO toolkit" },
     { id: "kpis", title: "DPO KPIs" },
     { id: "annual-calendar", title: "Annual calendar" },
+    { id: "act-workbook", title: "Workbook: the DPDP Act" },
+    { id: "enforcement-map", title: "Enforcement map" },
+    { id: "board-status", title: "The Board's status" },
+    { id: "other-regulators", title: "Other regulators" },
+    { id: "rules-workbook", title: "Workbook: the DPDP Rules" },
+    { id: "countdown", title: "Countdown to 13 May 2027" },
+    { id: "gdpr-deep", title: "The GDPR DPO in depth" },
+    { id: "case-law", title: "Courts and regulators" },
+    { id: "independence", title: "Independence and conflicts" },
+    { id: "decision-memos", title: "Twelve decision memos" },
+    { id: "templates", title: "Charter, report and handover" },
     { id: "checklist", title: "Appointment checklist" },
   ],
   keyTakeaways: [
@@ -159,8 +186,13 @@ export const dpoHandbook: GuideContent = {
     "Under the GDPR, a DPO is mandatory for public authorities, large-scale systematic monitoring and large-scale special-category processing.",
     "GDPR DPOs must be independent, adequately resourced and free of conflicts of interest.",
     "Grievances under the DPDP Rules must be answered within a period not exceeding 90 days.",
+    "Most DPDP obligations, including Rules 3 and 5–16, apply from 13 May 2027; Consent Manager registration started on 13 November 2026.",
+    "The penalty Schedule runs up to ₹250 crore for security failures and ₹200 crore for missed breach intimation or children's obligations; section 33(2) lists the factors the Board weighs.",
+    "The CJEU (Leistritz, X-FAB) allows stronger national DPO protections and finds conflicts where other duties involve deciding purposes and means of processing.",
+    "The DPO should not be the SDF's independent data auditor, and decisions that depart from the DPO's advice should be recorded with reasons.",
+    "A charter, a board resolution, an annual report and a memo library turn the legal role into a working function.",
   ],
-  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.gdpr, SRC.edpbDpo],
+  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.gdpr, SRC.edpbDpo, SRC.cjeuXfab, SRC.dpoRulingsCommentary, SRC.edpbCefDpo, SRC.proximusDpo, SRC.rodOrder2026, SRC.dpdpRulesPib, SRC.dpbiPortal, SRC.certIn],
   faqs: [
     {
       q: "Is a DPO mandatory under the DPDPA?",
@@ -177,6 +209,38 @@ export const dpoHandbook: GuideContent = {
     {
       q: "What is the difference between a DPO and a grievance officer?",
       a: "Under the DPDPA, the DPO of a Significant Data Fiduciary is also the point of contact for grievance redressal. Other Data Fiduciaries need a published contact person who can answer questions, and a grievance mechanism that responds within 90 days, but do not need a formal DPO.",
+    },
+    {
+      q: "When do the DPO-related duties under the DPDP Act start?",
+      a: "Most obligations, including notice, security, breach intimation, erasure, children's data, Significant Data Fiduciary duties and rights handling under Rules 3 and 5 to 16, apply from 13 May 2027. Rules on the Board applied from November 2025, and Consent Manager registration under Rule 4 started on 13 November 2026.",
+    },
+    {
+      q: "What are the maximum penalties a DPO should know?",
+      a: "Up to ₹250 crore for failing to take reasonable security safeguards, ₹200 crore each for failing to intimate a breach and for breaching children's obligations, ₹150 crore for breaching Significant Data Fiduciary obligations, ₹50 crore for other breaches, and ₹10,000 for a Data Principal's breach of duties.",
+    },
+    {
+      q: "Can a company settle a case with the Data Protection Board?",
+      a: "The Board may accept a voluntary undertaking at any stage of proceedings under section 28, and may direct the parties to attempt mediation where a complaint can be resolved that way. An accepted undertaking bars proceedings on its contents, but breaching it is penalised.",
+    },
+    {
+      q: "Within how many days must an appeal against a Board order be filed?",
+      a: "Within 60 days of receiving the order, before the Telecom Disputes Settlement and Appellate Tribunal, which acts as the Appellate Tribunal under section 29 of the DPDP Act.",
+    },
+    {
+      q: "Can the CISO also be the DPO?",
+      a: "It is often a conflict, because the CISO decides security means, and WP243 lists the head of IT among roles that usually conflict. Under the GDPR, Article 38(6) prohibits conflicting duties. The DPDP Act has no explicit rule, but separating the roles, or adding independent review of security decisions, is good practice.",
+    },
+    {
+      q: "What did the CJEU decide about DPO dismissals and conflicts?",
+      a: "In Leistritz (C-534/20, June 2022) and X-FAB Dresden (C-453/21, February 2023) the Court held that national law may give DPOs stronger dismissal protection, such as dismissal only for just cause, if it does not undermine the GDPR. X-FAB added that a conflict of interests may exist where the DPO's other tasks involve determining the purposes and means of processing.",
+    },
+    {
+      q: "What did the EDPB's 2023 enforcement action find about DPOs?",
+      a: "Across 25 supervisory authorities it found recurring problems: missing DPO designations where mandatory, insufficient resources, insufficient expert knowledge and training, DPOs not given their full tasks, conflicts of interest and DPOs not reporting to the highest management level. The report was adopted on 16 January 2024.",
+    },
+    {
+      q: "Does a breach of encrypted data need to be reported under the DPDP Act?",
+      a: "Section 8(6) requires intimation of any personal data breach to the Board and affected Data Principals, without a risk threshold like GDPR Article 33(1). The safer course is to notify and explain why the risk is low, for example because the keys were not compromised.",
     },
   ],
   relatedLinks: [

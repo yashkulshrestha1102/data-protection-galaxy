@@ -3,6 +3,61 @@
 import type { GuideSource } from "./types";
 
 export const SRC = {
+  itActIndiaCode: {
+    title: "The Information Technology Act, 2000 (including sections 69, 69B and 70B)",
+    publisher: "India Code, Legislative Department, Government of India",
+    url: "https://www.indiacode.nic.in/handle/123456789/1999",
+  },
+  telInterception2024: {
+    title: "Telecommunications (Procedures and Safeguards for Lawful Interception of Messages) Rules, 2024 (G.S.R. 754(E), 6 December 2024)",
+    publisher: "Department of Telecommunications, Government of India",
+    url: "https://eservices.dot.gov.in/sites/default/files/circular-notifications/procedures-and-safeguards-for-lawful-interception-of-messages-rules-2024.pdf",
+  },
+  rbiOutsourcing2025: {
+    title: "Reserve Bank of India (All India Financial Institutions – Managing Risks in Outsourcing) Directions, 2025 (28 November 2025) — example of the entity-wise outsourcing directions",
+    publisher: "Reserve Bank of India",
+    url: "https://rbi.org.in/SCRIPts/BS_ViewMasDirections.aspx?id=12967",
+  },
+  rbiItOutsourcing2023: {
+    title: "Reserve Bank of India (Outsourcing of Information Technology Services) Directions, 2023 (10 April 2023)",
+    publisher: "Reserve Bank of India",
+    url: "https://www.rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=12486",
+  },
+  icoAddendum: {
+    title: "International Data Transfer Addendum to the EU Commission Standard Contractual Clauses (version B1.0, in force 21 March 2022)",
+    publisher: "Information Commissioner's Office (UK)",
+    url: "https://ico.org.uk/media/for-organisations/documents/4019539/international-data-transfer-addendum.pdf",
+  },
+  edpbSuppMeasures: {
+    title: "Recommendations 01/2020 on measures that supplement transfer tools to ensure compliance with the EU level of protection of personal data (version 2.0, 18 June 2021)",
+    publisher: "European Data Protection Board (EDPB)",
+    url: "https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en",
+  },
+  dojDsp202302: {
+    title: "28 CFR 202.302 — prohibited data-brokerage transactions involving potential onward transfer to countries of concern or covered persons (Data Security Program)",
+    publisher: "Electronic Code of Federal Regulations (US)",
+    url: "https://www.ecfr.gov/current/title-28/chapter-I/part-202/subpart-C/section-202.302",
+  },
+  cjeuXfab: {
+    title: "Judgment of the Court of Justice in Case C-453/21, X-FAB Dresden (9 February 2023)",
+    publisher: "Court of Justice of the European Union (CURIA)",
+    url: "https://curia.europa.eu/juris/document/document.jsf?text=&docid=270323&pageIndex=0&doclang=EN&mode=req&dir=&occ=first&part=1",
+  },
+  dpoRulingsCommentary: {
+    title: "The CJEU judgment on DPO dismissal and conflicts of interest (C-453/21, with reference to C-534/20 of 22 June 2022)",
+    publisher: "Simmons & Simmons",
+    url: "https://www.simmons-simmons.com/en/publications/clezn7flq01cktsmsiu7b7rcq/the-cjeu-judgment-on-dpo-s-dismissal-conflicts-of-interest",
+  },
+  edpbCefDpo: {
+    title: "2023 Coordinated Enforcement Action: Designation and Position of Data Protection Officers (adopted 16 January 2024)",
+    publisher: "European Data Protection Board (EDPB)",
+    url: "https://www.edpb.europa.eu/system/files/2024-01/edpb_report_20240116_cef_dpo_en.pdf",
+  },
+  proximusDpo: {
+    title: "Belgian DPA sanctions company for non-compliance with the GDPR's DPO requirements (Proximus, 28 April 2020)",
+    publisher: "Hunton Andrews Kurth — Privacy & Information Security Law Blog",
+    url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/belgian-dpa-sanctions-company-for-non-compliance-with-the-gdprs-dpo-requirements",
+  },
   cppaHondaSnyder: {
     title: "CPPA enforcement actions: key lessons from Honda, Todd Snyder and Healthline",
     publisher: "Coblentz Patch Duffy & Bass",

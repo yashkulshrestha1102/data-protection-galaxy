@@ -2,9 +2,17 @@
 import type { GuideContent } from "./types";
 import { SRC } from "./sources";
 import { cite, callout, table, checklist, steps, readTimeOf } from "./html";
+import { XBG_PART_2 } from "./cross-border-data-transfer-part2";
+import { XBG_PART_3 } from "./cross-border-data-transfer-part3";
+import { XBG_PART_4 } from "./cross-border-data-transfer-part4";
+import { XBG_PART_5 } from "./cross-border-data-transfer-part5";
+import { XBG_PART_6 } from "./cross-border-data-transfer-part6";
+import { XBG_PART_7 } from "./cross-border-data-transfer-part7";
+import { XBG_PART_8 } from "./cross-border-data-transfer-part8";
 
 // Source numbers: 1 DPDP Act · 2 DPDP Rules · 3 RBI payment data FAQs · 4 GDPR
-// 5 EU adequacy list · 6 EU SCCs · 7 PIB explainer
+// 5 EU adequacy list · 6 EU SCCs · 7 PIB explainer · 8 IT Act · 9 Interception Rules 2024 · 10 CERT-In · 11 RBI IT outsourcing 2023
+// 12 RBI outsourcing 2025 · 13 UK Addendum · 14 UK DUAA · 15 EDPB supplementary measures · 16 US DSP 202.302 · 17 status review 2026
 
 const content = `
 <p class="lg-lead">Almost every Indian business moves personal data across borders — to a cloud region in Singapore, a CRM hosted in the US, a parent company in Europe or a support team in the Philippines. India's Digital Personal Data Protection Act, 2023 (DPDPA) takes a relatively open approach to these transfers, but sector regulators, the DPDP Rules 2025 and foreign laws such as the GDPR add important layers. This guide explains the full picture for transfers <em>out of</em> India and <em>into</em> India, and gives you a step-by-step transfer programme.</p>
@@ -82,6 +90,14 @@ ${steps([
   { title: "Monitor and review", body: "Track Government notifications, RBI/SEBI/IRDAI circulars and foreign adequacy changes; review the register at least annually." },
 ])}
 
+${XBG_PART_2}
+${XBG_PART_3}
+${XBG_PART_4}
+${XBG_PART_5}
+${XBG_PART_6}
+${XBG_PART_7}
+${XBG_PART_8}
+
 <h2 id="checklist">Cross-border compliance checklist</h2>
 ${checklist([
   "Data-flow register showing every country, vendor and purpose.",
@@ -99,12 +115,12 @@ ${checklist([
 
 export const crossBorderDataTransfer: GuideContent = {
   metaDescription:
-    "Cross-border data transfers under DPDPA section 16, DPDP Rules 13(4) and 15, RBI localisation and EU SCCs, with a transfer checklist.",
+    "Cross-border transfers under DPDPA s16 and Rule 15: EU SCCs for Indian importers, UK IDTA, India law annex, outbound clauses, RBI terms, case files.",
   excerpt:
-    "How cross-border data transfers work under India's DPDPA section 16 and DPDP Rules 13(4) and 15, RBI payment-data localisation and other sector rules, plus SCCs for data received from the EU — with a step-by-step transfer programme.",
+    "The practical toolkit for cross-border data transfers: DPDPA section 16 and Rules 13(4) and 15, a route finder for twelve common flows, the EU SCCs clause by clause for Indian importers, an India law annex for transfer impact assessments, UK and US inbound rules, an outbound clause library, RBI offshore terms, due diligence, negotiation and three worked case files.",
   content,
   readTime: readTimeOf(content),
-  lastUpdated: "27 Nov 2026",
+  lastUpdated: "7 Dec 2026",
   tableOfContents: [
     { id: "dpdpa-framework", title: "DPDPA section 16" },
     { id: "dpdp-rules", title: "What the DPDP Rules add" },
@@ -112,6 +128,26 @@ export const crossBorderDataTransfer: GuideContent = {
     { id: "inbound", title: "Receiving data from the EU" },
     { id: "mechanisms", title: "Contractual safeguards" },
     { id: "transfer-programme", title: "Building a transfer programme" },
+    { id: "route-finder", title: "The transfer route finder" },
+    { id: "scenarios-routes", title: "Twelve common flows" },
+    { id: "s17-test", title: "Section 17(1)(d) test" },
+    { id: "who-signs", title: "Who signs what" },
+    { id: "scc-importer", title: "EU SCCs for Indian importers" },
+    { id: "clause-14-15", title: "Clauses 14 and 15" },
+    { id: "india-law-annex", title: "India law annex for TIAs" },
+    { id: "supp-measures", title: "Supplementary measures" },
+    { id: "request-procedure", title: "Government request procedure" },
+    { id: "uk-inbound", title: "Data from the UK" },
+    { id: "us-inbound", title: "Data from the US" },
+    { id: "other-exporters", title: "Other exporters' templates" },
+    { id: "outbound-clauses", title: "Outbound clause library" },
+    { id: "rbi-offshore", title: "RBI offshore outsourcing terms" },
+    { id: "dd-questionnaire", title: "Due diligence questionnaire" },
+    { id: "negotiation", title: "Negotiation playbook" },
+    { id: "transfer-file", title: "The transfer file" },
+    { id: "case-files", title: "Three case files" },
+    { id: "red-flags", title: "Red flags" },
+    { id: "annual-review", title: "Annual review" },
     { id: "checklist", title: "Compliance checklist" },
   ],
   keyTakeaways: [
@@ -122,8 +158,13 @@ export const crossBorderDataTransfer: GuideContent = {
     "Rules 13 and 15 apply 18 months after the November 2025 notification of the DPDP Rules.",
     "Data received from the EU needs SCCs or BCRs and a transfer impact assessment, because India has no adequacy decision.",
     "The Data Fiduciary stays responsible for overseas processors, so contracts and security controls matter.",
+    "Indian importers of EU data sign the 2021 SCCs — usually Module 2 — and must be able to evidence Clause 8 duties and support the Clause 14 assessment of Indian law.",
+    "For UK data, use the IDTA or the EU SCCs with the UK Addendum; since 5 February 2026 UK exporters apply a 'not materially lower' data protection test.",
+    "Section 17(1)(d) exempts most of the DPDP Act for foreign-contract processing of non-residents' data, but sections 8(1) and 8(5) and CERT-In rules still apply.",
+    "RBI-regulated entities need outsourcing agreements with India storage where applicable, RBI audit rights, a stated governing law and country-risk monitoring.",
+    "Keep one transfer file per flow: route decision, due diligence, contracts, security schedule, request log, review dates and exit plan.",
   ],
-  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.rbiLocalisation, SRC.gdpr, SRC.euAdequacy, SRC.euScc, SRC.dpdpRulesPib],
+  sources: [SRC.dpdpAct, SRC.dpdpRules, SRC.rbiLocalisation, SRC.gdpr, SRC.euAdequacy, SRC.euScc, SRC.dpdpRulesPib, SRC.itActIndiaCode, SRC.telInterception2024, SRC.certIn, SRC.rbiItOutsourcing2023, SRC.rbiOutsourcing2025, SRC.icoAddendum, SRC.ukDuaa2026, SRC.edpbSuppMeasures, SRC.dojDsp202302, SRC.xborderStatus2026],
   faqs: [
     {
       q: "Does the DPDPA allow transferring personal data outside India?",
@@ -140,6 +181,46 @@ export const crossBorderDataTransfer: GuideContent = {
     {
       q: "How can an Indian company receive personal data from the EU?",
       a: "Because India has no EU adequacy decision, the EU exporter normally uses the 2021 Standard Contractual Clauses or Binding Corporate Rules, carries out a transfer impact assessment and adds supplementary measures such as encryption where needed.",
+    },
+    {
+      q: "Which SCC module should an Indian IT or BPO company sign with an EU client?",
+      a: "Usually Module 2 (controller to processor), because the Indian company acts on the client's instructions. Module 3 fits when the Indian company is a subcontractor of an EU processor, and Module 1 when it uses the data for its own purposes as a controller. The module must match the real relationship.",
+    },
+    {
+      q: "Can the main services agreement be governed by Indian law if it includes the SCCs?",
+      a: "Yes, the commercial agreement can be governed by Indian law, but the SCCs themselves must be governed by the law of an EU Member State that allows third-party beneficiary rights (Clause 17), and disputes under them go to the courts of an EU Member State (Clause 18). The SCCs prevail over conflicting terms.",
+    },
+    {
+      q: "What should an Indian company tell an EU client about Indian government access to data?",
+      a: "Give a factual India law annex: IT Act sections 69, 69B and 70B with CERT-In's directions, the Telecommunications Act 2023 interception rules of December 2024, section 94 of the Bharatiya Nagarik Suraksha Sanhita, section 36 of the DPDP Act and the Puttaswamy privacy judgment, plus your own record of requests received and your challenge policy. Avoid blanket reassurances.",
+    },
+    {
+      q: "Does encryption solve the transfer problem for Indian service providers?",
+      a: "Only in some scenarios. The EDPB treats strong encryption with keys held by the exporter as effective for storage such as backups, but found no effective technical measure where the importer needs data in the clear, such as support or remote access, if local access powers go beyond what is necessary and proportionate. Most Indian service work falls in that second group, so the Clause 14 assessment decides.",
+    },
+    {
+      q: "Which documents are used for transfers from the UK to India?",
+      a: "Either the UK International Data Transfer Agreement or the EU SCCs together with the UK International Data Transfer Addendum, both in force since 21 March 2022. Since 5 February 2026 the UK applies a data protection test asking whether protection would be not materially lower than under UK law.",
+    },
+    {
+      q: "Does the US Data Security Program affect Indian companies?",
+      a: "Indirectly. India is not a country of concern, but when a US person engages in data brokerage of covered data with a non-covered foreign person, it must contractually require the recipient not to resell or broker the same data onward to a country of concern or covered person, and report known or suspected violations. Indian firms licensing US datasets should expect these clauses.",
+    },
+    {
+      q: "What must an outbound data processing contract contain under the DPDP Rules?",
+      a: "Rule 6(1)(f) requires an appropriate provision in the contract with a Data Processor for taking reasonable security safeguards. In practice the contract should also cover instructions, breach notice that supports the Board report within 72 hours, rights support, erasure, sub-processors, processing locations, government requests, audit and exit, because the Data Fiduciary stays responsible under section 8(1).",
+    },
+    {
+      q: "What do RBI-regulated entities need in offshore outsourcing contracts?",
+      a: "The RBI's outsourcing directions require minimum agreement contents such as storage of data only in India where applicable, audit rights over the provider and its subcontractors and approval of subcontractors. For offshore providers they require a clearly specified governing law, the entity's and RBI's right to audit or inspect, availability of records even if the provider is liquidated, and monitoring of country risk with exit plans.",
+    },
+    {
+      q: "Does section 17(1)(d) mean Indian BPOs can ignore the DPDP Act for foreign data?",
+      a: "No. It disapplies Chapter II except sections 8(1) and 8(5), Chapter III and section 16 for personal data of people outside India processed under a contract with a foreign person. Responsibility and reasonable security safeguards still apply, as do CERT-In's directions, and any data of people in India in the same systems gets full DPDP treatment.",
+    },
+    {
+      q: "What is a transfer file and why keep one?",
+      a: "It is a single record for each cross-border flow containing the flow description, the route decision, due diligence, the signed contracts, the security schedule, the sub-processor list, any government request entries, review dates and the exit plan. It lets you answer a regulator, auditor or client quickly and shows that the transfer was assessed and controlled.",
     },
   ],
   relatedLinks: [
