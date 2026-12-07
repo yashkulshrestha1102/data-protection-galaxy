@@ -9,6 +9,8 @@ import {
 } from 'lucide-react';
 import '@/app/resources/guides/guide-article.css';
 import { getAuthorByName } from '@/data/authors';
+import { CourseLessonLinks } from '@/components/course/CourseLessonLinks';
+import type { CourseLessonLink } from '@/data/course-links';
 
 // ===== ICON MAP =====
 const iconMap: Record<string, any> = {
@@ -24,9 +26,10 @@ const iconMap: Record<string, any> = {
 interface ClientProps {
   insight: any;
   relatedInsights: any[];
+  courseLessons?: CourseLessonLink[];
 }
 
-export function InsightDetailClient({ insight, relatedInsights }: ClientProps) {
+export function InsightDetailClient({ insight, relatedInsights, courseLessons = [] }: ClientProps) {
   const IconComponent = iconMap[insight.categoryIcon] || Shield;
 
   return (
@@ -119,6 +122,8 @@ export function InsightDetailClient({ insight, relatedInsights }: ClientProps) {
         />
 
         <div className="my-12 border-t border-white/10" />
+
+        <CourseLessonLinks lessons={courseLessons} />
 
         {relatedInsights.length > 0 && (
           <div>

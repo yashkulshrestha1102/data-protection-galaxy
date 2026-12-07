@@ -30,10 +30,13 @@ import {
 import { getGuideIcon } from "@/data/guide-icons";
 import type { Guide } from "@/data/guides";
 import "../guide-article.css";
+import { CourseLessonLinks } from "@/components/course/CourseLessonLinks";
+import type { CourseLessonLink } from "@/data/course-links";
 
 interface GuideClientProps {
   guide: Guide;
   relatedGuides: Guide[];
+  courseLessons?: CourseLessonLink[];
 }
 
 const TOOLS = [
@@ -42,7 +45,7 @@ const TOOLS = [
   { href: "/certificate-course", title: "DPDPA Certificate Course", text: "Learn the Act lesson by lesson.", Icon: Award },
 ];
 
-export default function GuideClient({ guide, relatedGuides }: GuideClientProps) {
+export default function GuideClient({ guide, relatedGuides, courseLessons = [] }: GuideClientProps) {
   const [activeSection, setActiveSection] = useState("");
   const [progress, setProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
@@ -365,6 +368,11 @@ export default function GuideClient({ guide, relatedGuides }: GuideClientProps) 
               reviewed against the official texts on {guide.lastUpdated}. It is not legal advice. Laws, rules and regulator
               guidance change, so check the latest official notifications before acting.
             </p>
+
+            {/* related course lessons */}
+            <div className="lg-no-print">
+              <CourseLessonLinks lessons={courseLessons} />
+            </div>
 
             {/* keep reading */}
             {(relatedLinks.length > 0 || relatedGuides.length > 0) && (

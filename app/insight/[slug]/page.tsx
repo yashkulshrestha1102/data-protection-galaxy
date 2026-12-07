@@ -4,6 +4,7 @@ import { getInsightBySlug, getRelatedInsights ,insightsData  } from '@/data/insi
 import { defaultAuthor, getAuthorByName } from '@/data/authors';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { InsightDetailClient } from './InsightDetailClient';
+import { getCourseLessons } from '@/data/course-links';
 
 import { SITE_URL } from '@/lib/constants';
 import { ORG_ID, authorId } from "@/lib/seo";
@@ -79,6 +80,7 @@ export default async function InsightDetailPage({ params }: PageProps) {
   if (!insight) notFound();
 
   const relatedInsights = getRelatedInsights(slug);
+  const courseLessons = getCourseLessons(slug, 'insight');
   const url = `${SITE_URL}/insight/${insight.slug}`;
   const iso = toISO(insight.date);
 
@@ -148,7 +150,7 @@ export default async function InsightDetailPage({ params }: PageProps) {
       <JsonLd data={articleSchema} />
       <JsonLd data={breadcrumbSchema} />
       {faqSchema && <JsonLd data={faqSchema} />}
-      <InsightDetailClient insight={insight} relatedInsights={relatedInsights} />
+      <InsightDetailClient insight={insight} relatedInsights={relatedInsights} courseLessons={courseLessons} />
     </>
   );
 }

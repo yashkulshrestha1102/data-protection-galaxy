@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { guidesData, getGuideBySlug, getRelatedGuides } from "@/data/guides";
 import GuideClient from "./GuideClient";
+import { getCourseLessons } from "@/data/course-links";
 
 import { SITE_URL } from "@/lib/constants";
 import { ORG_ID, ORG_REF, DPDP_ACT_SCHEMA } from "@/lib/seo";
@@ -101,6 +102,7 @@ export default async function GuideDetailPage({
   }
 
   const relatedGuides = getRelatedGuides(slug);
+  const courseLessons = getCourseLessons(slug, "guide");
   const url = `${SITE_URL}/resources/guides/${slug}`;
   const modified = toIsoDate(guide.lastUpdated);
 
@@ -174,7 +176,7 @@ export default async function GuideDetailPage({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <GuideClient guide={guide} relatedGuides={relatedGuides} />
+      <GuideClient guide={guide} relatedGuides={relatedGuides} courseLessons={courseLessons} />
     </>
   );
 }
