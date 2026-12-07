@@ -762,7 +762,7 @@ export const module02: Module = {
           keyTakeaways: [
             'Formed in 2017, chaired by Justice B.N. Srikrishna.',
             'It produced the draft Personal Data Protection (PDP) Bill, 2018.',
-            'It introduced concepts like Data Protection Authority, data localization, and consent managers.',
+            'It proposed a Data Protection Authority, data localisation (a serving copy in India), and the terms ‘data principal’ and ‘data fiduciary’.',
           ],
           sections: [
             {
@@ -772,7 +772,7 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'In the landmark Puttaswamy judgment (2017), the Supreme Court directed the government to establish a robust data protection regime. The government responded by forming a 10-member committee led by Justice B.N. Srikrishna.',
+                    'On 31 July 2017, while the Puttaswamy case was pending, MeitY constituted a Committee of Experts chaired by Justice B.N. Srikrishna, with members from government, academia and industry. In August 2017 the nine-judge bench recognised privacy as a fundamental right and noted the government’s commitment to a data protection law.',
                 },
                 {
                   type: 'paragraph',
@@ -796,7 +796,7 @@ export const module02: Module = {
                   items: [
                     'Establishment of a Data Protection Authority (DPA).',
                     'Data localization requirements (storing a copy of data in India).',
-                    'Strong rights for data principals (fiduciaries).',
+                    'Rights for data principals (individuals), with obligations on data fiduciaries.',
                     'Consent as the primary basis for processing.',
                   ],
                 },
@@ -841,12 +841,12 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'The PDP Bill 2018 was introduced in Parliament. It was intended to protect the privacy of individuals while ensuring the free flow of data.',
+                    'The draft PDP Bill 2018 was submitted to MeitY with the committee’s report on 27 July 2018 and released for consultation; it was never introduced in Parliament. It was intended to protect the privacy of individuals while ensuring the free flow of data.',
                 },
                 {
                   type: 'paragraph',
                   content:
-                    'However, it contained complex provisions, such as mandatory localisation of all personal data, which the tech industry warned would stifle innovation and increase costs for startups.',
+                    'However, it contained complex provisions, such as a requirement to keep a serving copy of all personal data in India, which the tech industry warned would stifle innovation and increase costs for startups.',
                 },
               ],
             },
@@ -872,7 +872,7 @@ export const module02: Module = {
             'Understand the political climate around it',
           ],
           keyTakeaways: [
-            'Introduced the concept of Significant Data Fiduciaries (SDFs).',
+            'Introduced in Lok Sabha on 11 December 2019; added Consent Managers and social media intermediary obligations, and kept Significant Data Fiduciaries from the 2018 draft.',
             'Allowed the government to exempt itself for national security.',
             'Referred to a Joint Parliamentary Committee (JPC).',
           ],
@@ -889,7 +889,7 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'It created the category of "Significant Data Fiduciaries"—organisations handling large amounts of sensitive data—who would face stricter obligations.',
+                    'It retained the 2018 draft’s category of “Significant Data Fiduciaries” with stricter obligations, introduced Consent Managers, and added a broad power for the government to exempt its agencies (clause 35).',
                 },
               ],
             },
@@ -915,8 +915,8 @@ export const module02: Module = {
             'See how the JPC delayed the bill',
           ],
           keyTakeaways: [
-            'The JPC was chaired by P.P. Chaudhary.',
-            'It held hundreds of meetings with stakeholders.',
+            'The JPC, constituted in December 2019, was chaired by P.P. Chaudhary when it reported.',
+            'It tabled its report on 16 December 2021.',
             'It recommended expanding the scope of the bill to cover non-personal data.',
           ],
           sections: [
@@ -932,7 +932,7 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Its final report, submitted in December 2021, recommended over 150 amendments. One major recommendation was to include non-personal data within the bill\'s scope, which the government strongly opposed.',
+                    'Its report, tabled on 16 December 2021, made 81 recommendations on the Bill’s text plus 12 general recommendations, with more than 150 drafting corrections. A major recommendation was to cover non-personal data and rename the law the Data Protection Bill, 2021.',
                 },
               ],
             },
@@ -949,18 +949,18 @@ export const module02: Module = {
           title: 'DPDP Bill',
           duration: '20 min',
           type: 'reading',
-          description: 'The new, simplified bill introduced in 2022 that replaced the complex PDP Bill.',
+          description: 'The new, simplified draft released in 2022 that replaced the complex PDP Bill.',
           content:
-            'After years of debate, the government withdrew the PDP Bill and introduced a completely new, shorter bill: the Digital Personal Data Protection (DPDP) Bill, 2022.',
+            'After years of debate, the government withdrew the PDP Bill in August 2022 and in November 2022 released a completely new, shorter draft for public consultation: the Digital Personal Data Protection (DPDP) Bill, 2022.',
           learningObjectives: [
             'Understand why the PDP Bill was withdrawn',
             'Analyze the new DPDP Bill structure',
             'See how it simplified compliance',
           ],
           keyTakeaways: [
-            'The DPDP Bill was much shorter (only 44 sections vs 99 articles).',
+            'The 2022 draft was much shorter (about 30 clauses); the final 2023 Act has 44 sections, against the GDPR’s 99 articles.',
             'It removed the controversial data localisation mandate.',
-            'It used simpler terminology (Data Principal vs Data Subject).',
+            'It kept the Indian terminology (Data Principal, Data Fiduciary) used since the 2018 draft.',
           ],
           sections: [
             {
@@ -970,7 +970,7 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'In August 2022, the government withdrew the PDP Bill 2019. It was clear that the complex bill could not pass. The government introduced a new, simplified DPDP Bill.',
+                    'On 3 August 2022, the government withdrew the PDP Bill 2019, saying a comprehensive new framework would follow. On 18 November 2022 MeitY released the draft DPDP Bill, 2022 for public consultation.',
                 },
                 {
                   type: 'paragraph',
@@ -986,7 +986,7 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'The new bill introduced concepts like "Consent Managers"—a digital platform where individuals could manage their consent for multiple apps. It replaced the "Data Subject" with "Data Principal" and "Data Controller" with "Data Fiduciary".',
+                    'The new draft kept concepts like “Consent Managers” (first introduced in the 2019 Bill) and the terms “Data Principal” and “Data Fiduciary” (used since the 2018 draft), while dropping most localisation requirements and separate categories of sensitive data.',
                 },
               ],
             },
@@ -1024,7 +1024,7 @@ export const module02: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'The DPDPA 2023 was passed quickly in the monsoon session of Parliament. It was presented, debated, and passed within a week.',
+                    'The DPDP Bill, 2023 was introduced in Lok Sabha on 3 August 2023, passed by Lok Sabha on 7 August and Rajya Sabha on 9 August, and received Presidential assent on 11 August 2023.',
                 },
                 {
                   type: 'paragraph',
@@ -1045,7 +1045,7 @@ export const module02: Module = {
                 {
                   type: 'callout',
                   content:
-                    'The Act has been passed, but most of its provisions are not yet in force. The government is phasing in the implementation to give companies time to comply.',
+                    'The DPDP Rules, 2025 were notified on 13 November 2025. Provisions on the Data Protection Board came into force immediately, Consent Manager registration applies from 13 November 2026, and most Data Fiduciary obligations apply from 13 May 2027.',
                   calloutType: 'important',
                 },
               ],
@@ -1091,9 +1091,9 @@ export const module02: Module = {
                     ['2018', 'Srikrishna Committee submits draft PDP Bill.'],
                     ['2019', 'PDP Bill 2019 introduced in Parliament.'],
                     ['2021', 'JPC submits report on PDP Bill.'],
-                    ['2022', 'PDP Bill withdrawn, DPDP Bill 2022 introduced.'],
+                    ['2022', 'PDP Bill withdrawn (August); draft DPDP Bill 2022 released for consultation (November).'],
                     ['2023', 'DPDPA 2023 passed and gets Presidential assent.'],
-                    ['2025-2027', 'DPDP Rules and phased implementation.'],
+                    ['2025-2027', 'DPDP Rules notified 13 Nov 2025; phased commencement to 13 May 2027.'],
                   ],
                 },
                 {

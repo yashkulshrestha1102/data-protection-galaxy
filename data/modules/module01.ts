@@ -1133,7 +1133,7 @@ export const module01: Module = {
                   content: 'OECD principles in the DPDPA',
                   items: [
                     'Collection Limitation: Section 6 (consent) and Section 4 (lawful purpose)',
-                    'Data Quality: Section 8(2) requires accuracy and completeness',
+                    'Data Quality: Section 8(3) requires accuracy, completeness and consistency where data is used for decisions or disclosed',
                     'Purpose Specification: Section 5 (notice) requires specifying purposes',
                     'Use Limitation: Section 8(7) requires erasure when purpose is fulfilled',
                     'Security Safeguards: Section 8(5) requires reasonable security measures',
@@ -2373,12 +2373,12 @@ export const module01: Module = {
                 },
                 {
                   type: 'heading',
-                  content: 'Kharak Singh v. State of U.P. (1964)',
+                  content: 'Kharak Singh v. State of U.P. (1962)',
                 },
                 {
                   type: 'paragraph',
                   content:
-                    'In this early case, the Supreme Court considered whether police surveillance violated Article 21. One judge (Subba Rao J.) argued that privacy is part of personal liberty, but the majority held that Article 21 did not include privacy. This view was later overruled.',
+                    'In this early case, the Supreme Court considered whether police surveillance violated Article 21. The majority struck down night-time domiciliary visits but held that the Constitution does not guarantee a right to privacy; Subba Rao J., in the minority, argued that privacy is part of personal liberty. The majority’s view on privacy was overruled in Puttaswamy (2017).',
                 },
                 {
                   type: 'heading',
@@ -2387,7 +2387,7 @@ export const module01: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Justice Mathew recognised privacy as part of Article 21 for the first time. He held that privacy is essential to human dignity and cannot be deprived without a fair procedure. However, this was a concurring opinion, not the majority view.',
+                    'Writing for a three-judge bench, Justice Mathew proceeded on the assumption that a limited fundamental right to privacy exists under Articles 19 and 21, which could be restricted for a compelling state interest. The Court upheld the police regulations but read them down. Because a smaller bench could not overrule Kharak Singh, the question stayed unsettled until Puttaswamy.',
                 },
                 {
                   type: 'heading',
@@ -2957,7 +2957,7 @@ export const module01: Module = {
                 },
                 {
                   type: 'heading',
-                  content: 'Kharak Singh v. State of U.P. (1964)',
+                  content: 'Kharak Singh v. State of U.P. (1962)',
                 },
                 {
                   type: 'paragraph',
@@ -2979,7 +2979,7 @@ export const module01: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Gobind v. State of M.P. (1975) was a turning point. Justice Mathew recognised privacy as part of Article 21 for the first time. He held that privacy is essential to human dignity and cannot be deprived without a fair procedure.',
+                    'Gobind v. State of M.P. (1975) was a turning point. Writing for the bench, Justice Mathew assumed that a right to privacy exists under Article 21, subject to compelling state interest. He held that privacy is essential to human dignity and cannot be deprived without a fair procedure.',
                 },
                 {
                   type: 'heading',
@@ -2988,7 +2988,7 @@ export const module01: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Justice Mathew drew on American and international law to argue that privacy is a fundamental right. He recognised the "right to be let alone" and the importance of privacy for personal development. Though this was a concurring opinion, not the majority, it became highly influential.',
+                    'Justice Mathew drew on American and international law to argue that privacy is a fundamental right. He recognised the "right to be let alone" and the importance of privacy for personal development. This was the unanimous judgment of a three-judge bench, though it assumed rather than finally decided the right, and it became highly influential.',
                 },
                 {
                   type: 'paragraph',
@@ -3049,8 +3049,8 @@ export const module01: Module = {
                   content: 'The evolution of privacy jurisprudence',
                   items: [
                     '1954: M.P. Sharma — Privacy denied as fundamental right',
-                    '1964: Kharak Singh — Privacy denied by majority, powerful dissent',
-                    '1975: Gobind — Privacy recognised by Justice Mathew (concurring)',
+                    '1962: Kharak Singh — Privacy denied by majority, powerful dissent',
+                    '1975: Gobind — Privacy assumed as a fundamental right (Justice Mathew for the bench)',
                     '1997: PUCL — Privacy consolidated as Article 21 right',
                     '2015: Shreya Singhal — Free expression reinforced',
                     '2017: Puttaswamy — Privacy definitively recognised',
@@ -3535,12 +3535,12 @@ export const module01: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'The Data Protection Board can investigate and penalize unauthorized monetization. Penalties can reach ₹250 crore for serious violations.',
+                    'The Data Protection Board can inquire into and penalise unlawful monetisation. Breaches of Data Fiduciary obligations not specifically listed in the Schedule, such as processing without a valid ground, attract up to ₹50 crore (entry 7); failure to take reasonable security safeguards attracts up to ₹250 crore (entry 1).',
                 },
                 {
                   type: 'example',
                   content:
-                    'If a company sells customer data to third parties without consent, it could face penalties of up to ₹250 crore. The sale would violate both the consent requirement and the purpose limitation principle.',
+                    'If a company sells customer data to third parties without consent, it breaches sections 4 to 6 and can face a penalty of up to ₹50 crore under entry 7 of the Schedule; if the sharing also involves a security failure, entry 1 (up to ₹250 crore) may apply. The Board decides the amount using the factors in section 33(2).',
                 },
                 {
                   type: 'paragraph',
@@ -3951,7 +3951,7 @@ export const module01: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Section 8(6) requires Data Fiduciaries to notify the Data Protection Board and affected Data Principals "without undue delay" in the event of a personal data breach. The notification must describe the nature of the breach, the impact, and the remedial actions taken.',
+                    'Section 8(6) requires Data Fiduciaries to intimate every personal data breach to the Data Protection Board and each affected Data Principal. Under Rule 7 of the DPDP Rules, 2025, affected individuals must be told without delay (nature, extent, timing, likely consequences, mitigation steps, safety measures and a contact), and the Board must receive an initial intimation without delay and a detailed report within 72 hours.',
                 },
                 {
                   type: 'heading',
@@ -3960,12 +3960,12 @@ export const module01: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Failure to notify a breach can result in penalties of up to ₹200 crore. This is separate from the penalty for failing to prevent the breach (up to ₹250 crore). Combined, a single breach could result in penalties of up to ₹450 crore.',
+                    'Failure to intimate a breach to the Board and affected Data Principals can result in a penalty of up to ₹200 crore (entry 2). This is a separate Schedule entry from failing to take reasonable security safeguards (up to ₹250 crore, entry 1). The Board determines each penalty after an inquiry, considering the factors in section 33(2), so the maximums are ceilings, not automatic amounts.',
                 },
                 {
                   type: 'example',
                   content:
-                    'A company that experiences a breach exposing customer data and fails to notify the Board could face penalties of up to ₹450 crore — ₹250 crore for the breach and ₹200 crore for the failure to notify.',
+                    'A company that suffers a breach because of weak security and also fails to intimate it may be found in breach of two separate Schedule entries — security safeguards (up to ₹250 crore) and breach intimation (up to ₹200 crore). The Board decides whether each breach is significant and what amount is proportionate.',
                 },
                 {
                   type: 'paragraph',
@@ -4720,10 +4720,10 @@ export const module01: Module = {
         explanation: 'The European Convention on Human Rights (ECHR), adopted in 1950, was the first binding international treaty to protect privacy.',
       },
       {
-        question: 'Which case first recognised privacy as a fundamental right in India (concurring opinion)?',
+        question: 'In which case did the Supreme Court, through Justice Mathew, first proceed on the basis that a right to privacy exists under Article 21?',
         options: ['M.P. Sharma', 'Kharak Singh', 'Gobind', 'PUCL'],
         correct: 2,
-        explanation: 'Gobind v. State of M.P. (1975) was the first case where a judge (Justice Mathew) recognised privacy as part of Article 21, though it was a concurring opinion.',
+        explanation: 'In Gobind v. State of M.P. (1975), Justice Mathew, writing for a three-judge bench, assumed a limited right to privacy under Article 21. The question was settled by the nine-judge bench in Puttaswamy (2017).',
       },
       {
         question: 'What is the three-pronged test for privacy restrictions?',

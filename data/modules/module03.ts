@@ -560,7 +560,7 @@ export const module03: Module = {
           ],
           keyTakeaways: [
             'Aadhaar was upheld as a reasonable restriction on privacy.',
-            'Linking Aadhaar to bank accounts and mobile phones was upheld.',
+            'Mandatory linking of Aadhaar to bank accounts and mobile SIM cards was struck down; mandatory linking with PAN for income-tax purposes was upheld.',
             'Section 57 (allowing private companies to use Aadhaar) was struck down.',
           ],
           sections: [
@@ -718,7 +718,7 @@ export const module03: Module = {
             'Understand the relationship between internet access and privacy',
           ],
           keyTakeaways: [
-            'Internet access is protected under Article 19.',
+            'Freedom of speech and the freedom to carry on trade or business through the internet are protected under Article 19(1)(a) and 19(1)(g).',
             'Internet shutdowns must be temporary, proportionate, and subject to judicial review.',
             'The government must publish orders for shutdowns.',
           ],

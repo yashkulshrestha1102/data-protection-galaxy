@@ -159,7 +159,7 @@ export const module07: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Logs should be tamper-proof and retained for a reasonable period (usually 6-12 months or longer depending on sectoral regulations).',
+                    'Logs should be tamper-proof. Rule 6 of the DPDP Rules requires logs and personal data needed for detecting and investigating unauthorised access to be retained for at least one year (unless another law requires otherwise); CERT-In directions separately require ICT system logs for 180 days in India.',
                 },
               ],
             },
@@ -340,7 +340,7 @@ export const module07: Module = {
                   type: 'list',
                   content: 'Sample Retention Schedule',
                   items: [
-                    'Customer transaction data: 8 years (tax laws).',
+                    'Books of account and supporting vouchers: 8 years (Companies Act, 2013, section 128).',
                     'Marketing contact lists: Until consent is withdrawn.',
                     'CCTV footage: 30 days (security policy).',
                     'Job applicant resumes: 6 months.',
@@ -419,7 +419,7 @@ export const module07: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Section 8(7)(a) allows retention if it is necessary for compliance with a legal obligation. For example, the RBI mandates that banks keep financial transaction records for a certain number of years. The DPDPA does not override these laws.',
+                    'Section 8(7) permits retention where it is necessary for compliance with any law in force. For example, the RBI mandates that banks keep financial transaction records for a certain number of years. The DPDPA does not override these laws.',
                 },
               ],
             },
@@ -614,16 +614,16 @@ export const module07: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'The DPDP Rules are expected to specify exactly how to verify parental consent. Globally, methods include:',
+                    'Rule 10 of the DPDP Rules, 2025 requires the Data Fiduciary to check that the person giving consent as parent is an identifiable adult, by reference to reliable identity and age details it already holds, or details voluntarily provided or a virtual token issued by an entity entrusted by law or the Government (including a Digital Locker service provider). Practical methods include:',
                 },
                 {
                   type: 'list',
                   content: 'Methods',
                   items: [
-                    'Credit card verification (requires an adult).',
-                    'Government ID verification.',
-                    'Digital Locker (DigiLocker) integration.',
-                    'Video KYC.',
+                    'Reliable age and identity details already held for an existing adult user.',
+                    'Age and identity details voluntarily provided by the parent and verified against an authorised source.',
+                    'Virtual token from a Digital Locker service provider such as DigiLocker.',
+                    'Other mechanisms built on an entity entrusted by law or the Government.',
                   ],
                 },
               ],
@@ -709,10 +709,10 @@ export const module07: Module = {
         explanation: 'Purpose limitation means data can only be used for the specified purposes for which it was collected.',
       },
       {
-        question: 'Vendor due diligence is:',
-        options: ['Optional', 'Mandatory', 'Recommended', 'Not required'],
+        question: 'Under the DPDP Act, a Data Fiduciary may engage a Data Processor only:',
+        options: ['With Board approval', 'Under a valid contract (section 8(2))', 'With consent of every Data Principal', 'If the Processor is in India'],
         correct: 1,
-        explanation: 'The Data Fiduciary is liable for the actions of the Data Processor, so due diligence is mandatory.',
+        explanation: 'Section 8(2) requires a valid contract, and section 8(1) keeps the Data Fiduciary responsible for processing by its Processor. Vendor due diligence is therefore a practical necessity, though the Act does not use that term.',
       },
       {
         question: 'Children data requires:',

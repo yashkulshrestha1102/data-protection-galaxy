@@ -38,8 +38,8 @@ export const module04: Module = {
           ],
           keyTakeaways: [
             'Chapter I deals with definitions.',
-            'Chapter II is the core of the Act—obligations and rights.',
-            'Chapter V establishes penalties.',
+            'Chapters II and III are the core of the Act—obligations of Data Fiduciaries and rights and duties of Data Principals.',
+            'Chapter VIII (sections 33–34) deals with penalties; the Schedule lists the amounts.',
           ],
           sections: [
             {
@@ -56,19 +56,20 @@ export const module04: Module = {
                   headers: ['Chapter', 'Sections', 'Focus Area'],
                   rows: [
                     ['I', '1-3', 'Preliminary (Definitions)'],
-                    ['II', '4-15', 'Obligations of Data Fiduciary & Rights of Data Principal'],
-                    ['III', '16', 'Cross-Border Transfer of Data'],
-                    ['IV', '17', 'Exemptions (State functions, research, etc.)'],
+                    ['II', '4-10', 'Obligations of Data Fiduciary'],
+                    ['III', '11-15', 'Rights and Duties of Data Principal'],
+                    ['IV', '16-17', 'Special Provisions (cross-border transfer; exemptions)'],
                     ['V', '18-26', 'Data Protection Board of India'],
-                    ['VI', '27-34', 'Powers, Functions, and Procedure of the Board'],
-                    ['VII', '35-38', 'Alternate dispute resolution and appeals'],
-                    ['VIII', '39-44', 'Miscellaneous (Penalties, rule-making power)'],
+                    ['VI', '27-28', 'Powers, Functions and Procedure to be followed by Board'],
+                    ['VII', '29-32', 'Appeal and Alternate Dispute Resolution'],
+                    ['VIII', '33-34', 'Penalties and Adjudication'],
+                    ['IX', '35-44', 'Miscellaneous (protection of action in good faith, blocking, rules, amendments)'],
                   ],
                 },
                 {
                   type: 'callout',
                   content:
-                    'Chapter II (Sections 4-15) is the most important part for businesses. It contains all the compliance requirements.',
+                    'Chapter II (sections 4–10) is the most important part for businesses: it contains the grounds for processing and the obligations of Data Fiduciaries. Chapter III (sections 11–15) sets out the rights and duties of Data Principals.',
                   calloutType: 'important',
                 },
               ],
@@ -562,7 +563,7 @@ export const module04: Module = {
                 {
                   type: 'paragraph',
                   content:
-                    'Section 9 defines a child as an individual who has not completed eighteen years of age. The Data Fiduciary must obtain verifiable consent from the parent or lawful guardian.',
+                    'Section 2(f) defines a child as an individual who has not completed eighteen years of age. Under section 9(1), the Data Fiduciary must obtain verifiable consent from the parent (or, for a person with disability, the lawful guardian), in the manner set out in Rule 10.',
                 },
                 {
                   type: 'paragraph',
