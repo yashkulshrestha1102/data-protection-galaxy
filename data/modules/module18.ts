@@ -379,12 +379,12 @@ export const module18: Module = {
           description:
             "Argentina’s long-standing law and EU adequacy, Mexico’s 2025 private-sector law, and Chile’s 2024 reform creating a new data protection agency.",
           content:
-            "Argentina’s Personal Data Protection Law No. 25,326 (2000) has an EU adequacy decision. Mexico replaced its private-sector data protection law in March 2025, moving oversight from the former INAI to a government ministry. Chile enacted Law No. 21,719 in December 2024, modernising its framework and creating a Personal Data Protection Agency, with most provisions taking effect two years after publication.",
+            "Argentina’s Personal Data Protection Law No. 25,326 (2000) has an EU adequacy decision. Mexico replaced its private-sector data protection law in March 2025, moving oversight from the former INAI to a government ministry. Chile published Law No. 21,719 on 13 December 2024, modernising its framework and creating a Personal Data Protection Agency. It was due to apply from 1 December 2026, but Law No. 21,855 (published 23 November 2026) postponed its entry into force to 15 October 2027.",
           learningObjectives: ["Summarise Latin American developments."],
           keyTakeaways: [
             "Argentina: EU adequacy.",
             "Mexico: new private-sector law in 2025.",
-            "Chile: Law 21,719 (2024) with a new agency.",
+            "Chile: Law 21,719 (2024) with a new agency, now applying from 15 October 2027.",
           ],
           sections: [
             {

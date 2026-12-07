@@ -181,132 +181,107 @@ export const countries: Country[] = [
     authority: 'Data Protection Board of India (DPBI)',
     region: 'Asia',
     level: 'Comprehensive',
-    overview: "India's Digital Personal Data Protection Act, 2023 (DPDP Act) is the country's first comprehensive data protection law, enacted after the Supreme Court's landmark Puttaswamy judgment (2017) recognised privacy as a fundamental right under Article 21. The Act regulates only digital personal data and applies to processing within India as well as extraterritorially where goods or services are offered to Indian data principals. It introduces a consent-first model, obligations for Data Fiduciaries, rights for Data Principals, and establishes the Data Protection Board of India as an adjudicatory body. The DPDP Rules, 2025 were notified in November 2025 with a phased 18-month implementation timeline, making compliance a live operational requirement rather than a future concern. Notable features include a unique 'she/her' drafting convention, no distinction between personal and sensitive personal data, and penalties reaching ₹250 crore for security failures.",
+    overview: "India’s Digital Personal Data Protection Act, 2023 (DPDP Act) is the country’s first comprehensive data protection law. It applies to digital personal data, including offline data that is later digitised, and to processing outside India connected with offering goods or services in India. It is built on consent and a closed list of legitimate uses, sets obligations for Data Fiduciaries and rights for Data Principals, and is enforced by the Data Protection Board of India. The DPDP Rules, 2025 were notified on 13 November 2025; the main obligations apply from 13 May 2027. Penalties under the Schedule go up to ₹250 crore per type of breach.",
     detailedContent: `
-<h2>What is the DPDP Act 2023?</h2>
-<p>The <strong>Digital Personal Data Protection Act, 2023</strong> (also known as DPDP Act or DPDPA-2023) is an act of the Parliament of India to provide for the processing of digital personal data in a manner that recognises both the right of individuals to protect their personal data and the need to process such personal data for lawful purposes.</p>
-<p><strong>Unique fact:</strong> This is the first Act of the Parliament of India where "she/her" pronouns were used, unlike the usual "he/him" pronouns.</p>
+<h2>What is the DPDP Act, 2023?</h2>
+<p>The <strong>Digital Personal Data Protection Act, 2023</strong> (DPDP Act) is India’s first comprehensive law on personal data. It applies to digital personal data processed in India — whether collected digitally or collected offline and digitised later — and to processing outside India connected with offering goods or services to people in India (section 3). It does not apply to personal data processed by an individual for personal or domestic purposes, or to personal data that the individual has made publicly available, or that is made public under a legal obligation (section 3(c)).</p>
+<p>The Act has 44 sections in nine chapters and a Schedule of penalties. The detailed procedures are in the <strong>Digital Personal Data Protection Rules, 2025</strong>, notified on 13 November 2025.</p>
 
-<h2>Timeline: From Bill to Act</h2>
-<ul>
-<li><strong>18 November 2022:</strong> The Ministry of Electronics and Information Technology released the Digital Personal Data Protection Bill, 2022 for public consultation.</li>
-<li><strong>5 July 2023:</strong> The cabinet approved the Digital Personal Data Protection Bill, 2023, which was the revised version of the 2022 bill.</li>
-<li><strong>3 August 2023:</strong> Digital Personal Data Protection Bill, 2023 was introduced in Lok Sabha, the lower house of the Parliament of India.</li>
-<li><strong>7 August 2023:</strong> Digital Personal Data Protection Bill, 2023 was passed by Lok Sabha.</li>
-<li><strong>9 August 2023:</strong> Digital Personal Data Protection Bill, 2023 was introduced and passed by Rajya Sabha, the upper house of the Parliament of India.</li>
-<li><strong>11 August 2023:</strong> President of India gave assent to the Digital Personal Data Protection Bill, 2023, which made it the Digital Personal Data Protection Act, 2023.</li>
-<li><strong>13 November 2025:</strong> Provisions in respect of establishment of the Data Protection Board of India brought into force.</li>
-</ul>
-
-<h2>Background: The Right to Privacy Verdict</h2>
-<p>On <strong>24 August 2017</strong>, the Supreme Court of India gave the Right to Privacy verdict. In the case of <em>Justice K. S. Puttaswamy (Retd.) and Anr. vs Union of India And Ors.</em>, the Supreme Court held that the Right to Privacy is a fundamental right protected under Article 21 and Part III of the Indian Constitution.</p>
-<p>After the verdict, the Government of India set up a data protection framework which started taking steps towards the creation of the data protection legislation after the Supreme Court of India's privacy verdict.</p>
-<p>On <strong>22 December 2017</strong>, the constitution of a committee of experts to deliberate on a data protection framework for India took place by the chairmanship of Justice B.N. Srikrishna.</p>
-<p>After the Government of India constituted an expert committee, the committee sought public consultation on various white papers on data protection framework for India.</p>
-<p>The Personal Data Protection Bill, 2018 draft was released. The committee of experts under chairmanship of Justice B.N. Srikrishna released their Data Protection Committee report.</p>
-<p>On <strong>14 August 2018</strong>, the Ministry of Electronics and Information Technology sought feedback on the Draft Personal Data Protection Bill.</p>
-
-<h2>Personal Data Protection Bill, 2019</h2>
-<p>The Ministry of Electronics and Information Technology set up a committee to study issues related to data protection. The committee was chaired by retired Supreme Court judge Justice B. N. Srikrishna. The committee submitted the draft version of Personal Data Protection in July 2018. The report was later modified several times by the Government of India and, after receiving the approval of central cabinet, the draft legislation was tabled in the Parliament of India on <strong>11 December 2019</strong>.</p>
-<p><strong>On 4 December 2019</strong>, after further deliberations, the Bill was approved by the cabinet ministry of India.</p>
-<p><strong>On 11 December 2019</strong>, the Personal Data Protection Bill, 2019 was tabled in Lok Sabha and referred to the Joint Parliamentary Committee.</p>
-<p><strong>On 16 December 2021</strong>, the standing committee submitted its report on the bill.</p>
-<p><strong>On 3 August 2022</strong>, the Personal Data Protection Bill, 2019 was withdrawn.</p>
-
-<h3>Aim of the 2019 Bill</h3>
-<p>The Bill aimed to provide for protection of the privacy of individuals relating to their personal data, specify the flow and usage of personal data, create a relationship of trust between persons and entities processing the personal data, protect the fundamental rights of individuals whose personal data are processed, create a framework for organisational and technical measures in processing of data, lay down norms for social media intermediary, cross-border transfer, accountability of entities processing personal data, remedies for unauthorised and harmful processing, and to establish a Data Protection Authority of India for the said purposes and for matters connected therewith or incidental thereto.</p>
-<p>It provided for extensive provisions around collection of consent, assessment of datasets, data flows and transfers of personal data, including to third countries and other aspects around anonymized and non-personal data.</p>
-
-<h3>Criticism and Withdrawal of the 2019 Bill</h3>
-<p>The revised 2019 Bill was criticized by <strong>Justice B. N. Srikrishna</strong>, the drafter of the original Bill, as having the ability to turn India into an <strong>"Orwellian State"</strong>. In an interview with Economic Times, Srikrishna said: <em>"The government can at any time access private data or government agency data on grounds of sovereignty or public order. This has dangerous implications."</em></p>
-<p>The role of social media intermediaries is being regulated more tightly on several fronts. The Wikimedia Foundation hoped that the PDP bill would prove the lesser evil compared with the Draft Information Technology [Intermediary Guidelines (Amendment) Rules] 2018.</p>
-<p>Forbes India reported that "there are concerns that the Bill gives the government blanket powers to access citizens' data."</p>
-<p>The bill, after being tabled, was referred to the JPC which was chaired by Meenakshi Lekhi. After it received criticism from stakeholders, opposition, and experts, the bill was withdrawn from the Parliament of India on <strong>3 August 2022</strong>.</p>
-
-<h2>Digital Personal Data Protection Bill, 2023</h2>
-<h3>Aim</h3>
-<p>The Bill provides for the processing of digital personal data in a manner that recognizes both the rights of the individuals to protect their personal data and the need to process such personal data for lawful purposes and for matters connected therewith or incidental thereto.</p>
-<p>The Digital Personal Data Protection Bill, 2023 is the draft version of the Digital Personal Data Protection Act, 2023. Initially the government released the Digital Personal Data Protection Bill, 2022 on <strong>18 November 2022</strong> for public consultation till 2 January 2023, and approved the revised version of the earlier draft, which was released for public consultation, making it the Digital Personal Data Protection Bill, 2023.</p>
-
-<h3>Timeline, Introduction and Passage</h3>
-<ul>
-<li><strong>18 November 2022:</strong> The Digital Personal Data Protection Bill, 2022 was released for public consultation; the deadline for receiving comments was 17 December 2022.</li>
-<li><strong>17 December 2022:</strong> The Ministry of Electronics and Information Technology extended the deadline for receiving public comments till 2 January 2023.</li>
-<li><strong>5 July 2023:</strong> The cabinet approved the Digital Personal Data Protection Bill, 2023, which is the revised version of the bill that was put up for public consultation earlier.</li>
-<li><strong>3 August 2023:</strong> The revised version of the Digital Personal Data Protection Bill, 2022 — which is the Digital Personal Data Protection Bill, 2023 — was introduced by <strong>Ashwini Vaishnaw</strong>, Minister of Electronics and Information Technology, in Lok Sabha.</li>
-<li><strong>7 August 2023:</strong> The bill was passed by Lok Sabha.</li>
-<li><strong>9 August 2023:</strong> The bill was introduced and passed in the upper house of the Indian Parliament, Rajya Sabha.</li>
-<li><strong>11 August 2023:</strong> <strong>Draupadi Murmu</strong>, President of India, gave assent to the Digital Personal Data Protection Bill, 2023, which made it the Digital Personal Data Protection Act, 2023.</li>
-</ul>
-
-<h2>Overview of the Act</h2>
-<p>The Act protects digital personal data (that is, the data by which a person may be identified) by providing for the following:</p>
-<ul>
-<li>The obligations of <strong>Data Fiduciaries</strong> (that is, persons, companies, and government entities who process data) for data processing (that is, collection, storage, or any other operation on personal data).</li>
-<li>The rights and duties of <strong>Data Principals</strong> (that is, the person to whom the data relates).</li>
-<li>Financial penalties for breach of rights, duties, and obligations.</li>
-<li>Establishment of the <strong>Data Protection Board of India</strong>.</li>
-</ul>
-
-<h2>DPDP Act vs GDPR: Key Differences</h2>
-<p>The DPDP Act, 2023 and the European Union's General Data Protection Regulation (GDPR) share similar principles but differ in key aspects. The DPDP Act applies only to digital personal data, while GDPR covers all forms of personal data. Unlike GDPR, the DPDP Act does not distinguish between personal and sensitive personal data. Both laws grant similar rights to individuals but differ in their approach to legal bases for data processing.</p>
+<h2>Timeline</h2>
 <table>
-<thead>
-<tr><th>Feature</th><th>DPDP Act 2023 (India)</th><th>GDPR (EU)</th></tr>
-</thead>
+<thead><tr><th>Date</th><th>Event</th></tr></thead>
 <tbody>
-<tr><td><strong>Scope</strong></td><td>Regulates digital personal data processing; includes extraterritorial application for offering goods/services in India.</td><td>Covers all personal data, digital or otherwise; applies to any organization processing data of individuals within the EU, irrespective of location.</td></tr>
-<tr><td><strong>Type of Data</strong></td><td>Limited to digital personal data.</td><td>Covers all personal data, including non-digital.</td></tr>
-<tr><td><strong>Legal Basis for Processing</strong></td><td>Consent required with some legitimate use cases (e.g., employment, legal obligations, emergencies). Does not include contractual necessity or legitimate interests.</td><td>Consent if alternative bases do not apply, e.g., legitimate interests, contractual necessity, legal obligations, emergencies ("vital interests"), etc.</td></tr>
-<tr><td><strong>Data Principal Rights</strong></td><td>Right to access, correction, erasure, grievance redressal. Unique rights: appoint another to exercise rights on data principal's behalf in event of death/incapacity.</td><td>Rights to be informed, access, rectification, erasure, restriction of processing, data portability, objection, not to be subject to automated decisions.</td></tr>
-<tr><td><strong>Cross-Border Data Transfers</strong></td><td>Permitted unless to jurisdictions restricted by Indian Government.</td><td>Permitted based on adequacy decisions.</td></tr>
+<tr><td>26 December 2011</td><td>Planning Commission constitutes the Group of Experts on Privacy chaired by Justice A.P. Shah (report submitted 16 October 2012)</td></tr>
+<tr><td>31 July 2017</td><td>MeitY constitutes the Committee of Experts chaired by Justice B.N. Srikrishna</td></tr>
+<tr><td>24 August 2017</td><td>Nine-judge bench in <em>Justice K.S. Puttaswamy (Retd.) v. Union of India</em> recognises privacy as a fundamental right</td></tr>
+<tr><td>27 July 2018</td><td>Srikrishna Committee submits its report and draft Personal Data Protection Bill, 2018</td></tr>
+<tr><td>11 December 2019</td><td>Personal Data Protection Bill, 2019 introduced in Lok Sabha and referred to a Joint Parliamentary Committee</td></tr>
+<tr><td>16 December 2021</td><td>Joint Parliamentary Committee (chaired by P.P. Chaudhary) tables its report</td></tr>
+<tr><td>3 August 2022</td><td>PDP Bill, 2019 withdrawn</td></tr>
+<tr><td>18 November 2022</td><td>Draft DPDP Bill, 2022 released for public consultation</td></tr>
+<tr><td>3–11 August 2023</td><td>DPDP Bill, 2023 introduced (3 August), passed by Lok Sabha (7 August) and Rajya Sabha (9 August), assent (11 August)</td></tr>
+<tr><td>13 November 2025</td><td>DPDP Rules, 2025 notified; Data Protection Board provisions brought into force</td></tr>
+<tr><td>13 November 2026</td><td>Registration of Consent Managers begins</td></tr>
+<tr><td>13 May 2027</td><td>Main obligations of Data Fiduciaries, Data Principal rights and penalties apply</td></tr>
 </tbody>
 </table>
 
-<h2>Data Protection Board of India</h2>
-<p>Under <strong>Section 18</strong> of the Digital Personal Data Protection Act, 2023, the Data Protection Board of India is a body that adjudicates the dispute(s) between those whose personal data has been given to a platform and the platform which has in turn breached the obligations under the law.</p>
-
-<h2>Rights and Provisions</h2>
+<h2>Key concepts</h2>
 <ul>
-<li>Right to access personal data.</li>
-<li>Right to correction and erasure of data.</li>
-<li>Right to revoke consent.</li>
-<li>Special provisions for the protection of data related to minors (under 18 children).</li>
-<li>Minimum penalty for breach is <strong>₹50 crore INR</strong>.</li>
-<li>The terms and conditions and information related to collection of data should be made available in all the <strong>22 languages</strong> in the 8th Schedule of the Indian Constitution.</li>
-<li>Right to grievance redressal.</li>
-<li>Right to nominate a consent manager to manage their data-related requests on behalf of a data principal (the right to nominate a person to exercise rights in case of death or incapacity).</li>
-<li>The Act does not permit processing which is detrimental to the well-being of children or involves their tracking, behavioral monitoring, or targeted advertising.</li>
-<li>The Act requires notification of data breaches to the Data Protection Board and affected individuals.</li>
+<li><strong>Data Principal</strong> — the individual to whom personal data relates; for a child, includes the parent, and for a person with disability, the lawful guardian (section 2(j)).</li>
+<li><strong>Data Fiduciary</strong> — anyone who alone or jointly decides the purpose and means of processing (section 2(i)).</li>
+<li><strong>Data Processor</strong> — anyone who processes on behalf of a Data Fiduciary (section 2(k)).</li>
+<li><strong>Child</strong> — an individual under 18 (section 2(f)).</li>
+<li><strong>Significant Data Fiduciary (SDF)</strong> — a Data Fiduciary notified by the Central Government on factors such as volume and sensitivity of data and risk to Data Principals (section 10). No SDF had been notified as of December 2026.</li>
+<li><strong>Consent Manager</strong> — a person registered with the Board who lets Data Principals give, manage, review and withdraw consent (sections 6(7)–(9); Rule 4).</li>
+</ul>
+<p>The Act does not create a separate category of sensitive personal data.</p>
+
+<h2>Grounds for processing</h2>
+<p>Personal data may be processed only for a lawful purpose, either with consent or for a “legitimate use” (section 4). Consent must be free, specific, informed, unconditional and unambiguous, given by a clear affirmative action, and limited to the data necessary for the specified purpose (section 6(1)); it can be withdrawn as easily as it was given (section 6(4)). A notice must accompany or precede the request for consent (section 5; Rule 3). The legitimate uses in section 7 are a closed list — for example, data voluntarily provided for a specified purpose, certain State functions, legal obligations, medical emergencies, disasters and employment purposes. There is no general “legitimate interests” ground.</p>
+
+<h2>Obligations of Data Fiduciaries</h2>
+<ul>
+<li>Responsibility for processing, including by Data Processors, engaged only under a valid contract (section 8(1)–(2)).</li>
+<li>Accuracy where data is used for decisions or disclosed (section 8(3)).</li>
+<li>Reasonable security safeguards (section 8(5)); Rule 6 sets minimum measures, including logs kept for at least one year.</li>
+<li>Intimation of every personal data breach to the Board and each affected Data Principal (section 8(6)); Rule 7 requires notice without delay and a detailed report to the Board within 72 hours.</li>
+<li>Erasure when consent is withdrawn or the purpose is no longer served, unless the law requires retention (section 8(7)); Rule 8 and the Third Schedule set a three-year period with 48 hours’ notice for large e-commerce, online gaming and social media platforms.</li>
+<li>A published contact person or DPO and an effective grievance mechanism (section 8(9)–(10)).</li>
+<li>Children: verifiable parental consent, and no tracking, behavioural monitoring or targeted advertising directed at children (section 9; Rules 10–12).</li>
+<li>SDFs: a DPO based in India, an independent data auditor, and periodic DPIAs and audits (section 10(2); Rule 13).</li>
 </ul>
 
-<h2>Exemptions Under the Act</h2>
-<p>The Act has made exemptions from the regulations related to the Act. They are:</p>
+<h2>Rights and duties of Data Principals</h2>
 <ul>
-<li>The processing of personal data is necessary for enforcing any legal right or claim.</li>
-<li>The processing of personal data by any court or tribunal or any other body in India which is entrusted by law with the performance of any judicial or quasi-judicial or regulatory or supervisory function, where such processing is necessary for the performance of such function.</li>
-<li>Personal data is processed in the interest of prevention, detection, investigation, or prosecution of any offence or contravention of any law for the time being in force in India.</li>
-<li>Personal data of Data Principals not within the territory of India is processed pursuant to any contract entered into with any person outside the territory of India by any person based in India.</li>
-<li>The processing is necessary for a scheme of compromise or arrangement or merger or amalgamation of two or more companies, or a reconstruction by way of demerger or otherwise of a company, or transfer of undertaking of one or more company to another company, or involving division of one or more companies, approved by a court or tribunal or other authority competent to do so by any law for the time being in force.</li>
-<li>The processing is for the purpose of ascertaining the financial information and assets and liabilities of any person who has defaulted in payment due on account of a loan or advance taken from a financial institution, subject to such processing being in accordance with the provisions regarding disclosure of information or data in any other law for the time being in force.</li>
+<li>Information about processing (section 11).</li>
+<li>Correction, completion, updating and erasure (section 12).</li>
+<li>Grievance redressal, which must be used before approaching the Board (section 13); Rule 14 sets an outer limit of 90 days for responses.</li>
+<li>Nomination of another person to exercise rights in case of death or incapacity (section 14).</li>
+<li>Duties, such as not filing false or frivolous complaints (section 15), with a penalty of up to ₹10,000.</li>
+</ul>
+<p>There is no right to data portability and no specific right concerning automated decision-making.</p>
+
+<h2>Cross-border transfers and localisation</h2>
+<p>Transfers outside India are allowed except to countries or territories the Central Government restricts by notification (section 16(1)). No such notification had been issued as of December 2026. Stricter sector laws continue to apply (section 16(2)) — for example, RBI’s 2018 directive that payment system data be stored only in India. Rule 15 lets the Government specify requirements for making data available to foreign States, and Rule 13(4) allows specified data of SDFs to be restricted from leaving India.</p>
+
+<h2>Data Protection Board of India and penalties</h2>
+<p>The Data Protection Board of India was established under section 18 with effect from 13 November 2025. It inquires into breaches, can impose penalties, and appeals lie to the Telecom Disputes Settlement and Appellate Tribunal within 60 days (section 29). Penalties are set by the Schedule as maximums for each type of breach — they are ceilings, not minimums:</p>
+<table>
+<thead><tr><th>Breach</th><th>Maximum penalty</th></tr></thead>
+<tbody>
+<tr><td>Failure to take reasonable security safeguards to prevent a personal data breach</td><td>₹250 crore</td></tr>
+<tr><td>Failure to intimate a personal data breach</td><td>₹200 crore</td></tr>
+<tr><td>Breach of obligations relating to children</td><td>₹200 crore</td></tr>
+<tr><td>Breach of additional obligations of SDFs</td><td>₹150 crore</td></tr>
+<tr><td>Breach of duties of Data Principals</td><td>₹10,000</td></tr>
+<tr><td>Breach of a voluntary undertaking accepted by the Board</td><td>Up to the amount applicable to the breach</td></tr>
+<tr><td>Any other breach of the Act or Rules</td><td>₹50 crore</td></tr>
+</tbody>
+</table>
+<p>In deciding the amount, the Board considers the factors in section 33(2), such as the nature, gravity and duration of the breach and the steps taken to mitigate it. Penalties go to the Consolidated Fund of India (section 34); the Act does not provide compensation to affected individuals.</p>
+
+<h2>Exemptions</h2>
+<p>Section 17(1) exempts certain processing from most obligations — for example, enforcing legal rights, judicial and regulatory functions, preventing or investigating offences, processing data of non-residents under a contract with a foreign person, approved mergers and schemes, and ascertaining the assets of loan defaulters. Section 17(2) allows the Government to exempt notified State instrumentalities and processing for research, archiving or statistics, and section 17(3) allows exemptions for notified classes of Data Fiduciaries, including startups.</p>
+
+<h2>Status and open questions (December 2026)</h2>
+<ul>
+<li>The Board is established but its Chairperson and Members had not been appointed as of late 2026.</li>
+<li>Petitions concerning the Act are pending before the Supreme Court, which issued notice on 27 October 2026 and listed the matter for 9 December 2026.</li>
+<li>No Significant Data Fiduciaries and no restricted countries under section 16 had been notified.</li>
 </ul>
 
-<h2>Criticism of the Act</h2>
-<p>Several points of criticism have been recorded by the Editors Guild of India, Press Club of India, RTI activists, and the INDIA Bloc.</p>
-<p><strong>Main criticism:</strong> The Act is only applicable to the data collected digitally and when offline data gets digitized. Not having applicability on offline personal data was criticized, as there is no framework on how such data is handled.</p>
-
-<h2>Quick Summary</h2>
+<h2>Quick summary</h2>
 <table>
 <tbody>
-<tr><td><strong>Full Name</strong></td><td>Digital Personal Data Protection Act, 2023</td></tr>
-<tr><td><strong>Also Known As</strong></td><td>DPDP Act / DPDPA-2023</td></tr>
-<tr><td><strong>Passed</strong></td><td>11 August 2023</td></tr>
-<tr><td><strong>Board Established</strong></td><td>13 November 2025</td></tr>
-<tr><td><strong>Scope</strong></td><td>Digital personal data only</td></tr>
-<tr><td><strong>Regulator</strong></td><td>Data Protection Board of India</td></tr>
-<tr><td><strong>Minimum Penalty</strong></td><td>₹50 crore</td></tr>
-<tr><td><strong>Unique Feature</strong></td><td>First Indian Act using "she/her" pronouns</td></tr>
-<tr><td><strong>Key Difference from GDPR</strong></td><td>No distinction between personal and sensitive personal data; consent-first model</td></tr>
+<tr><td>Law</td><td>Digital Personal Data Protection Act, 2023; DPDP Rules, 2025</td></tr>
+<tr><td>Regulator</td><td>Data Protection Board of India</td></tr>
+<tr><td>Scope</td><td>Digital personal data (including offline data later digitised); extraterritorial for offering goods or services in India</td></tr>
+<tr><td>Grounds</td><td>Consent or a section 7 legitimate use</td></tr>
+<tr><td>Breach reporting</td><td>Every breach, to the Board and affected individuals; detailed report within 72 hours</td></tr>
+<tr><td>DPO</td><td>Mandatory only for Significant Data Fiduciaries</td></tr>
+<tr><td>Maximum penalty</td><td>₹250 crore per Schedule entry</td></tr>
+<tr><td>Main obligations apply</td><td>13 May 2027</td></tr>
 </tbody>
 </table>
 `,
@@ -323,8 +298,8 @@ export const countries: Country[] = [
       { title: 'Penalties & Enforcement', status: 'Addressed', icon: 'AlertTriangle' },
       { title: 'Sector-Specific Rules', status: 'Partial', icon: 'Database' },
       { title: 'Cookie/Tracking', status: 'Partial', icon: 'FileText' },
-      { title: 'AI & Automated Decisions', status: 'Addressed', icon: 'Scale' },
-      { title: 'Data Localisation', status: 'Addressed', icon: 'Database' },
+      { title: 'AI & Automated Decisions', status: 'None', icon: 'Scale' },
+      { title: 'Data Localisation', status: 'Partial', icon: 'Database' },
       { title: 'Significant Data Fiduciary', status: 'Addressed', icon: 'Shield' },
       { title: 'Government Data', status: 'Addressed', icon: 'Building' },
     ],
@@ -337,7 +312,7 @@ export const countries: Country[] = [
     authority: 'Personal Information Protection Commission (PPC)',
     region: 'Asia',
     level: 'Comprehensive',
-    overview: "Japan's APPI, amended in 2022, is Asia's oldest data protection law. It establishes a national commission, provides comprehensive rights to individuals, and imposes obligations on data controllers. Japan has received adequacy recognition from the EU.",
+    overview: "Japan’s Act on the Protection of Personal Information (APPI), enacted in 2003 and substantially amended with effect from 2017 and 2022, is supervised by the Personal Information Protection Commission. It provides rights for individuals, rules on third-party provision and cross-border transfers, and mandatory breach reporting in specified cases. Japan and the EU recognise each other’s frameworks as adequate (mutual adequacy since 2019).",
     detailedContent: `
 <h2>What is the APPI?</h2>
 <p>The <strong>Act on the Protection of Personal Information</strong> (Act No. 57 of 2003) — the "APPI" — is Japan's comprehensive data protection law. It was enacted in 2003 and fully enforced from <strong>1 April 2005</strong>, making it the first comprehensive data protection statute in Asia.</p>
@@ -487,7 +462,7 @@ export const countries: Country[] = [
       { title: 'Penalties & Enforcement', status: 'Addressed', icon: 'AlertTriangle' },
       { title: 'Sector-Specific Rules', status: 'Partial', icon: 'Database' },
       { title: 'Cookie/Tracking', status: 'Partial', icon: 'FileText' },
-      { title: 'AI & Automated Decisions', status: 'Addressed', icon: 'Scale' },
+      { title: 'AI & Automated Decisions', status: 'None', icon: 'Scale' },
       { title: 'Data Localisation', status: 'Partial', icon: 'Database' },
       { title: 'Significant Data Fiduciary', status: 'Addressed', icon: 'Shield' },
       { title: 'Government Data', status: 'Addressed', icon: 'Building' },
@@ -1277,11 +1252,14 @@ export const countries: Country[] = [
     name: 'Indonesia',
     flag: '🇮🇩',
     lawName: 'Personal Data Protection Law (PDP Law)',
-    authority: 'President of Indonesia',
+    authority: "Ministry of Communication and Digital Affairs (interim); dedicated PDP Authority not yet established",
     region: 'Asia',
     level: 'Moderate',
-    overview: "Indonesia's PDP Law, enacted in 2022, establishes a comprehensive but evolving framework. The law introduces important concepts like data subject rights and obligations for data controllers, though the independent authority is not yet fully operational.",
+    overview: "Indonesia’s Law No. 27 of 2022 on Personal Data Protection (PDP Law) is the country’s first comprehensive data protection law, with obligations applying since October 2024. Government Regulation No. 33 of 2026, issued on 16 July 2026, implements the law and takes effect on 16 January 2027. The independent PDP Authority required by the law had not been established as of mid-2026; until then the Ministry of Communication and Digital Affairs oversees implementation.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Government Regulation No. 33 of 2026 implementing the PDP Law was issued on 16 July 2026 and takes effect on 16 January 2027. The PDP Authority had not been established as of mid-2026.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the PDP Law 2022?</h2>
 <p>The <strong>Personal Data Protection Law of the Republic of Indonesia</strong> (Indonesian: <em>Undang-Undang tentang Pelindungan Data Pribadi</em>), officially <strong>Law No. 27 of 2022</strong> and commonly known as the <strong>PDP Law</strong>, is Indonesia's first comprehensive data protection statute. Enacted on <strong>17 October 2022</strong> by the Indonesian House of Representatives (DPR) and signed into law by President Joko Widodo the same day, the PDP Law came into formal effect on <strong>17 October 2024</strong> following a <strong>two-year transitional period</strong> mandated by Article 76 of the Law.</p>
@@ -1722,12 +1700,15 @@ export const countries: Country[] = [
     id: 'vietnam',
     name: 'Vietnam',
     flag: '🇻🇳',
-    lawName: 'Personal Data Protection Decree (PDPD)',
+    lawName: "Law on Personal Data Protection (Law No. 91/2025/QH15)",
     authority: 'Ministry of Public Security',
     region: 'Asia',
-    level: 'Moderate',
-    overview: "Vietnam's PDPD 2023 introduces a comprehensive framework for personal data processing. The law, enforced by the Ministry of Public Security, establishes rights for individuals and obligations for data controllers.",
+    level: "Comprehensive",
+    overview: "Vietnam’s Law on Personal Data Protection (Law No. 91/2025/QH15), passed on 26 June 2025, took effect on 1 January 2026 together with Decree No. 356/2025/ND-CP, which replaced Decree No. 13/2023/ND-CP. The Ministry of Public Security (through its cybersecurity department, A05) supervises compliance. The law sits alongside the Law on Data, in force since 1 July 2025.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Decree 13/2023 has been replaced. Since 1 January 2026, personal data protection in Vietnam is governed by Law No. 91/2025/QH15 and Decree No. 356/2025/ND-CP.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the PDPD 2023 (Decree 13)?</h2>
 <p>Vietnam's <strong>Decree No. 13/2023/ND-CP on Personal Data Protection</strong> (Vietnamese: <em>Nghị định số 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân</em>), commonly known as <strong>Decree 13</strong> or the <strong>PDPD</strong>, is Vietnam's first comprehensive personal data protection instrument. Issued by the Government on <strong>3 February 2023</strong> and effective from <strong>1 July 2023</strong>, Decree 13 represents a major milestone in Vietnam's data protection landscape, replacing the previously fragmented sectoral regime that had been governed by various instruments — most notably the <em>Cybersecurity Law 2018</em>, the <em>Civil Code 2015</em>, the <em>Law on Protection of Consumers' Rights 2010</em>, and a series of sectoral regulations.</p>
@@ -2548,12 +2529,15 @@ export const countries: Country[] = [
     id: 'bangladesh',
     name: 'Bangladesh',
     flag: '🇧🇩',
-    lawName: 'Data Protection Act 2023',
-    authority: 'Digital Security Agency',
+    lawName: "Personal Data Protection Ordinance, 2025 (Ordinance No. 61 of 2025)",
+    authority: "National Data Governance Authority (under the National Data Governance Ordinance, 2025)",
     region: 'Asia',
     level: 'Moderate',
-    overview: "Bangladesh's Data Protection Act 2023 establishes a framework for data protection in the country. The law applies to both public and private sectors and includes provisions for data subject rights and obligations for data controllers.",
+    overview: "Bangladesh’s first comprehensive data protection framework is the Personal Data Protection Ordinance, 2025, approved by the interim government on 9 October 2025 and issued on 6 November 2025, together with the National Data Governance Ordinance, 2025, which creates the authority that enforces it. The Ordinance treats individuals as owners of their personal data and requires consent for collection and use, but civil society groups have criticised its broad exemptions. An amending ordinance followed in 2026; check the current consolidated text.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>There is no ‘Data Protection Act 2023’. Bangladesh’s framework is the Personal Data Protection Ordinance, 2025 (Ordinance No. 61 of 2025), issued on 6 November 2025, with enforcement by the authority under the National Data Governance Ordinance, 2025.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Data Protection Act 2023?</h2>
 <p>The <strong>Data Protection Act 2023</strong> (Bengali: তথ্য সুরক্ষা আইন ২০২৩) is Bangladesh's proposed comprehensive data protection statute, drafted by the Information and Communication Technology Division (ICT Division) of the Ministry of Posts, Telecommunications and Information Technology. The Bill was circulated for public consultation in <strong>July 2023</strong> and has been undergoing successive revisions, with an updated draft in <strong>2024</strong>. As of the latest publicly available version, the Bill has been approved in principle by the Cabinet and is pending enactment by Parliament (the Jatiya Sangsad). It is anticipated to be enacted in 2024–2025, with the law coming into force after a transitional period of 12–24 months.</p>
@@ -2783,7 +2767,7 @@ export const countries: Country[] = [
     authority: 'Data Protection Authority (DPA)',
     region: 'Asia',
     level: 'Moderate',
-    overview: "Sri Lanka's PDPA, effective 2022, establishes a moderate framework for data protection. The law creates a Data Protection Authority and provides rights to data subjects.",
+    overview: "Sri Lanka enacted the Personal Data Protection Act, No. 9 of 2022, which provides for a Data Protection Authority, rights for data subjects and obligations for controllers and processors. The Act has since been amended and its operative provisions are being brought into force in stages; check the current commencement orders before relying on specific obligations.",
     detailedContent: `
 
 <h2>What is the PDPA 2022?</h2>
@@ -5838,12 +5822,15 @@ export const countries: Country[] = [
     id: 'mexico',
     name: 'Mexico',
     flag: '🇲🇽',
-    lawName: 'Ley Federal de Protección de Datos Personales (LFPD)',
-    authority: 'INAI (National Institute for Transparency)',
+    lawName: "Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP, 2025)",
+    authority: "Secretaría Anticorrupción y Buen Gobierno (Ministry of Anti-Corruption and Good Governance)",
     region: 'Americas',
     level: 'Comprehensive',
-    overview: "Mexico's LFPD, effective 2010, is a comprehensive data protection law that applies to both public and private sectors. The INAI is the independent authority responsible for enforcement.",
+    overview: "Mexico replaced its 2010 private-sector data protection law with a new Federal Law on the Protection of Personal Data Held by Private Parties, published on 20 March 2025 and in force from 21 March 2025. The former independent regulator, INAI, was dissolved; its private-sector data protection functions passed to the Ministry of Anti-Corruption and Good Governance, whose decisions can be challenged through amparo proceedings before specialised courts.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>The 2010 law and INAI described below have been replaced. Since 21 March 2025 the new LFPDPPP applies, supervised by the Secretaría Anticorrupción y Buen Gobierno.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the LFPDPPP?</h2>
 <p>Mexico's primary private-sector data protection law is the <strong>Federal Law on the Protection of Personal Data Held by Private Parties</strong> (Ley Federal de Protección de Datos Personales en Posesión de los Particulares, or <strong>LFPDPPP</strong>), published in the Official Gazette of the Federation (Diario Oficial de la Federación) on 5 July 2010 and effective from 17 July 2010. The LFPDPPP establishes the principles, rights, obligations, and procedures that govern the processing of personal data by private parties (individuals and legal entities) in Mexico. The law is principle-based and resembles — though predates — the GDPR in many of its structural choices, including its dual regime for "personal data" and "sensitive personal data", its catalogue of data subject rights, and its enforcement by an autonomous regulator.</p>
@@ -6173,12 +6160,15 @@ export const countries: Country[] = [
     id: 'chile',
     name: 'Chile',
     flag: '🇨🇱',
-    lawName: 'Law No. 19,628 on Protection of Private Life',
-    authority: 'Agency for Data Protection',
+    lawName: "Law No. 19,628 as amended by Law No. 21,719",
+    authority: "Personal Data Protection Agency (Agencia de Protección de Datos Personales) — being set up",
     region: 'Americas',
-    level: 'Moderate',
-    overview: "Chile's Data Protection Law, though established, provides a moderate level of protection. The law is currently being updated to strengthen the framework and create an independent data protection authority.",
+    level: "Substantial",
+    overview: "Chile’s Law No. 19,628 (1999) remains in force while a major reform takes shape. Law No. 21,719, published on 13 December 2024, modernises the law along GDPR lines and creates an independent Personal Data Protection Agency. It was due to apply from 1 December 2026, but Law No. 21,855, published on 23 November 2026, postponed its entry into force to 15 October 2027.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Law No. 21,719 will now enter into force on 15 October 2027, after Law No. 21,855 (published 23 November 2026) postponed the original 1 December 2026 date. Until then Law No. 19,628 applies.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is Law 19,628?</h2>
 <p>Chile's principal data protection statute is <strong>Law No. 19,628 on the Protection of Private Life (Ley sobre Protección de la Vida Privada)</strong>, published in the Official Gazette on 28 August 1999. Commonly referred to as the Chilean Data Protection Law, Law 19,628 regulates the processing of personal data — defined as data concerning identified or identifiable natural persons — held in public or private registries, whether automated or not. The law establishes the rights of data subjects, the obligations of controllers, and the role of the Council for Transparency (Consejo para la Transparencia, CPLT) as the supervisory authority for public-sector data, with civil courts playing the primary enforcement role for private-sector violations.</p>
@@ -6684,11 +6674,11 @@ export const countries: Country[] = [
     id: 'saudi-arabia',
     name: 'Saudi Arabia',
     flag: '🇸🇦',
-    lawName: 'Personal Data Protection Law (PDPL) 2021',
+    lawName: "Personal Data Protection Law (Royal Decree M/19 of 2021, as amended 2023)",
     authority: 'Saudi Data & AI Authority (SDAIA)',
     region: 'Middle East',
     level: 'Substantial',
-    overview: "Saudi Arabia's PDPL, effective 2023, applies to processing of personal data within Saudi Arabia and extraterritorially. SDAIA oversees enforcement. The law includes data localisation provisions and imposes significant penalties for non-compliance.",
+    overview: "Saudi Arabia’s Personal Data Protection Law came into force on 14 September 2023, with a one-year transition, and has been enforceable since 14 September 2024. SDAIA supervises it, with implementing regulations on general obligations and on transfers outside the Kingdom. The law applies to processing in Saudi Arabia and to processing of residents’ data by entities outside the Kingdom.",
     detailedContent: `
 
 <h2>What is the Saudi PDPL?</h2>
@@ -6859,11 +6849,14 @@ export const countries: Country[] = [
     name: 'United Arab Emirates',
     flag: '🇦🇪',
     lawName: 'Federal Decree-Law No. 45 of 2021',
-    authority: 'Ministry of AI & Data',
+    authority: "UAE Artificial Intelligence and Data Authority (established June 2026, absorbing the UAE Data Office); DIFC and ADGM have their own regulators",
     region: 'Middle East',
     level: 'Substantial',
-    overview: "The UAE's Federal Data Protection Law, effective 2022, establishes a comprehensive framework for protecting personal data. The law applies to all organizations operating in the UAE and includes provisions for data subject rights and cross-border transfers.",
+    overview: "The UAE’s federal Personal Data Protection Law (Federal Decree-Law No. 45 of 2021) has been in force since 2 January 2022, but its Executive Regulations had not been issued as of 2026, which limits enforcement. In June 2026 the UAE created a federal Artificial Intelligence and Data Authority that absorbs the UAE Data Office. The DIFC and ADGM free zones have separate data protection laws and regulators.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>The federal PDPL’s Executive Regulations had still not been issued in 2026. On 14 June 2026 a federal Artificial Intelligence and Data Authority was created, absorbing the UAE Data Office.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the UAE Federal Data Protection Law?</h2>
 <p>The United Arab Emirates regulates personal data protection at the federal level through <strong>Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data</strong> (Arabic: مرسوم اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية), issued on 9 November 2021 (corresponding to 4 Rabi al-Awwal 1443H) and published in Official Gazette Issue No. 728 of 2021. The Law came into effect on <strong>2 January 2022</strong>, with a transitional grace period that ended on <strong>2 January 2023</strong> for compliance with most substantive obligations, extended further for certain cross-border transfer requirements until 20 October 2023 and, by Cabinet decision in late 2023, to additional deadlines in 2024 and 2025 for specific sectors.</p>
@@ -7034,12 +7027,15 @@ export const countries: Country[] = [
     id: 'israel',
     name: 'Israel',
     flag: '🇮🇱',
-    lawName: 'Privacy Protection Law, 1981',
+    lawName: "Protection of Privacy Law, 5741-1981 (as amended by Amendment No. 13)",
     authority: 'Privacy Protection Authority (PPA)',
     region: 'Middle East',
-    level: 'Moderate',
-    overview: "Israel's Privacy Protection Law, though established, has moderate coverage. The law is currently under review and expected to be updated to provide a more comprehensive framework in line with international standards.",
+    level: "Substantial",
+    overview: "Israel’s Protection of Privacy Law, 1981 was comprehensively reformed by Amendment No. 13, adopted on 5 August 2024 and in force from 14 August 2025. The amendment updates core definitions, adds special-sensitivity data, strengthens the Privacy Protection Authority’s supervisory powers and administrative fines, and allows statutory damages. Israel holds an EU adequacy decision.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Amendment No. 13 to the Protection of Privacy Law entered into force on 14 August 2025, substantially expanding obligations and the Privacy Protection Authority’s enforcement powers.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Israeli Privacy Protection Law?</h2>
 <p>The <strong>Privacy Protection Law 5741-1981</strong> (Hebrew: חוק הגנת הפרטיות, <em>Chok Haganat HaPratiyut</em>) is Israel's primary data protection statute. Originally enacted in 1981, it received a comprehensive amendment in 1996 (the "Privacy Protection Amendment") that introduced substantive data protection rules, including the database registration regime, the consent and purpose-limitation principles, and the security requirements. Together with its subordinate <strong>Privacy Protection Regulations</strong>, the Law constitutes one of the oldest, longest-standing, and most actively enforced data protection frameworks outside Europe.</p>
@@ -7211,10 +7207,10 @@ export const countries: Country[] = [
     name: 'Qatar',
     flag: '🇶🇦',
     lawName: 'Personal Data Protection Law No. 13 of 2016',
-    authority: 'Ministry of Transport and Communications',
+    authority: "National Data Privacy Office, National Cyber Security Agency (NCSA)",
     region: 'Middle East',
     level: 'Moderate',
-    overview: "Qatar's Personal Data Protection Law, effective 2016, provides a moderate framework. The law applies to both public and private sectors and establishes obligations for data controllers.",
+    overview: "Qatar’s Law No. 13 of 2016 on the protection of personal data privacy (PDPPL), in effect since 2017, was the first general data protection law in the GCC. It is supervised by the National Data Privacy Office of the National Cyber Security Agency, which has issued guidelines and binding decisions. The Qatar Financial Centre has a separate regime.",
     detailedContent: `
 
 <h2>What is the Qatar Data Protection Law?</h2>
@@ -7379,10 +7375,10 @@ export const countries: Country[] = [
     name: 'Bahrain',
     flag: '🇧🇭',
     lawName: 'Personal Data Protection Law (PDPL)',
-    authority: 'Ministry of Interior',
+    authority: "Personal Data Protection Authority",
     region: 'Middle East',
     level: 'Moderate',
-    overview: "Bahrain's PDPL, effective 2023, establishes a moderate framework for data protection. The law applies to both public and private sectors and includes provisions for data subject rights.",
+    overview: "Bahrain’s Personal Data Protection Law (Law No. 30 of 2018) has applied since 1 August 2019 to processing in Bahrain and by entities established there. It covers both public and private sectors and gives individuals rights of access, correction and objection; check current implementing resolutions for transfer and notification requirements.",
     detailedContent: `
 
 <h2>What is the Bahrain PDPL?</h2>
@@ -7556,12 +7552,15 @@ export const countries: Country[] = [
     id: 'kuwait',
     name: 'Kuwait',
     flag: '🇰🇼',
-    lawName: 'Personal Data Protection Law',
-    authority: 'Ministry of Commerce and Industry',
+    lawName: "CITRA Data Privacy Protection Regulation (Decision No. 26 of 2024)",
+    authority: "Communication and Information Technology Regulatory Authority (CITRA)",
     region: 'Middle East',
     level: 'Moderate',
-    overview: "Kuwait's Personal Data Protection Law is currently being developed, with a draft framework expected to align with international standards, including provisions for data subject rights and obligations for data controllers.",
+    overview: "Kuwait has no single general data protection statute. CITRA’s Data Privacy Protection Regulation, reissued as Decision No. 26 of 2024 (replacing Regulation No. 42 of 2021), applies to CITRA-licensed telecommunications and IT service providers. Other rules come from the E-Transactions Law, the Cybercrime Law and sector instruments.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>Kuwait has no general personal data protection law. The main instrument is CITRA Decision No. 26 of 2024, which applies to CITRA-licensed telecom and IT service providers.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Kuwait Personal Data Protection Law?</h2>
 <p>The <strong>Personal Data Protection Law</strong> — Law No. 20 of 2020 (Arabic: القانون رقم 20 لسنة 2020 بشأن حماية البيانات الشخصية) — is Kuwait's primary data protection statute. Issued on 10 May 2020 (corresponding to 18 Ramadan 1441H) and published in Official Gazette Issue No. 1381 of 17 May 2020, the Law was originally scheduled to come into force on 27 October 2020. Following multiple postponements to allow implementation of the supervisory authority and the issuance of executive regulations, the Law became fully effective on <strong>1 January 2025</strong> following the issuance of the long-awaited Executive Regulations in late 2024.</p>
@@ -8132,12 +8131,15 @@ export const countries: Country[] = [
     id: 'nigeria',
     name: 'Nigeria',
     flag: '🇳🇬',
-    lawName: 'Nigeria Data Protection Regulation (NDPR)',
-    authority: 'Nigeria Data Protection Bureau (NDPB)',
+    lawName: "Nigeria Data Protection Act, 2023",
+    authority: "Nigeria Data Protection Commission (NDPC)",
     region: 'Africa',
-    level: 'Moderate',
-    overview: "Nigeria's NDPR, effective 2019, is a moderate framework that applies to all organizations processing personal data. The NDPB is the regulatory authority responsible for enforcing compliance.",
+    level: "Substantial",
+    overview: "Nigeria’s Data Protection Act, 2023 replaced the earlier regulation-based framework (the 2019 NDPR) with a statute and established the Nigeria Data Protection Commission. The NDPC issued a General Application and Implementation Directive in 2025 and has begun enforcement, including fines.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>The NDPR and the NDPB described below have been superseded by the Nigeria Data Protection Act, 2023 and the Nigeria Data Protection Commission, which issued its General Application and Implementation Directive in 2025.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Nigeria Data Protection Act 2023?</h2>
 <p>The <strong>Nigeria Data Protection Act (NDPA), 2023</strong> is Nigeria's principal data protection statute. It was signed into law by President Bola Ahmed Tinubu on <strong>12 June 2023</strong>, following passage by the National Assembly. The Act <strong>repealed and replaced</strong> the <strong>Nigeria Data Protection Regulation (NDPR) 2019</strong>, which had been issued as a subsidiary instrument by the National Information Technology Development Agency (NITDA) under the NITDA Act 2007. The NDPA 2023 elevated data protection to primary legislation, providing a firmer constitutional foundation and a more robust enforcement architecture.</p>
@@ -8348,11 +8350,14 @@ export const countries: Country[] = [
     name: 'Egypt',
     flag: '🇪🇬',
     lawName: 'Data Protection Law No. 151 of 2020',
-    authority: 'Egyptian Data Protection Center (EDPC)',
+    authority: "Personal Data Protection Center (PDPC)",
     region: 'Africa',
     level: 'Moderate',
-    overview: "Egypt's Data Protection Law, effective 2020, establishes a moderate framework for data protection. The EDPC is the regulatory authority responsible for enforcement and oversight.",
+    overview: "Egypt’s Personal Data Protection Law (Law No. 151 of 2020) is supervised by the Personal Data Protection Center. Its long-awaited Executive Regulations were issued by Ministerial Decision No. 816 of 2025, starting a one-year compliance period, and introduce licensing, transfer and notification requirements.",
     detailedContent: `
+<h2>Status update (December 2026)</h2>
+<p><strong>The Executive Regulations to Law No. 151 of 2020 were issued by Ministerial Decision No. 816 of 2025, with a one-year compliance period.</strong> Where the background below describes earlier law or institutions, this update takes priority.</p>
+
 
 <h2>What is the Egyptian Data Protection Law?</h2>
 <p>Egypt's principal data protection statute is <strong>Personal Data Protection Law No. 151 of 2020</strong> (also referred to as the Egyptian Personal Data Protection Law, or "PDPL"). The Law was promulgated by the Egyptian Parliament on <strong>13 October 2020</strong> and published in the Official Gazette on <strong>17 October 2020</strong>. It came into force on <strong>13 October 2021</strong> — that is, one year after the date of its publication, with the Executive Regulations (issued by Prime Ministerial Decree No. 2973 of 2021) published in October 2021.</p>
@@ -9182,7 +9187,7 @@ export const countries: Country[] = [
     authority: 'Office of the Australian Information Commissioner (OAIC)',
     region: 'Oceania',
     level: 'Substantial',
-    overview: "Australia's Privacy Act, effective 1988, is a substantial framework. The OAIC is the independent authority that enforces compliance and provides guidance on the law.",
+    overview: "Australia’s Privacy Act 1988 and its 13 Australian Privacy Principles apply to Australian Government agencies and most businesses with annual turnover above A$3 million, supervised by the OAIC. The first tranche of reforms in late 2024 added a statutory tort for serious invasions of privacy (in force from June 2025), new civil penalty tiers and transparency rules for automated decisions; further reforms are under consultation.",
     detailedContent: `
 
 <h2>What is the Privacy Act 1988?</h2>

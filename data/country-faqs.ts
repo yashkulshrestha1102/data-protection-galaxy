@@ -320,21 +320,21 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'indonesia': [
   {
-    q: "What administrative fines apply under Indonesia's PDP Law 2022?",
-    a: "Under Article 57 of Law No. 27 of 2022 (effective 17 October 2022 with a 2-year transition ending October 2024), administrative sanctions include written warnings, temporary suspension of personal data processing activities, administrative fines of up to 2% of annual revenue or annual turnover (whichever applies), and removal or destruction of personal data. Fines are imposed by the Ministry of Communications and Information Technology (Kominfo), which issued Implementing Regulation PP 71 of 2019 and continues to refine enforcement guidance."
+    q: "What is the current status of Indonesia's PDP Law?",
+    a: "Law No. 27 of 2022 on Personal Data Protection was enacted on 17 October 2022 with a two-year transition that ended in October 2024. Government Regulation No. 33 of 2026, which implements the law in detail, was issued on 16 July 2026 and takes effect on 16 January 2027. The independent PDP Authority that the law requires had not been established as of mid-2026; the Ministry of Communication and Digital Affairs oversees implementation in the meantime."
   },
   {
-    q: "Is a Data Protection Officer mandatory under Indonesia's PDP Law?",
-    a: "Article 53 of the PDP Law requires both public bodies and private entities acting as Data Controllers to appoint a Data Protection Officer (DPO). The DPO must be an Indonesian national, possess relevant expertise, and oversee compliance, conduct data protection impact assessments, and serve as the contact point with Kominfo and data subjects. Processors are also encouraged but not strictly mandated to appoint a DPO under the implementing regulations."
+    q: "What sanctions apply under Indonesia's PDP Law?",
+    a: "The PDP Law provides administrative sanctions including written warnings, temporary suspension of processing, erasure of personal data and administrative fines of up to 2% of annual revenue. It also contains criminal offences for unlawfully obtaining, disclosing or using personal data."
   },
   {
-    q: "How does Indonesia's PDP Law handle breach notification?",
-    a: "Article 46 requires Data Controllers to notify Kominfo in writing within 3×24 hours (72 hours) of becoming aware of a personal data breach that may harm data subjects, accompanied by details of the breach, mitigation steps, and recovery measures. Affected data subjects must be notified in writing without delay, and a follow-up written notification must be provided once the breach has been resolved — failure to comply carries administrative fines of up to 2% of annual revenue."
+    q: "How quickly must a breach be notified in Indonesia?",
+    a: "The PDP Law requires the controller to give written notice of a personal data protection failure to the affected data subjects and the authority within 3 x 24 hours (72 hours), describing the data affected, when and how it happened, and the handling and recovery measures."
   },
   {
-    q: "What are the cross-border transfer rules under Indonesia's PDP Law?",
-    a: "Article 56 permits transfer of personal data outside Indonesia only if (a) the recipient country has 'equivalent' personal data protection (with Kominfo to publish a country list), (b) the recipient provides adequate guarantees in a binding agreement, or (c) the data subject has given explicit consent. Unlike the GDPR, the consent route is permitted even without adequacy, but transfers of sensitive data (Article 17) require additional safeguards such as pseudonymisation or encryption."
-  },
+    q: "When is a Data Protection Officer required in Indonesia, and how do transfers work?",
+    a: "A DPO is required where processing is for public services, where the controller's core activities involve large-scale, regular and systematic monitoring, or where core activities involve large-scale processing of specific (sensitive) personal data. Transfers abroad are allowed where the destination offers an equal or higher level of protection; otherwise adequate and binding safeguards are needed, and failing both, the data subject's consent."
+  }
 ],
   'thailand': [
   {
@@ -356,21 +356,21 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'vietnam': [
   {
-    q: "What penalties apply under Vietnam's Decree 13/2023 on Personal Data Protection?",
-    a: "Decree 13/2023/NĐ-CP (effective 1 July 2023) is the first comprehensive PDP regulation in Vietnam, layered on the 2018 Cybersecurity Law. It imposes administrative fines ranging from VND 20 million to VND 200 million (approx. USD 850–8,500) for most violations, but the cumulative fine for an organisation can reach VND 5 billion (approx. USD 200,000) or 5% of revenue derived from the violating processing activities under Article 16, with seizure of related data and possible licence revocation."
+    q: "Which law governs personal data protection in Vietnam now?",
+    a: "Since 1 January 2026, the Law on Personal Data Protection (Law No. 91/2025/QH15, passed on 26 June 2025) and its implementing Decree No. 356/2025/ND-CP apply. Decree 356 replaced Decree No. 13/2023/ND-CP. The separate Law on Data has applied since 1 July 2025."
   },
   {
-    q: "Is a Data Protection Officer required under Vietnam's PDPD?",
-    a: "Article 22 of Decree 13/2023 requires every 'Personal Data Processor' — both domestic and foreign entities processing Vietnamese data subjects' personal data — to designate a Department of Personal Data Protection (Phòng bảo vệ dữ liệu cá nhân) and a person in charge (DPO). For foreign processors without a presence in Vietnam, a responsible representative must be appointed and registered with the Department of Cybersecurity and Hi-Tech Crime Prevention (A05) under the Ministry of Public Security."
+    q: "Who enforces Vietnam's personal data protection law?",
+    a: "The Ministry of Public Security, through its Department of Cybersecurity and High-Tech Crime Prevention (A05), supervises compliance, receives impact assessment dossiers and handles violations."
   },
   {
-    q: "Does Vietnam mandate data localisation under Decree 13?",
-    a: "Yes, but narrowly scoped. Article 26 requires certain categories — including data of Vietnamese users processed by foreign entities (e.g., social media platforms, e-commerce, payment services) — to store a copy of the personal data in Vietnam, with storage periods specified by the Ministry of Public Security. Cross-border transfer also requires filing a dossier with the Ministry of Public Security and obtaining a Transfer Impact Assessment, with transfers of certain data requiring express approval."
+    q: "What are the consent rules under Vietnam's PDP Law?",
+    a: "Data subjects can agree or refuse, and withdraw consent; silence or no response is not consent. Consent must be clear and specific to the purpose, and controllers must inform data subjects before processing."
   },
   {
-    q: "What are the consent and notification requirements under Vietnam's PDPD?",
-    a: "Article 11 requires explicit, documentable consent — silence or inaction is not consent — and consent must be specific to each processing purpose. Data subjects must be informed in advance of: the type of data, purpose, recipient(s), retention period, and rights of access, rectification, erasure, and objection. Sensitive data (Article 11(3)) — political views, religion, health, genetics, biometrics, sexual orientation, criminal records — requires stricter, separate consent and DPIA documentation."
-  },
+    q: "What penalties apply under Vietnam's PDP Law?",
+    a: "The law sets fines of up to 10 times the revenue earned from illegally buying or selling personal data, up to 5% of the previous year's revenue for violations of cross-border transfer rules, and up to VND 3 billion for other violations, with detailed sanctions set by decree. Check the current sanctions decree before relying on specific amounts."
+  }
 ],
   'taiwan': [
   {
@@ -428,21 +428,21 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'bangladesh': [
   {
-    q: "What is the status of Bangladesh's Data Protection Act 2023?",
-    a: "Bangladesh's Data Protection Act 2023 was placed before Parliament on 18 September 2023 and is currently under review by the Parliamentary Standing Committee on the Ministry of Posts, Telecommunications and Information Technology; a revised draft was circulated in 2024. The Bill proposes a Data Protection Authority of Bangladesh (DPAB) to be established within 180 days of the Act's commencement, with full implementation phased over 3 years."
+    q: "What is Bangladesh's data protection law?",
+    a: "Bangladesh's first comprehensive framework is the Personal Data Protection Ordinance, 2025 (Ordinance No. 61 of 2025). The interim government approved it on 9 October 2025 and it was issued on 6 November 2025, together with the National Data Governance Ordinance, 2025. An amending ordinance followed in 2026. Earlier references to a 'Data Protection Act 2023' relate to a bill that did not become law."
   },
   {
-    q: "What penalties are proposed under Bangladesh's Data Protection Act 2023?",
-    a: "Section 96 of the 2023 Bill proposes administrative fines of up to BDT 50 lakh (5 million, approx. USD 45,000) for general violations, with fines scaling up to BDT 5 crore (50 million, approx. USD 450,000) or 2% of annual turnover for repeat or serious breaches involving sensitive personal data. Criminal penalties — including imprisonment up to 5 years — are proposed for unauthorised sale or disclosure of sensitive data, modelled on India's DPDP Act 2023 framework."
+    q: "Who enforces Bangladesh's Personal Data Protection Ordinance?",
+    a: "Enforcement sits with the National Data Governance Authority created by the National Data Governance Ordinance, 2025."
   },
   {
-    q: "Does the Bangladesh Bill require appointment of a Data Protection Officer?",
-    a: "Yes — Section 25 of the 2023 Bill requires every Data Fiduciary (controller) and Significant Data Fiduciary to appoint a Data Protection Officer based in Bangladesh, with contact details published and registered with the DPAB. Significant Data Fiduciaries — determined by the DPAB based on volume, sensitivity, and risk of processing — must additionally appoint an independent Data Auditor and conduct annual Data Protection Impact Assessments (DPIAs)."
+    q: "What are the core principles of the Ordinance?",
+    a: "The Ordinance treats individuals as owners of their personal data, with government and private bodies acting as custodians or processors. It requires consent for collection, storage, transfer and use of personal data, subject to exceptions."
   },
   {
-    q: "Does Bangladesh's Bill mandate data localisation?",
-    a: "Section 39 of the 2023 Bill requires personal data of Bangladeshi data subjects to be stored on servers located in Bangladesh, with cross-border transfer permitted only for: (a) processing under contract with the data subject's consent; (b) transfer to countries notified as 'adequate' by the DPAB; or (c) under standard contractual clauses approved by the DPAB. Sensitive data — including biometric, financial, and health data — is subject to stricter localisation, with transfer only on case-by-case DPAB approval."
-  },
+    q: "What criticisms has the Ordinance faced?",
+    a: "Transparency International Bangladesh and other groups criticised the speed of its approval and broad exemptions for government processing, warning that, without judicial oversight, they could enable state control. Because it is an ordinance made by an interim government, organisations should also check its status before the current Parliament."
+  }
 ],
   'sri-lanka': [
   {
@@ -886,21 +886,21 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'mexico': [
   {
-    q: "What is the maximum fine INAI can impose under Mexico's LFPDPPP?",
-    a: "Under the Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP, 2010), the Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI) can impose fines ranging from 100 to 320,000 days of the general minimum wage in effect in Mexico City. With the minimum wage at roughly MXN $248.93 per day in 2024, this translates to fines of approximately MXN $24,893 to MXN $79.6 million (about US$1,400 to US$4.7 million) per infraction, with the cap doubling for repeat offenders."
+    q: "What is Mexico's current private-sector data protection law?",
+    a: "A new Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP) was published on 20 March 2025 and came into force on 21 March 2025, repealing the 2010 law. A new General Law covers personal data held by public bodies."
   },
   {
-    q: "What are the ARCO rights under Mexican data protection law?",
-    a: "Mexico's LFPDPPP grants data subjects 'ARCO rights' — Access, Rectification, Cancellation, and Opposition — which controllers must respond to within 20 business days (access) or 30 business days (others) of receiving a request. If the controller denies the request or fails to respond, the data subject can file a 'Rights Protection' (Protección de Datos) complaint with INAI, which is free of charge and can lead to an order to comply plus fines. The 2022-2023 reform proposals (the so-called 'Ley Federal de Protección de Datos Personales en Posesión de los Particulares' overhaul) sought to expand these into a fuller GDPR-style rights catalogue."
+    q: "What happened to INAI?",
+    a: "INAI was dissolved as part of the March 2025 reforms. Its private-sector data protection functions passed to the Secretaría Anticorrupción y Buen Gobierno (Ministry of Anti-Corruption and Good Governance), an executive ministry rather than an autonomous body."
   },
   {
-    q: "What happened to INAI's funding and operations in 2023-2024?",
-    a: "INAI faced a major institutional crisis in 2023 when its budget was cut amid austerity measures, leading to staff reductions and a backlog of transparency and data protection cases. The agency was briefly at risk of shutting down in early 2024 because its governing Plenary lacked quorum due to unfilled commissioner vacancies, threatening the enforcement of both the LFPDPPP (private sector) and the LFTAIPG (public sector). Mexico's Senate eventually appointed new commissioners, but the episode highlighted concerns about Mexico's commitment to independent data protection oversight."
+    q: "What rights do individuals have under the 2025 LFPDPPP?",
+    a: "Individuals keep the ARCO rights — access, rectification, cancellation and opposition — and may object to automated processing that significantly affects their rights without human intervention. Privacy notices, internal policies and processing agreements must be more precise than under the 2010 law."
   },
   {
-    q: "Does Mexico's LFPDPPP restrict cross-border transfers of personal data?",
-    a: "Yes. Article 37 of the LFPDPPP generally prohibits transfers to third parties without the data subject's explicit consent, unless an exception applies (such as transfers to processors under the same controller, transfers required by law, or transfers to providers providing services to the controller). For international transfers specifically, the recipient country must provide an adequate level of data protection — determined based on the country's laws, international treaties, or self-certification schemes — otherwise explicit consent or contractual safeguards are required."
-  },
+    q: "How can decisions of the authority be challenged?",
+    a: "Resolutions of the Secretaría can be challenged through amparo proceedings before specialised judges and courts."
+  }
 ],
   'argentina': [
   {
@@ -922,21 +922,21 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'chile': [
   {
-    q: "What changed in Chile's 2024 reform of Law 19,628?",
-    a: "Chile's Law No. 21.719, published August 26, 2024, substantially overhauled Law No. 19,628 on the Protection of Private Life, transforming it from one of Latin America's weakest frameworks into a GDPR-aligned regime. The reform creates a new Agencia de Protección de Datos (APD) — an autonomous public agency headed by a National Data Protection Director — and introduces obligations including a Data Protection Officer for large-scale processors, mandatory breach notification to the APD and affected individuals within 72 hours, data protection impact assessments, and a comprehensive data subject rights catalogue (access, rectification, deletion, portability, opposition, and automated decision-making rights)."
+    q: "Which data protection law applies in Chile today?",
+    a: "Law No. 19,628 on the Protection of Private Life (1999) still applies. Law No. 21,719, published on 13 December 2024, substantially amends it and creates a Personal Data Protection Agency."
   },
   {
-    q: "What are the maximum fines under Chile's 2024-reformed data protection law?",
-    a: "Under the reformed Law 19,628, the new Agencia de Protección de Datos can impose administrative fines up to 10,000 Unidades Tributarias Mensuales (UTM) — roughly CLP $640 million (about US$680,000) as of 2024 — or up to 4% of the offending entity's annual sales, whichever is higher, for the most serious infractions. This represents a dramatic increase from the pre-2024 regime, where Law 19,628 had no administrative fine authority at all and enforcement was largely limited to indemnification through civil actions under Articles 23 and 24."
+    q: "When does Chile's Law 21,719 take effect?",
+    a: "It was due to take effect on 1 December 2026, but Law No. 21,855, published on 23 November 2026, postponed its entry into force to 15 October 2027. The same law changed the Agency's governing council to five members."
   },
   {
-    q: "Does Chile's law require a Data Protection Officer and who must appoint one?",
-    a: "Yes. The 2024 reform introduced a DPO ('Delegado de Protección de Datos') requirement that applies to public bodies and private entities whose core activities involve large-scale processing of personal data, systematic monitoring of publicly accessible areas, or processing of sensitive data. The DPO's identity and contact details must be communicated to the Agencia de Protección de Datos, and the role mirrors GDPR Article 37-39 features including independence, direct reporting to top management, and the function of advising and monitoring compliance."
+    q: "Who will enforce the reformed law?",
+    a: "The Agencia de Protección de Datos Personales, an autonomous public body with regulatory, investigative and sanctioning powers, will supervise the reformed law once it is in force."
   },
   {
-    q: "What are Chile's breach notification deadlines under the 2024 reform?",
-    a: "Under Article 12 of the reformed Law 19,628, controllers must notify the Agencia de Protección de Datos of any personal data breach that may seriously affect the rights of data subjects within 72 hours of becoming aware of the breach, followed by communication to affected data subjects without undue delay when there is a high risk to their rights and freedoms. Failure to notify can trigger fines of up to 1,000 UTM (roughly US$68,000), and the APD may also publish a public statement regarding the breach."
-  },
+    q: "What sanctions and breach rules does Law 21,719 introduce?",
+    a: "Fines reach up to 20,000 UTM for the most serious infringements, with turnover-based fines of up to 4% of annual revenue in certain cases. Controllers must report security breaches affecting personal data to the Agency, with a 72-hour deadline widely cited for notification."
+  }
 ],
   'colombia': [
   {
@@ -1052,111 +1052,111 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
   // =========================================================
   'saudi-arabia': [
   {
-    q: "Does Saudi Arabia's PDPL require data localisation?",
-    a: "Yes — Saudi Arabia retains one of the strongest data-localisation regimes in the Gulf. Under Article 31 of the amended PDPL (Royal Decree M/148 of 2023) and the CST Cloud Computing Personal Data Protection Regulations, controllers must store the 'primary' or 'master' copy of personal data on a server physically located inside the Kingdom. Backups may be held abroad provided the cross-border transfer rules are followed, and sector-specific layers (SAMA for banking, the Council of Health Insurance for health data) impose additional local-hosting duties."
+    q: "When did Saudi Arabia's PDPL become enforceable?",
+    a: "The Personal Data Protection Law, issued by Royal Decree M/19 of 2021 and amended by Royal Decree M/148 of 2023, came into force on 14 September 2023 with a one-year grace period. It has been enforceable since 14 September 2024."
   },
   {
-    q: "What fines can SDAIA impose under the amended Saudi PDPL?",
-    a: "The Saudi Data and Artificial Intelligence Authority (SDAIA) may impose administrative fines of up to SAR 5 million (approximately USD 1.33 million) per violation, doubled to SAR 10 million for repeat offences. The PDPL also carries criminal sanctions — unlawful disclosure of sensitive data or transfers abroad in breach of an order can attract up to two years' imprisonment and/or a SAR 3 million fine, aggravated where the controller is a public official. Full administrative enforcement commenced on 14 September 2024 following successive grace-period extensions."
+    q: "Who enforces the PDPL?",
+    a: "The Saudi Data and Artificial Intelligence Authority (SDAIA) supervises the PDPL and has issued Implementing Regulations and Regulations on Personal Data Transfer outside the Kingdom."
   },
   {
-    q: "When must a Data Protection Officer be appointed in Saudi Arabia?",
-    a: "Under Article 12 of the amended PDPL and Articles 25–27 of SDAIA's Implementing Regulations (Resolution No. 200 of 2023, effective 14 December 2023), a DPO is mandatory for public bodies, controllers whose core activities involve large-scale processing of sensitive data, controllers carrying out large-scale regular and systematic monitoring, and any high-risk processing designated by SDAIA. The DPO must report to the highest level of management, must not receive instructions on the discharge of duties, and their contact details must be published on the controller's website and registered with SDAIA via the National Data Registry."
+    q: "What penalties apply under the PDPL?",
+    a: "Administrative fines can reach SAR 5 million per violation and may be doubled for repeat violations. Disclosing or publishing sensitive data unlawfully with intent to harm or for personal benefit is a criminal offence punishable by up to two years' imprisonment and/or a fine of up to SAR 3 million."
   },
   {
-    q: "What are the breach notification deadlines under the Saudi PDPL?",
-    a: "Article 36 of the PDPL requires controllers to notify SDAIA of any personal data breach that may harm data subjects — or any breach involving sensitive data — within 72 hours of becoming aware of it, with a partial notification allowed within that window followed by a full notification within three additional days. Where the breach is likely to result in high risk to data subjects, the controller must also notify the affected individuals without undue delay. Processors face a stricter 24-hour deadline to notify their controller after becoming aware of a breach."
-  },
+    q: "How quickly must a breach be reported in Saudi Arabia?",
+    a: "Under the Implementing Regulations, controllers must notify SDAIA within 72 hours of becoming aware of a personal data breach that may harm data subjects, and must notify affected individuals without undue delay where the breach may cause them damage."
+  }
 ],
   'uae': [
   {
-    q: "How do the UAE's three data protection regimes interact?",
-    a: "The UAE operates three parallel regimes: the federal Federal Decree-Law No. 45 of 2021 (in force 2 January 2022) supervised by the UAE Data Office; DIFC Law No. 5 of 2020 (amended by DIFC Law No. 5 of 2023) supervised by the DIFC Commissioner of Data Protection; and the ADGM Data Protection Regulations 2021 (amended by Regulations No. 7 of 2023) supervised by the ADGM Office of Data Protection. The federal law applies to mainland UAE, while the DIFC and ADGM regimes apply only to entities licensed in those financial free zones — companies must determine which regime governs them based on their place of establishment and the location of processing."
+    q: "How many data protection regimes does the UAE have?",
+    a: "Three: Federal Decree-Law No. 45 of 2021 (the PDPL) for mainland UAE, the DIFC Data Protection Law No. 5 of 2020 in the Dubai International Financial Centre, and the ADGM Data Protection Regulations 2021 in Abu Dhabi Global Market. The free zones have their own regulators."
   },
   {
-    q: "What are the maximum fines under UAE data protection law?",
-    a: "At the federal level, the UAE Data Office may impose administrative fines of up to AED 5 million (approximately USD 1.36 million) per violation, rising to AED 10 million (approximately USD 2.72 million) for repeat offences within two years. The DIFC Commissioner can fine up to USD 100,000 per contravention (up to USD 500,000 for serious violations under the 2023 amendments), while the ADGM Office of Data Protection may impose fines up to USD 28 million under its UK-GDPR-aligned 2021 Regulations. Criminal sanctions under Federal Law No. 34 of 2021 (Cybercrime Law) can also add imprisonment of at least six months and/or AED 100,000–500,000 for unlawful disclosure."
+    q: "Is the federal PDPL enforceable?",
+    a: "The PDPL has been in force since 2 January 2022, but its Executive Regulations — which set key details such as breach deadlines, DPO thresholds and penalties — had not been issued as of 2026, so enforcement has been limited."
   },
   {
-    q: "Does the UAE require a Data Protection Officer (DPO)?",
-    a: "Article 9 of Federal Decree-Law No. 45 of 2021 and Articles 14–17 of Cabinet Resolution No. 109 of 2021 (the Executive Regulations) require controllers and processors to appoint a DPO where they are public bodies, their core activities involve large-scale sensitive data processing, they carry out large-scale regular and systematic monitoring, or where the UAE Data Office otherwise directs. The DPO must have expert data protection knowledge, report to the highest level of management, be free of conflicts of interest, and have their contact details published and communicated to the UAE Data Office."
+    q: "Who regulates the federal PDPL?",
+    a: "Federal Decree-Law No. 44 of 2021 created the UAE Data Office, which never became fully operational. On 14 June 2026 the UAE established a federal Artificial Intelligence and Data Authority that absorbs the Data Office's role and is expected to finalise the Executive Regulations."
   },
   {
-    q: "How do cross-border transfers work under UAE Federal Decree-Law 45/2021?",
-    a: "Transfers outside the UAE require the recipient country to provide an 'adequate level of protection' as determined and listed by the UAE Data Office (expected to recognise the EU/EEA, UK, Switzerland and jurisdictions with EU adequacy decisions). Where the destination is not adequate, transfers may proceed using SCCs approved by the Office, Binding Corporate Rules, explicit consent of the data subject, or other derogations (contract necessity, vital interests, public interest, legal claims). The DIFC and ADGM operate their own separate adequacy lists and SCCs — the DIFC's 2023 amendments added detailed transfer-impact-assessment guidance mirroring the EDPB's post-Schrems II recommendations."
-  },
+    q: "Does the PDPL apply to companies outside the UAE?",
+    a: "Yes. It applies to controllers and processors outside the UAE that process personal data of data subjects inside the UAE, as well as to those established in the UAE (outside the free zones)."
+  }
 ],
   'israel': [
   {
-    q: "Does Israel have an EU adequacy decision and why does it matter?",
-    a: "Yes — Israel received an EU adequacy decision in 2011 under Directive 95/46/EC, and the European Commission reaffirmed Israel's adequacy under the GDPR in 2023, recognising the Privacy Protection Authority (PPA) framework as providing essentially equivalent protection. This status — shared with only a small group of jurisdictions worldwide — enables personal data to flow from the EEA to Israel without additional safeguards. The continued adequacy depends in part on Israel's implementation of the 2024 Transfer of Data Abroad Regulations and the 2025 Amendment No. 14 in conformity with EU standards."
+    q: "What changed with Amendment No. 13 to Israel's Privacy Protection Law?",
+    a: "Amendment No. 13, adopted by the Knesset on 5 August 2024, entered into force on 14 August 2025. It modernised definitions (including 'personal data' and 'data of special sensitivity'), shifted the law from database registration towards a broader processing framework, and expanded the Privacy Protection Authority's supervisory and enforcement powers."
   },
   {
-    q: "What did Israel's 2024 transfer regulations and 2025 Amendment No. 14 change?",
-    a: "The Privacy Protection Regulations (Transfer of Data Abroad) 5784-2024, effective 11 August 2024, replaced the prior court-frozen regime with a GDPR-style framework built on adequacy, appropriate safeguards (Registrar-issued SCCs, BCRs, codes of conduct), and derogations — and require a transfer impact assessment for non-adequate jurisdictions. The Privacy Protection (Amendment No. 14) Law 5785-2025, enacted in July 2025, then introduced GDPR-style administrative fines, formal 72-hour breach notification, six lawful bases, expanded data subject rights (portability, erasure, objection), mandatory DPOs, and abolished the long-standing database registration regime."
+    q: "What enforcement powers does the Privacy Protection Authority have?",
+    a: "Since 14 August 2025 the PPA can impose substantially higher administrative fines and use expanded investigative powers. Courts may also award statutory damages of ILS 10,000 for certain violations without proof of damage."
   },
   {
-    q: "What administrative fines can the Israeli PPA impose after the 2025 amendment?",
-    a: "Under Amendment No. 14, the Privacy Protection Authority may impose administrative fines of up to ILS 11 million (approximately USD 3 million) or up to 10% of the controller's annual global turnover for serious violations, whichever is higher. Less serious violations are capped at ILS 5 million (~USD 1.36 million) or 2% of annual turnover. Criminal sanctions also remain significant — up to 5 years' imprisonment (7 years for sensitive data) — and civil torts include statutory damages of up to ILS 50,000 per incident without proof of damage, and punitive damages up to ILS 100,000 for wilful or repeat violations."
+    q: "Does Israel have an EU adequacy decision?",
+    a: "Yes. Israel has been recognised as adequate by the European Commission since 2011, and the Commission confirmed the decision in its January 2024 review."
   },
   {
-    q: "Is database registration still required in Israel?",
-    a: "No — the 2025 Amendment No. 14 abolishes the mandatory database registration regime that had existed since the 1996 amendment, replacing it with internal records-of-processing-activities obligations modelled on GDPR Article 30. A narrow exception preserves registration for certain high-risk databases during the transitional period running until 2026, while the Registrar determines which specific databases remain subject to it. Until 2025 Israel was one of the few major jurisdictions still requiring formal database registration, so this reform is one of the most significant operational changes in three decades."
-  },
+    q: "Is there an older 'Amendment No. 14'?",
+    a: "The bill was introduced as Amendment No. 14 but was enacted as Amendment No. 13. References to a separate 2025 'Amendment No. 14' with new fines are incorrect."
+  }
 ],
   'qatar': [
   {
-    q: "Is Qatar's Law 13/2016 the first data protection law in the GCC, and how does the QFC regime differ?",
-    a: "Yes — Qatar's Law No. 13 of 2016 on the Protection of the Privacy of Personal Data, in force since 23 May 2017, was the first comprehensive GCC data protection statute and is supervised by the Ministry of Transport and Communications (MOTC, now MCIT). In parallel, the Qatar Financial Centre (QFC) operates its own GDPR-aligned Data Protection Regulations 2020, effective 1 May 2020, supervised by the QFC Authority's Data Protection Office — these apply only to QFC-licensed entities. The QFC regime is materially closer to the GDPR than the mainland Law, including on data portability (expressly recognised under QFC but not the mainland)."
+    q: "Is Qatar's Law No. 13 of 2016 the first GCC data protection law?",
+    a: "Yes. Law No. 13 of 2016 on the protection of personal data privacy (PDPPL) took effect in 2017 and was the first general data protection law in the GCC."
   },
   {
-    q: "What fines apply under Qatar's Law 13/2016 and the QFC DPR 2020?",
-    a: "Under the mainland Law, the MOTC/MCIT may impose administrative fines of up to QAR 5 million (approximately USD 1.37 million) per violation, doubled to QAR 10 million (approximately USD 2.74 million) for repeat offences within two years. Criminal sanctions under Cybercrime Prevention Law No. 14 of 2014 can add up to 3 years' imprisonment and/or a QAR 1 million (approximately USD 275,000) fine for unauthorised disclosure, aggravated for sensitive data or public-official offenders. Under the QFC DPR 2020, the QFC Authority may impose administrative fines up to USD 1 million per contravention, alongside compliance, disgorgement and processing-suspension orders."
+    q: "Who regulates data protection in Qatar?",
+    a: "The National Data Privacy Office of the National Cyber Security Agency (NCSA) supervises the PDPPL and has issued binding decisions against non-compliant organisations. The Qatar Financial Centre has its own Data Protection Regulations 2021 and Data Protection Office."
   },
   {
-    q: "What is the age of digital consent in Qatar?",
-    a: "Under Qatar's Law No. 13 of 2016 and the MOTC guidance, parental consent is required for the provision of information-society services to children below the age of 13 — one of the lowest ages of digital consent in the Gulf region (compare 15 in Kuwait/Oman, 16 in Bahrain, 18 in Saudi Arabia and the UAE mainland). Controllers must make reasonable efforts to verify that consent is genuinely given by a holder of parental responsibility, and the QFC DPR 2020 sets the same age-13 threshold with equivalent verification duties. Processing of sensitive data relating to a child requires explicit consent regardless of age."
+    q: "Does Qatar require breach notification?",
+    a: "Yes. Controllers must notify the regulator and affected individuals of breaches of the measures protecting personal data where the breach is likely to cause damage."
   },
   {
-    q: "How do cross-border transfers work from mainland Qatar, and is there an adequacy list?",
-    a: "Transfers from mainland Qatar are permitted where the recipient country provides an adequate level of protection, where the controller implements appropriate safeguards (SCCs approved by MOTC, BCRs approved by the Ministry, or equivalent arrangements), or where a derogation applies (explicit consent, contract necessity, vital interests, public interest, legal claims). Qatar has not yet published an official adequacy list, but the Ministry has indicated it considers the EU/EEA, UK, Switzerland and GCC states with equivalent laws as adequate — controllers should document their transfer-impact rationale pending formal publication. The QFC maintains its own separate adequacy determinations and SCCs for QFC-licensed entities."
-  },
+    q: "Is there guidance on applying the PDPPL?",
+    a: "Yes. The regulator issued PDPPL guidelines in 2021, and the NCSA has published guidance on the secure adoption of AI consistent with the PDPPL."
+  }
 ],
   'bahrain': [
   {
-    q: "When did Bahrain's PDPL become enforceable and who is the regulator?",
-    a: "Bahrain's Personal Data Protection Law (Law No. 30 of 2018) was issued as a Decree-Law on 12 July 2018 but full administrative enforcement did not commence until 1 August 2023, following multiple postponements to allow the supervisory authority to be established. The regulator is the Personal Data Protection Authority (PDPA), formally created by Law No. 56 of 2021 issued on 24 October 2021, which took over supervisory, advisory and enforcement powers previously held by the Personal Data Protection Directorate within the Ministry of Interior. The PDPA became operational in 2023 alongside the start of full enforcement."
+    q: "When did Bahrain's PDPL take effect?",
+    a: "Bahrain's Personal Data Protection Law (Law No. 30 of 2018) took effect on 1 August 2019 and applies to processing in Bahrain and by persons established there."
   },
   {
-    q: "Why is Bahrain's PDPL said to have the broadest criminal penalty regime in the GCC?",
-    a: "The PDPL combines administrative fines of up to BHD 50,000 (approximately USD 133,000) for natural persons and BHD 100,000 (approximately USD 266,000) for legal persons per violation (doubled for repeats) with criminal sanctions of up to 1 year's imprisonment and/or a BHD 20,000 fine, rising to 2 years and/or BHD 50,000 where the data is sensitive, the offender is a public official, or material harm results. Where the offence is committed against children or where sensitive data is transferred abroad in breach of an order, the penalty increases to up to 3 years' imprisonment and/or a BHD 50,000 fine — the most extensive criminal exposure among GCC data protection laws."
+    q: "Who supervises Bahrain's PDPL?",
+    a: "The law provides for a Personal Data Protection Authority to supervise compliance, issue decisions and handle complaints. Check current ministerial resolutions for the Authority's procedures."
   },
   {
-    q: "Are there stricter breach notification deadlines in Bahrain than the standard 72 hours?",
-    a: "Yes — while the PDPA's draft Executive Regulations require controllers to notify the Authority of any personal data breach that may harm data subjects within 72 hours (and data subjects without undue delay if the breach is high-risk), the Central Bank of Bahrain's cyber-resilience regulations impose a far stricter two-hour notification deadline on licensees for any cyber incident affecting customer data. Processors must also notify controllers without undue delay and in any event within 24 hours of becoming aware of a breach. Controllers must maintain a breach register and provide it to the PDPA on request."
+    q: "What rights does the PDPL give individuals?",
+    a: "Individuals can request information about processing, correction or erasure of inaccurate or unlawfully processed data, and object to processing that causes them harm or for direct marketing."
   },
   {
-    q: "Is a Data Protection Officer mandatory under Bahrain's PDPL?",
-    a: "The PDPL itself does not generally mandate a DPO, but the PDPA's draft Executive Regulations (expected during 2024–2025) are set to require appointment where the controller is a public body, where core activities involve large-scale processing of sensitive data, where core activities consist of regular and systematic monitoring of data subjects on a large scale, or where processing is otherwise designated as high-risk by the PDPA. Sector-specific rules issued by the Central Bank of Bahrain already require financial institutions to appoint a dedicated data protection officer reporting to the board."
-  },
+    q: "Can personal data be transferred out of Bahrain?",
+    a: "Transfers are allowed to countries the Authority recognises as providing sufficient protection, with the Authority's authorisation, or under exceptions such as the data subject's consent."
+  }
 ],
   'kuwait': [
   {
-    q: "When does Kuwait's PDPL become enforceable and what is the grace period?",
-    a: "Kuwait's Personal Data Protection Law (Law No. 20 of 2020) was issued on 10 May 2020 but, after multiple postponements to allow the supervisory authority to be established and Executive Regulations to be issued, full enforcement commenced on 1 January 2025. A transitional grace period runs until 1 July 2025 for controllers to bring existing processing operations into compliance — the latest enforcement start of any GCC data protection law. The long-awaited Executive Regulations were finally issued in late 2024, providing operational detail on registration, breach notification, cross-border transfers, DPO qualifications and data subject request procedures."
+    q: "Does Kuwait have a general data protection law?",
+    a: "No. Kuwait does not have a single general data protection statute. The main instrument is the Data Privacy Protection Regulation issued by the Communication and Information Technology Regulatory Authority (CITRA), reissued as Decision No. 26 of 2024, which replaced Regulation No. 42 of 2021."
   },
   {
-    q: "Does Kuwait impose a data localisation requirement, and how strict is it?",
-    a: "Yes — under Article 31 of Law No. 20 of 2020, controllers must store the 'primary copy' of personal data on a server physically located inside Kuwait, with backups permitted abroad provided the cross-border transfer rules are observed. This is one of the strictest localisation requirements in the GCC region and applies to all controllers regardless of sector. Sector-specific layers add further obligations: the Central Bank of Kuwait requires critical banking data on local servers, CITRA requires telecoms operators to retain call data records locally, and government entities must host classified data on Kuwait-based infrastructure."
+    q: "Who does CITRA's Decision No. 26 of 2024 apply to?",
+    a: "It applies to service providers licensed by CITRA in the telecommunications and IT sectors that collect, process or store personal data and user content."
   },
   {
-    q: "What penalties apply under Kuwait's Law No. 20 of 2020?",
-    a: "The Personal Data Protection Committee within CITRA may impose administrative fines of up to KWD 100,000 (approximately USD 326,000) per violation, doubled to KWD 200,000 (approximately USD 652,000) for repeat offences within two years. Criminal sanctions run up to 3 years' imprisonment and/or a KWD 50,000 (approximately USD 163,000) fine, aggravated to 5 years' imprisonment and/or KWD 100,000 where the data is sensitive, the offender is a public official, material harm results, or where the offence concerns children or transfers of sensitive data abroad in breach of an order."
+    q: "What does the Regulation require?",
+    a: "Licensed providers must follow principles such as privacy by design, maintain internal policies, conduct audits and reviews, and inform CITRA and users of personal data breaches. CITRA can issue further instructions and apply penalties under the CITRA Law."
   },
   {
-    q: "Who is the data protection regulator in Kuwait, and is it independent?",
-    a: "The supervisory authority is the Personal Data Protection Committee, established under Article 4 of Law No. 20 of 2020 within the Communication and Information Technology Regulatory Authority (CITRA) — it is not a standalone independent authority. The Committee is composed of representatives from CITRA, the Ministry of Justice, the Ministry of Interior, the Central Bank of Kuwait and other relevant authorities, and is mandated to issue executive regulations, supervisory decisions and enforcement orders. The embedded-in-CITRA structure distinguishes Kuwait from peers such as Bahrain's PDPA or Saudi Arabia's SDAIA, which operate as dedicated authorities."
-  },
+    q: "Which other laws protect personal data in Kuwait?",
+    a: "Other relevant rules include the Electronic Transactions Law, the Cybercrime Law (Law No. 63 of 2015) and sector-specific instruments, with CITRA and the Central Agency for Information Technology among the bodies involved."
+  }
 ],
   'oman': [
   {
@@ -1218,38 +1218,38 @@ const specialCountryFaqs: Record<string, CountryFAQ[]> = {
 ],
   'nigeria': [
   {
-    q: "How do penalties under the Nigeria Data Protection Act 2023 differ from the former NDPR 2019?",
-    a: "The Nigeria Data Protection Act 2023 (NDPA), signed by President Buhari on 12 June 2023, replaced the Nigeria Data Protection Regulation 2019 (NDPR) and established the Nigeria Data Protection Commission (NDPC) — formerly the Nigeria Data Protection Bureau. Under section 33, the NDPC can impose administrative fines up to the greater of NGN 10 million or 2% of the data controller's annual gross revenue from the preceding financial year, a significant escalation from the NDPR's flat maximum of NGN 10 million or 1% of turnover."
+    q: "What is Nigeria's data protection law?",
+    a: "The Nigeria Data Protection Act, 2023 (NDPA), signed by President Bola Tinubu on 12 June 2023, is Nigeria's primary data protection law. It established the Nigeria Data Protection Commission (NDPC) and superseded the regulation-based framework of the 2019 NDPR."
   },
   {
-    q: "Is a Data Protection Officer mandatory under the NDPA, and who must appoint one?",
-    a: "Section 35 of the NDPA requires data controllers and data processors of 'significant importance' — a threshold to be defined by the NDPC's regulations — to appoint a Data Protection Officer (DPO), who must be registered with the Commission. Smaller organisations are not strictly required to appoint a DPO but must designate a contact person. The DPO must have expert knowledge of data protection, reports to the highest management level, and may not be dismissed or penalised for performing their duties."
+    q: "What fines apply under the NDPA?",
+    a: "For data controllers or processors of major importance, the fine can be the higher of NGN 10 million or 2% of annual gross revenue in the preceding financial year; for others, the higher of NGN 2 million or 2% of annual gross revenue."
   },
   {
-    q: "What is the breach notification timeline under the NDPA?",
-    a: "Section 40 of the NDPA requires data controllers to notify the NDPC of a personal data breach within 72 hours of becoming aware of it, and to communicate the breach to affected data subjects without undue delay where it is likely to result in harm. The notification must describe the nature of the breach, the likely consequences, and the measures taken or proposed to mitigate. Failure to notify is an offence under section 33(2), attracting the maximum administrative fine."
+    q: "What is the breach notification deadline in Nigeria?",
+    a: "Controllers must notify the NDPC within 72 hours of becoming aware of a breach likely to result in risk to individuals, and must inform affected individuals promptly where the breach is likely to result in high risk."
   },
   {
-    q: "Does Nigeria impose data localisation requirements?",
-    a: "The NDPA does not impose blanket data localisation but discourages excessive cross-border transfers by requiring that personal data be processed in Nigeria except where the data subject consents, the transfer is necessary for contract performance, or the recipient country offers adequate protection. Sector-specific rules — particularly the Central Bank of Nigeria's consumer protection regulations and the National Information Technology Development Agency (NITDA) guidelines — impose stricter localisation for financial and health data, requiring such data to be stored on servers physically located in Nigeria."
+    q: "What is the GAID?",
+    a: "The NDPC's General Application and Implementation Directive, issued in 2025, sets detailed rules on implementing the NDPA, including compliance audit returns and obligations for data controllers and processors of major importance."
   }
 ],
   'egypt': [
   {
-    q: "What penalties apply under Egypt's Personal Data Protection Law 151/2020?",
-    a: "Article 14 of Law 151/2020 criminalises processing personal data without consent, punishable by imprisonment of up to one year and/or a fine of EGP 100,000–1,000,000. Disclosing personal data to unauthorised parties carries imprisonment of up to six months and/or fines of EGP 50,000–500,000, while processing sensitive data (such as health, religion, or political opinions) without consent can attract up to two years' imprisonment and fines of EGP 100,000–1,000,000."
+    q: "What is Egypt's data protection law?",
+    a: "Egypt's Personal Data Protection Law is Law No. 151 of 2020. Its Executive Regulations were issued by Ministerial Decision No. 816 of 2025, starting a one-year period for organisations to comply."
   },
   {
-    q: "Who is the supervisory authority for data protection in Egypt?",
-    a: "Law 151/2020 establishes the Personal Data Protection Centre (PDPC) — sometimes referred to as the Egyptian Data Protection Centre (EDPC) — a regulatory body within the Egyptian House of Representatives' oversight, governed by a board chaired by the General Director of the National Council for Cybersecurity. The PDPC is responsible for authorising cross-border transfers, maintaining the register of processors, issuing binding decisions, and approving the appointment of the data protection officer required for each controller."
+    q: "Who is the regulator in Egypt?",
+    a: "The Personal Data Protection Center (PDPC) supervises the law, issues licences and permits, and handles complaints."
   },
   {
-    q: "Does Egypt require the appointment of a Data Protection Officer, and where must they be located?",
-    a: "Article 13 of Law 151/2020 requires every data controller to appoint a Data Protection Officer (DPO) registered with the PDPC. Notably, the DPO must be resident in Egypt — a strict local-presence requirement unique among African data protection regimes — and must serve as the contact point with both the regulator and data subjects. The DPO is responsible for ensuring compliance, monitoring internal practice, and providing advice on data protection impact assessments."
+    q: "What makes Egypt's regime distinctive?",
+    a: "It combines familiar data protection duties with a licensing and permit system for controllers and processors, and operationalises restrictions on cross-border transfers through the Executive Regulations."
   },
   {
-    q: "How does Egypt regulate cross-border transfers of personal data?",
-    a: "Article 14 prohibits transferring personal data to recipients outside Egypt unless prior written authorisation is obtained from the PDPC, or the transfer falls within specific exceptions (contract performance, public interest, or with the data subject's explicit consent). Unlike the GDPR's adequacy approach, Egypt uses a case-by-case authorisation model — exporters must demonstrate that the recipient jurisdiction provides comparable protection. Transfers to countries with no recognised safeguards require specific PDPC approval, with criminal liability for unauthorised transfers."
+    q: "Are there criminal penalties?",
+    a: "Yes. Law No. 151 of 2020 includes criminal penalties, including fines and, for some offences, imprisonment, alongside administrative measures. Check the Executive Regulations and the law's penalty chapter for the specific amounts."
   }
 ],
   'ghana': [
